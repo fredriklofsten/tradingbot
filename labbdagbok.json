@@ -73,5 +73,26 @@
   },
   "beslut": "klarade",
   "sammanfattning": "På 2003–2023 gav idén +15,9 % per år mot +15,2 % för nuvarande AI-portföljen, och värsta fallet blev −31,8 % mot −33,8 %. Den höll även på kontrollperioden 2024–idag (+17,2 % mot +15,6 % per år). Nästa steg är att prova den med låtsaspengar."
+ },
+ {
+  "id": "filter_ut",
+  "datum": "2026-11-30",
+  "titel": "Gå ur helt i nedgångar",
+  "fraga": "Är det bättre att sälja allt (i stället för hälften) när börsen är under sitt 200-dagars snitt?",
+  "portfolj": "Enkla portföljen",
+  "utveckling": {
+   "fore": {
+    "arlig": 0.1653472076546847,
+    "sharpe": 1.2060027714444568,
+    "max_ras": -0.298865098561095
+   },
+   "efter": {
+    "arlig": 0.12998012795597202,
+    "sharpe": 1.1240020085938196,
+    "max_ras": -0.21459255379812914
+   }
+  },
+  "beslut": "forkastad",
+  "sammanfattning": "På 2003–2023 gav idén +13,0 % per år mot +16,5 % för nuvarande Enkla portföljen, och värsta fallet blev −21,5 % mot −29,9 %. Det räckte inte som förbättring, så idén förkastas."
  }
 ]

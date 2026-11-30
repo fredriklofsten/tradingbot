@@ -300,3 +300,55 @@ datum,portfolj,aktie,handling,belopp_sek,vikt
 2026-11-23,Risk-portföljen,SHB-A.ST,KÖP,2047.75,0.0421
 2026-11-23,Risk-portföljen,ESSITY-B.ST,KÖP,2178.3,0.0449
 2026-11-23,Risk-portföljen,EVO.ST,KÖP,2263.51,0.0437
+2026-11-30,AI-portföljen,TELIA.ST,SÄLJ,2279.29,0.0168
+2026-11-30,AI-portföljen,EVO.ST,SÄLJ,1935.47,0.0019
+2026-11-30,AI-portföljen,AZN.ST,SÄLJ,1218.94,0.0205
+2026-11-30,AI-portföljen,HEXA-B.ST,SÄLJ,1062.55,0.0411
+2026-11-30,AI-portföljen,ESSITY-B.ST,SÄLJ,943.99,0.0149
+2026-11-30,AI-portföljen,GOOGL,SÄLJ,870.58,0.0243
+2026-11-30,AI-portföljen,SEB-A.ST,KÖP,571.64,0.0392
+2026-11-30,AI-portföljen,JPM,KÖP,620.77,0.0112
+2026-11-30,AI-portföljen,SHB-A.ST,KÖP,1085.41,0.0261
+2026-11-30,AI-portföljen,V,KÖP,1414.85,0.0429
+2026-11-30,AI-portföljen,META,KÖP,1633.49,0.0336
+2026-11-30,AI-portföljen,HM-B.ST,KÖP,1699.03,0.0448
+2026-11-30,AI-portföljen,SWED-A.ST,KÖP,1818.1,0.0317
+2026-11-30,AI-portföljen,UNH,KÖP,1829.42,0.0504
+2026-11-30,AI-portföljen,AMZN,KÖP,1916.29,0.0467
+2026-11-30,AI-portföljen,VOLV-B.ST,KÖP,2543.73,0.0355
+2026-11-30,AI-portföljen,MSFT,KÖP,2627.68,0.0541
+2026-11-30,AI-portföljen,HD,KÖP,2935.53,0.056
+2026-11-30,AI-portföljen,XOM,KÖP,3193.57,0.0616
+2026-11-30,AI-portföljen,JNJ,KÖP,3635.52,0.0579
+2026-11-30,AI-portföljen,AAPL,KÖP,3857.21,0.0597
+2026-11-30,AI-portföljen,WMT,KÖP,4191.33,0.0523
+2026-11-30,Enkla portföljen,GOOGL,KÖP,1416.01,0.0316
+2026-11-30,Enkla portföljen,UNH,KÖP,1428.2,0.0316
+2026-11-30,Enkla portföljen,V,KÖP,1441.59,0.0316
+2026-11-30,Enkla portföljen,META,KÖP,1446.82,0.0316
+2026-11-30,Enkla portföljen,HD,KÖP,1457.89,0.0316
+2026-11-30,Enkla portföljen,NVDA,KÖP,1473.67,0.0316
+2026-11-30,Enkla portföljen,WMT,KÖP,1494.19,0.0316
+2026-11-30,Enkla portföljen,PG,KÖP,1496.06,0.0316
+2026-11-30,Enkla portföljen,XOM,KÖP,1518.0,0.0316
+2026-11-30,Enkla portföljen,JNJ,KÖP,1520.87,0.0316
+2026-11-30,Enkla portföljen,AAPL,KÖP,1521.77,0.0316
+2026-11-30,Enkla portföljen,JPM,KÖP,1532.82,0.0316
+2026-11-30,Enkla portföljen,AMZN,KÖP,1534.67,0.0316
+2026-11-30,Enkla portföljen,KO,KÖP,1545.25,0.0316
+2026-11-30,Enkla portföljen,MSFT,KÖP,1387.16,0.0316
+2026-11-30,Risk-portföljen,NVDA,KÖP,489.77,0.0122
+2026-11-30,Risk-portföljen,GOOGL,KÖP,715.64,0.0187
+2026-11-30,Risk-portföljen,META,KÖP,840.74,0.0188
+2026-11-30,Risk-portföljen,UNH,KÖP,1303.56,0.0236
+2026-11-30,Risk-portföljen,MSFT,KÖP,1353.01,0.0257
+2026-11-30,Risk-portföljen,AMZN,KÖP,1377.19,0.0253
+2026-11-30,Risk-portföljen,HD,KÖP,1432.48,0.0286
+2026-11-30,Risk-portföljen,WMT,KÖP,1549.22,0.0332
+2026-11-30,Risk-portföljen,JNJ,KÖP,1561.81,0.0296
+2026-11-30,Risk-portföljen,AAPL,KÖP,1605.86,0.0325
+2026-11-30,Risk-portföljen,XOM,KÖP,1645.19,0.0301
+2026-11-30,Risk-portföljen,KO,KÖP,1686.95,0.0343
+2026-11-30,Risk-portföljen,JPM,KÖP,1816.21,0.0347
+2026-11-30,Risk-portföljen,V,KÖP,1831.6,0.034
+2026-11-30,Risk-portföljen,PG,KÖP,234.78,0.0374
