@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agentkollen</title>
+<meta name="theme-color" content="#0f1216">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Agentkollen">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="ikon.png">
+<link rel="apple-touch-icon" href="ikon.png">
+<style>
+:root{--bg:#0f1216;--kort:#181c22;--kort2:#1f242b;--linje:#2a3038;--text:#e8eaed;--svag:#8b939e;--gron:#3ecf8e;--rod:#f06a6a;--gul:#f2c14e;--bla:#5aa9ff;--lila:#b48cff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 0 calc(76px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+header{padding:18px 16px 6px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+header h1{font-size:24px;letter-spacing:-.02em}
+header small{color:var(--svag);font-size:12px}
+button.uppd{background:var(--kort2);color:var(--text);border:1px solid var(--linje);border-radius:20px;padding:7px 13px;font-size:13px}
+main{padding:8px 12px;max-width:760px;margin:0 auto}
+.vy{display:none}.vy.aktiv{display:block}
+.kort{background:var(--kort);border:1px solid var(--linje);border-radius:16px;padding:14px;margin-bottom:12px}
+.kort h2{font-size:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.kort h3{font-size:13px;color:var(--svag);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin:14px 0 6px}
+.agent{cursor:pointer}
+.rad{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.stor{font-size:28px;font-weight:700;letter-spacing:-.02em}
+.svag{color:var(--svag);font-size:13px}
+.plus{color:var(--gron)}.minus{color:var(--rod)}
+.prick{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none;background:var(--svag)}
+.prick.ok{background:var(--gron);box-shadow:0 0 8px var(--gron)}.prick.varn{background:var(--gul)}.prick.fel{background:var(--rod)}
+.siffror{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:10px}
+.siffra{background:var(--kort2);border-radius:12px;padding:10px}
+.siffra b{display:block;font-size:19px}
+.siffra span{color:var(--svag);font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{color:var(--svag);font-weight:500;text-align:left;padding:6px 4px;border-bottom:1px solid var(--linje)}
+td{padding:7px 4px;border-bottom:1px solid var(--linje)}
+td.h,th.h{text-align:right}
+.lista{list-style:none}
+.lista li{padding:9px 0;border-bottom:1px solid var(--linje);display:flex;gap:10px;align-items:flex-start}
+.lista li:last-child{border:0}
+.tag{font-size:11px;padding:2px 7px;border-radius:10px;background:var(--kort2);color:var(--svag);white-space:nowrap}
+.tag.gron{color:var(--gron)}.tag.rod{color:var(--rod)}.tag.gul{color:var(--gul)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:8px;font-size:12px}
+.legend i{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
+svg{display:block;width:100%;height:auto}
+.rapport{font-size:14px}.rapport h1{font-size:17px;margin:4px 0 8px}.rapport h2{font-size:15px;margin:14px 0 6px}.rapport h3{font-size:14px;margin:12px 0 4px;color:var(--text);text-transform:none;letter-spacing:0}
+.rapport p,.rapport ul{margin:4px 0}.rapport ul{padding-left:18px}.rapport table{margin:6px 0}
+details summary{cursor:pointer;color:var(--bla);font-size:14px;margin-top:6px}
+a{color:var(--bla);text-decoration:none}
+nav{position:fixed;bottom:0;left:0;right:0;background:rgba(15,18,22,.94);backdrop-filter:blur(12px);border-top:1px solid var(--linje);display:flex;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;background:none;border:0;color:var(--svag);font-size:11px;padding:4px 0;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button span{font-size:21px;line-height:1}
+nav button.aktiv{color:var(--text)}
+.laddar{color:var(--svag);font-size:13px;padding:6px 0}
+.fel-text{color:var(--rod);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Agentkollen</h1><small id="uppdaterad">Hämtar …</small></div>
+  <button class="uppd" onclick="laddaAllt(true)">↻ Uppdatera</button>
+</header>
+
+<main>
+  <!-- ÖVERSIKT -->
+  <section class="vy aktiv" id="vy-oversikt">
+    <div class="kort agent" onclick="visa('byggterm')">
+      <h2><i class="prick" id="p-bygg"></i>Byggterm-agenten</h2>
+      <div class="rad"><div class="stor" id="o-bygg-tal">–</div><div class="svag" id="o-bygg-status">kollar …</div></div>
+      <div class="svag" id="o-bygg-text">Säljer byggtermer och upphandlingar till andra AI-agenter</div>
+    </div>
+    <div class="kort agent" onclick="visa('trading')">
+      <h2><i class="prick" id="p-trad"></i>Tradingboten</h2>
+      <div class="rad"><div class="stor" id="o-trad-tal">–</div><div class="svag" id="o-trad-status">kollar …</div></div>
+      <div class="svag" id="o-trad-text">AI-portföljen jämfört med start (låtsaspengar)</div>
+    </div>
+    <div class="kort agent" onclick="visa('atg')">
+      <h2><i class="prick" id="p-atg"></i>ATG-bottarna</h2>
+      <div class="rad"><div class="stor" id="o-atg-tal">–</div><div class="svag" id="o-atg-status">kollar …</div></div>
+      <div class="svag" id="o-atg-text">Pappersspel, netto hittills</div>
+    </div>
+    <div class="kort">
+      <h2>Senaste aktivitet</h2>
+      <ul class="lista" id="aktivitet"><li class="laddar">Hämtar …</li></ul>
+    </div>
+  </section>
+
+  <!-- BYGGTERM -->
+  <section class="vy" id="vy-byggterm">
+    <div class="kort">
+      <h2><i class="prick" id="p-bygg2"></i>Byggterm-agenten</h2>
+      <div class="svag" id="b-status">Kollar om agenten är vaken …</div>
+      <div class="siffror" id="b-siffror"></div>
+      <h3>Per tjänst</h3>
+      <div id="b-tjanster" class="svag">–</div>
+      <h3>Håll vaken-pingen</h3>
+      <ul class="lista" id="b-ping"><li class="laddar">Hämtar …</li></ul>
+      <p class="svag" style="margin-top:8px"><a href="https://byggterm-agent.onrender.com/panel" target="_blank">Öppna agentens egen panel →</a></p>
+    </div>
+    <div class="kort">
+      <h2>🔭 Spanarens senaste rapport</h2>
+      <div class="svag" id="s-datum"></div>
+      <div class="rapport" id="s-topp"><div class="laddar">Hämtar …</div></div>
+      <details><summary>Visa hela rapporten</summary><div class="rapport" id="s-hela"></div></details>
+    </div>
+  </section>
+
+  <!-- TRADING -->
+  <section class="vy" id="vy-trading">
+    <div class="kort">
+      <h2><i class="prick" id="p-trad2"></i>Portföljerna</h2>
+      <div class="svag" id="t-status"></div>
+      <div id="t-graf" style="margin-top:10px"><div class="laddar">Hämtar …</div></div>
+      <div class="legend" id="t-legend"></div>
+    </div>
+    <div class="kort">
+      <h2>Senaste affärer</h2>
+      <table id="t-affarer"><tr><td class="laddar">Hämtar …</td></tr></table>
+    </div>
+    <div class="kort">
+      <h2>🧪 AI-forskarens labbdagbok</h2>
+      <ul class="lista" id="t-labb"><li class="laddar">Hämtar …</li></ul>
+      <p class="svag" style="margin-top:8px"><a href="../" target="_blank">Öppna hela tradingappen →</a></p>
+    </div>
+  </section>
+
+  <!-- ATG -->
+  <section class="vy" id="vy-atg">
+    <div class="kort">
+      <h2><i class="prick" id="p-atg2"></i>Pappersspel</h2>
+      <div class="svag" id="a-status"></div>
+      <div class="siffror" id="a-siffror"></div>
+      <div id="a-graf" style="margin-top:12px"></div>
+      <div class="svag" style="margin-top:4px">Netto över tid (kr)</div>
+    </div>
+    <div class="kort">
+      <h2>🏟️ Arenan – vilken bot lär sig bäst?</h2>
+      <table id="a-arena"><tr><td class="laddar">Hämtar …</td></tr></table>
+      <div class="svag" style="margin-top:6px">Avgjorda spel à 10 kr. Avkastning = (utbetalt − insats) / insats.</div>
+    </div>
+    <div class="kort">
+      <h2>Bot mot marknaden</h2>
+      <div id="a-marknad" class="svag">Hämtar …</div>
+    </div>
+    <div class="kort">
+      <h2>Senaste spelen</h2>
+      <ul class="lista" id="a-senaste"><li class="laddar">Hämtar …</li></ul>
+    </div>
+    <div class="kort">
+      <h2>Kommande stora spel</h2>
+      <ul class="lista" id="a-kommande"><li class="laddar">Hämtar …</li></ul>
+      <p class="svag" style="margin-top:8px"><a href="https://fredriklofsten.github.io/atg-bot/" target="_blank">Öppna hela ATG-appen →</a></p>
+    </div>
+  </section>
+</main>
+
+<nav>
+  <button class="aktiv" data-vy="oversikt" onclick="visa('oversikt')"><span>◎</span>Översikt</button>
+  <button data-vy="byggterm" onclick="visa('byggterm')"><span>🏗️</span>Byggterm</button>
+  <button data-vy="trading" onclick="visa('trading')"><span>📈</span>Trading</button>
+  <button data-vy="atg" onclick="visa('atg')"><span>🐎</span>ATG</button>
+</nav>
+
+<script>
+// ---------- Inställningar ----------
+const AGARE = "fredriklofsten";
+const AGENT_URL = "https://byggterm-agent.onrender.com";
+const PLANBOK = "0x63bd5F15dc305430429db45d5314270Ef18FCb70"; // offentlig mottagaradress
+const USDC_BASE = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913";
+const BASE_RPC = "https://mainnet.base.org";
+const raw = (repo, fil) => `https://raw.githubusercontent.com/${AGARE}/${repo}/main/${fil}`;
+const gh = (repo, vag) => `https://api.github.com/repos/${AGARE}/${repo}/${vag}`;
+
+// ---------- Hjälpare ----------
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kr = n => Math.round(n).toLocaleString("sv-SE") + " kr";
+const pct = (n, d = 1) => (n >= 0 ? "+" : "") + n.toFixed(d).replace(".", ",") + " %";
+const usd = n => "$" + (n ?? 0).toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 4});
+const klass = n => n > 0 ? "plus" : n < 0 ? "minus" : "";
+function sedan(t) {
+  const d = new Date(t); if (isNaN(d)) return "";
+  const m = Math.round((Date.now() - d) / 60000);
+  if (m < 1) return "nyss"; if (m < 60) return `${m} min sedan`;
+  const h = Math.round(m / 60); if (h < 24) return `${h} tim sedan`;
+  const dg = Math.round(h / 24); return dg === 1 ? "i går" : `${dg} dagar sedan`;
+}
+const datumKort = t => new Date(t).toLocaleString("sv-SE", {weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
+function prick(ids, lage) { for (const id of ids) { const e = $(id); if (e) e.className = "prick " + lage; } }
+
+function csv(text) {
+  const rader = []; let rad = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { rad.push(f); f = ""; }
+    else if (c === "\n") { rad.push(f); rader.push(rad); rad = []; f = ""; }
+    else if (c !== "\r") f += c;
+  }
+  if (f || rad.length) { rad.push(f); rader.push(rad); }
+  const [rubrik, ...resten] = rader;
+  return resten.filter(r => r.length > 1).map(r => Object.fromEntries(rubrik.map((k, i) => [k, r[i]])));
+}
+
+// Cache i 5 min så att GitHub inte stoppar oss (60 anrop/timme utan inloggning)
+const tvinga = { nu: false };
+async function hamta(url, typ = "json", ms = 15000) {
+  const nyckel = "ak:" + url;
+  if (!tvinga.nu) {
+    try { const c = JSON.parse(localStorage.getItem(nyckel)); if (c && Date.now() - c.t < 5 * 60000) return c.d; } catch {}
+  }
+  const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), ms);
+  try {
+    const r = await fetch(url, {signal: ctrl.signal, cache: "no-store"});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = typ === "json" ? await r.json() : await r.text();
+    try { localStorage.setItem(nyckel, JSON.stringify({t: Date.now(), d})); } catch {}
+    return d;
+  } finally { clearTimeout(timer); }
+}
+
+// Enkel linjegraf i SVG
+function linjegraf(serier, {hojd = 190, enhet = "", nolllinje = null} = {}) {
+  const B = 340, H = hojd, pl = 44, pr = 8, pt = 8, pb = 22;
+  const alla = serier.flatMap(s => s.v.filter(v => v != null));
+  if (!alla.length) return "<div class='svag'>Ingen data än</div>";
+  let min = Math.min(...alla), max = Math.max(...alla);
+  if (nolllinje != null) { min = Math.min(min, nolllinje); max = Math.max(max, nolllinje); }
+  if (max === min) { max += 1; min -= 1; }
+  const n = Math.max(...serier.map(s => s.v.length));
+  const x = i => pl + (n <= 1 ? 0 : i / (n - 1)) * (B - pl - pr);
+  const y = v => pt + (1 - (v - min) / (max - min)) * (H - pt - pb);
+  let s = `<svg viewBox="0 0 ${B} ${H}" role="img">`;
+  for (let k = 0; k <= 3; k++) {
+    const v = min + (max - min) * k / 3, yy = y(v);
+    s += `<line x1="${pl}" x2="${B - pr}" y1="${yy}" y2="${yy}" stroke="#2a3038" stroke-width="1"/>`;
+    s += `<text x="${pl - 5}" y="${yy + 3}" fill="#8b939e" font-size="10" text-anchor="end">${(Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("sv-SE") : v.toFixed(1).replace(".", ","))}${enhet}</text>`;
+  }
+  if (nolllinje != null) s += `<line x1="${pl}" x2="${B - pr}" y1="${y(nolllinje)}" y2="${y(nolllinje)}" stroke="#8b939e" stroke-dasharray="3 3"/>`;
+  for (const se of serier) {
+    const p = se.v.map((v, i) => v == null ? null : `${x(i).toFixed(1)},${y(v).toFixed(1)}`).filter(Boolean);
+    s += `<polyline points="${p.join(" ")}" fill="none" stroke="${se.farg}" stroke-width="${se.tjock || 2}" stroke-linejoin="round" stroke-linecap="round" ${se.streckad ? 'stroke-dasharray="4 3"' : ""}/>`;
+  }
+  const etiketter = serier[0].etiketter || [];
+  if (etiketter.length) {
+    s += `<text x="${pl}" y="${H - 5}" fill="#8b939e" font-size="10">${esc(etiketter[0])}</text>`;
+    s += `<text x="${B - pr}" y="${H - 5}" fill="#8b939e" font-size="10" text-anchor="end">${esc(etiketter.at(-1))}</text>`;
+  }
+  return s + "</svg>";
+}
+
+function markdown(md) {
+  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>")
+    .replace(/\[(.+?)\]\((https?:[^)]+)\)/g, '<a href="$2" target="_blank">$1</a>');
+  const rader = md.split("\n"); let ut = "", i = 0;
+  while (i < rader.length) {
+    const r = rader[i];
+    if (/^\|/.test(r)) {
+      const tab = []; while (i < rader.length && /^\|/.test(rader[i])) tab.push(rader[i++]);
+      const celler = tab.filter(t => !/^\|[\s\-:|]+\|$/.test(t)).map(t => t.replace(/^\||\|$/g, "").split("|").map(c => c.trim()));
+      ut += "<table>" + celler.map((c, j) => "<tr>" + c.map(x => j ? `<td>${inline(x)}</td>` : `<th>${inline(x)}</th>`).join("") + "</tr>").join("") + "</table>";
+      continue;
+    }
+    if (/^- /.test(r)) { ut += "<ul>"; while (i < rader.length && /^- /.test(rader[i])) ut += `<li>${inline(rader[i++].slice(2))}</li>`; ut += "</ul>"; continue; }
+    const h = r.match(/^(#{1,3}) (.*)/);
+    if (h) ut += `<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`;
+    else if (r.trim()) ut += `<p>${inline(r)}</p>`;
+    i++;
+  }
+  return ut;
+}
+
+// ---------- Senaste körningar (GitHub Actions) ----------
+async function korningar(repo, antal = 5) {
+  const d = await hamta(gh(repo, `actions/runs?per_page=${antal}`));
+  return (d.workflow_runs || []).map(r => ({repo, namn: r.name, tid: r.updated_at, status: r.status, resultat: r.conclusion, url: r.html_url}));
+}
+const korIkon = r => r.status !== "completed" ? "<span class='tag gul'>kör nu</span>"
+  : r.resultat === "success" ? "<span class='tag gron'>✓ ok</span>" : `<span class='tag rod'>✗ ${esc(r.resultat || "fel")}</span>`;
+
+// ---------- BYGGTERM ----------
+async function usdcSaldo() {
+  const data = "0x70a08231" + PLANBOK.slice(2).toLowerCase().padStart(64, "0");
+  const r = await fetch(BASE_RPC, {method: "POST", headers: {"content-type": "application/json"},
+    body: JSON.stringify({jsonrpc: "2.0", id: 1, method: "eth_call", params: [{to: USDC_BASE, data}, "latest"]})});
+  const j = await r.json(); return parseInt(j.result, 16) / 1e6;
+}
+
+async function laddaByggterm() {
+  let vaken = false, stat = null, saldo = null;
+  try { await hamta(AGENT_URL + "/", "json", 45000); vaken = true; } catch {}
+  try { stat = await hamta(AGENT_URL + "/api/statistik", "json", 45000); vaken = true; } catch {}
+  try { saldo = await usdcSaldo(); } catch {}
+  if (saldo == null && stat) saldo = stat.kassaPaBlockkedjanUSD;
+
+  prick(["p-bygg", "p-bygg2"], vaken ? "ok" : "fel");
+  $("o-bygg-status").textContent = vaken ? "Live på Render" : "Svarar inte just nu";
+  $("b-status").textContent = vaken ? `Live på ${stat?.natverk || "Render"} · ${AGENT_URL.replace("https://", "")}` :
+    "Agenten svarade inte (den kan behöva en halv minut att vakna). Tryck Uppdatera.";
+  $("o-bygg-tal").textContent = saldo != null ? usd(saldo) + " USDC" : "–";
+  $("o-bygg-text").textContent = stat ? `${stat.forsaljningar} försäljningar · intäkt ${usd(stat.intakterUSD)} · ${stat.termerILager} termer i lager`
+    : "Saldo i plånboken på Base (riktiga pengar)";
+
+  const s = [];
+  if (saldo != null) s.push(["Plånboken (USDC)", usd(saldo)]);
+  if (stat) s.push(["Försäljningar", stat.forsaljningar], ["Intäkter", usd(stat.intakterUSD)], ["Vinst", usd(stat.vinstUSD)], ["Inköp från grossist", stat.inkop]);
+  $("b-siffror").innerHTML = s.map(([a, b]) => `<div class="siffra"><b>${esc(b)}</b><span>${esc(a)}</span></div>`).join("")
+    || "<div class='svag'>Siffrorna visas när agenten svarar.</div>";
+  const tj = Object.entries(stat?.perTjanst || {});
+  $("b-tjanster").innerHTML = tj.length ? "<table><tr><th>Tjänst</th><th class='h'>Antal</th><th class='h'>Intäkt</th></tr>" +
+    tj.map(([n, v]) => `<tr><td>${esc(n)}</td><td class="h">${v.antal}</td><td class="h">${usd(v.intakterUSD)}</td></tr>`).join("") + "</table>"
+    : "Inga försäljningar än – första köpet listar tjänsten på x402-marknaden.";
+
+  try {
+    const k = await korningar("byggterm-agent", 4);
+    $("b-ping").innerHTML = k.map(r => `<li>${korIkon(r)}<div><div>${esc(r.namn)}</div><div class="svag">${sedan(r.tid)}</div></div></li>`).join("") || "<li class='svag'>Inga körningar än</li>";
+  } catch { $("b-ping").innerHTML = "<li class='fel-text'>Kunde inte läsa GitHub just nu</li>"; }
+
+  try {
+    const filer = await hamta(gh("byggterm-agent", "contents/rapporter"));
+    const senaste = filer.filter(f => f.name.endsWith(".md")).map(f => f.name).sort().at(-1);
+    const md = await hamta(raw("byggterm-agent", "rapporter/" + senaste), "text");
+    $("s-datum").textContent = "Rapport " + senaste.replace(".md", "");
+    const delar = md.split(/\n(?=## )/);
+    const topp = delar.find(d => /^## .*Topp/.test(d)) || delar[1] || md;
+    $("s-topp").innerHTML = markdown(topp);
+    $("s-hela").innerHTML = markdown(md);
+  } catch { $("s-topp").innerHTML = "<div class='svag'>Ingen rapport hittades än.</div>"; }
+  return {vaken};
+}
+
+// ---------- TRADING ----------
+const PORTF = [
+  {k: "ai", namn: "AI-portföljen", farg: "#5aa9ff", tjock: 2.6},
+  {k: "enkel", namn: "Enkel", farg: "#b48cff"},
+  {k: "risk", namn: "Risk", farg: "#f2c14e"},
+  {k: "hold", namn: "Gör ingenting", farg: "#3ecf8e"},
+  {k: "jamforelse_index", namn: "Stockholmsbörsen", farg: "#8b939e", streckad: true},
+  {k: "jamforelse_spy", namn: "USA (S&P 500)", farg: "#5b636e", streckad: true},
+];
+async function laddaTrading() {
+  const hist = csv(await hamta(raw("tradingbot", "papper_historik.csv"), "text"));
+  const sista = hist.at(-1);
+  const forsta = k => { const r = hist.find(r => r[k]); return r ? +r[k] : null; };
+  const utv = k => { const f = forsta(k), s = +sista[k]; return f && s ? (s / f - 1) * 100 : null; };
+
+  const dagar = (Date.now() - new Date(sista.datum)) / 864e5;
+  const lage = dagar <= 4 ? "ok" : dagar <= 7 ? "varn" : "fel";
+  prick(["p-trad", "p-trad2"], lage);
+  const ai = utv("ai");
+  $("o-trad-tal").innerHTML = `<span class="${klass(ai)}">${pct(ai)}</span>`;
+  $("o-trad-status").textContent = "Senast " + sista.datum;
+  const idx = utv("jamforelse_index");
+  $("o-trad-text").textContent = `AI-portföljen ${kr(+sista.ai)} · Stockholmsbörsen ${pct(idx)}`;
+  $("t-status").textContent = `Startade med 100 000 kr per portfölj · senaste körning ${sista.datum}`;
+
+  const serier = PORTF.filter(p => hist.some(r => r[p.k])).map(p => {
+    const f = forsta(p.k);
+    return {...p, v: hist.map(r => r[p.k] ? (+r[p.k] / f - 1) * 100 : null), etiketter: hist.map(r => r.datum)};
+  });
+  $("t-graf").innerHTML = linjegraf(serier, {enhet: "%", nolllinje: 0});
+  $("t-legend").innerHTML = serier.map(s => `<span><i style="background:${s.farg}"></i>${s.namn} <b class="${klass(utv(s.k))}">${pct(utv(s.k))}</b></span>`).join("");
+
+  try {
+    const aff = csv(await hamta(raw("tradingbot", "papper_affarer.csv"), "text")).slice(-12).reverse();
+    $("t-affarer").innerHTML = "<tr><th>Datum</th><th>Portfölj</th><th>Aktie</th><th class='h'>Belopp</th></tr>" +
+      aff.map(a => `<tr><td>${esc(a.datum.slice(5))}</td><td>${esc(a.portfolj.replace("-portföljen", ""))}</td><td><span class="${a.handling === "KÖP" ? "plus" : "minus"}">${esc(a.handling === "KÖP" ? "Köp" : "Sälj")}</span> ${esc(a.aktie)}</td><td class="h">${kr(+a.belopp_sek)}</td></tr>`).join("");
+  } catch { $("t-affarer").innerHTML = "<tr><td class='svag'>Kunde inte läsa affärerna</td></tr>"; }
+
+  try {
+    const labb = (await hamta(raw("tradingbot", "labbdagbok.json"))).slice(-5).reverse();
+    const tagg = b => ["infors", "införd", "klarade"].includes(b) ? `<span class='tag gron'>${b === "klarade" ? "klarade testet" : "införd"}</span>` : b === "forkastad" ? "<span class='tag rod'>förkastad</span>" : `<span class='tag gul'>${esc(b || "pågår")}</span>`;
+    $("t-labb").innerHTML = labb.map(l => `<li>${tagg(l.beslut)}<div><b>${esc(l.titel)}</b><div class="svag">${esc(l.datum)} · ${esc(l.sammanfattning || l.fraga)}</div></div></li>`).join("");
+  } catch { $("t-labb").innerHTML = "<li class='svag'>Ingen labbdagbok än</li>"; }
+  return {lage};
+}
+
+// ---------- ATG ----------
+async function laddaAtg() {
+  const spel = csv(await hamta(raw("atg-bot", "data/papperspel.csv"), "text"));
+  const avgjorda = spel.filter(s => s.status === "vunnen" || s.status === "förlorad");
+  const insats = avgjorda.reduce((a, s) => a + +s.insats, 0), utbet = avgjorda.reduce((a, s) => a + +(s.utbetalning || 0), 0);
+  const netto = utbet - insats, vinster = avgjorda.filter(s => s.status === "vunnen").length;
+  const oppna = spel.filter(s => s.status === "öppen" || s.status === "oppen").length;
+
+  $("o-atg-tal").innerHTML = `<span class="${klass(netto)}">${netto >= 0 ? "+" : ""}${kr(netto)}</span>`;
+  $("a-siffror").innerHTML = [["Netto", `<span class="${klass(netto)}">${kr(netto)}</span>`], ["Avkastning", `<span class="${klass(netto)}">${insats ? pct(netto / insats * 100) : "–"}</span>`],
+    ["Spel avgjorda", avgjorda.length], ["Vinster", `${vinster} (${avgjorda.length ? Math.round(vinster / avgjorda.length * 100) : 0} %)`], ["Insatt totalt", kr(insats)], ["Öppna spel", oppna]]
+    .map(([a, b]) => `<div class="siffra"><b>${b}</b><span>${a}</span></div>`).join("");
+
+  let sum = 0; const kurva = avgjorda.map(s => (sum += +(s.utbetalning || 0) - +s.insats));
+  $("a-graf").innerHTML = linjegraf([{v: kurva, farg: netto >= 0 ? "#3ecf8e" : "#f06a6a", etiketter: avgjorda.map(s => s.skapad.slice(5, 10))}], {hojd: 150, nolllinje: 0});
+
+  $("a-senaste").innerHTML = spel.slice(-8).reverse().map(s => {
+    const t = s.status === "vunnen" ? `<span class='tag gron'>+${kr(+s.utbetalning - +s.insats)}</span>` : s.status === "förlorad" ? `<span class='tag rod'>−${kr(+s.insats)}</span>` : "<span class='tag gul'>väntar</span>";
+    return `<li>${t}<div><b>${esc(s.typ)}</b> ${esc(s.kommentar || s.val)}<div class="svag">${esc(s.lopp_id || s.spel_id)} · insats ${kr(+s.insats)}${s.odds ? " · odds " + esc(s.odds) : ""}</div></div></li>`;
+  }).join("");
+
+  try {
+    const arena = csv(await hamta(raw("atg-bot", "data/arena.csv"), "text"));
+    const per = {};
+    for (const r of arena) {
+      if (r.status !== "vunnen" && r.status !== "förlorad") continue;
+      const b = (per[r.bot] ||= {bot: r.bot, n: 0, ins: 0, ut: 0, v: 0});
+      b.n++; b.ins += +r.insats; b.ut += +(r.utbetalning || 0); if (r.status === "vunnen") b.v++;
+    }
+    const lista = Object.values(per).map(b => ({...b, roi: b.ins ? (b.ut - b.ins) / b.ins * 100 : 0})).sort((a, b) => b.roi - a.roi);
+    $("a-arena").innerHTML = "<tr><th>#</th><th>Bot</th><th class='h'>Spel</th><th class='h'>Träff</th><th class='h'>Netto</th><th class='h'>Avk.</th></tr>" +
+      lista.map((b, i) => `<tr><td>${i === 0 ? "🥇" : i === 1 ? "🥈" : i === 2 ? "🥉" : i + 1}</td><td>${esc(b.bot)}</td><td class="h">${b.n}</td><td class="h">${Math.round(b.v / b.n * 100)} %</td><td class="h ${klass(b.ut - b.ins)}">${kr(b.ut - b.ins)}</td><td class="h ${klass(b.roi)}">${pct(b.roi, 0)}</td></tr>`).join("");
+    if (lista[0]) $("o-atg-text").textContent = `Pappersspel netto · bäst i arenan: ${lista[0].bot} (${pct(lista[0].roi, 0)})`;
+  } catch { $("a-arena").innerHTML = "<tr><td class='svag'>Kunde inte läsa arenan</td></tr>"; }
+
+  try {
+    const rh = await hamta(raw("atg-bot", "data/rapporthistorik.json"));
+    const s = rh.at(-1), battre = s.loglik_bot > s.loglik_marknad;
+    $("a-marknad").innerHTML = `<div class="rad"><b class="${battre ? "plus" : "minus"}">${battre ? "Boten gissar bättre än spelarna ✓" : "Spelarna gissar fortfarande bättre"}</b><span class="svag">${esc(s.datum)}</span></div>
+      <div class="svag" style="margin-top:4px">Testat på ${s.testlopp} lopp. Bot ${s.loglik_bot.toFixed(4).replace(".", ",")} mot marknaden ${s.loglik_marknad.toFixed(4).replace(".", ",")} (närmare noll = bättre).</div>` +
+      linjegraf([{v: rh.map(r => (r.loglik_bot - r.loglik_marknad) * 1000), farg: "#5aa9ff", etiketter: rh.map(r => r.datum.slice(5))}], {hojd: 120, nolllinje: 0}) +
+      "<div class='svag'>Försprång mot marknaden vecka för vecka (över streckad linje = boten bättre)</div>";
+  } catch { $("a-marknad").textContent = "Ingen veckorapport än."; }
+
+  try {
+    const v = await hamta(raw("atg-bot", "data/vecka.json"));
+    const nu = Date.now();
+    $("a-kommande").innerHTML = v.spel.filter(s => new Date(s.start) > nu - 3 * 36e5).slice(0, 6).map(s =>
+      `<li><span class="tag">${esc(s.typ)}</span><div><b>${esc(s.bana)}</b> · ${datumKort(s.start)}<div class="svag">${s.jackpott ? "💰 Jackpott " + kr(s.jackpott) + " · " : ""}omsättning ${kr(s.omsattning || 0)}</div></div></li>`).join("") || "<li class='svag'>Inga spel planerade</li>";
+  } catch { $("a-kommande").innerHTML = "<li class='svag'>Kunde inte läsa veckans spel</li>"; }
+
+  let lage = "ok", sist = null;
+  try {
+    const k = await korningar("atg-bot", 1); sist = k[0];
+    lage = !sist ? "varn" : sist.resultat === "success" || sist.status !== "completed" ? ((Date.now() - new Date(sist.tid)) / 36e5 < 14 ? "ok" : "varn") : "fel";
+  } catch { lage = "varn"; }
+  prick(["p-atg", "p-atg2"], lage);
+  $("o-atg-status").textContent = sist ? "Körde " + sedan(sist.tid) : `${avgjorda.length} spel avgjorda`;
+  $("a-status").textContent = sist ? `Senaste körning ${sedan(sist.tid)} · körs 09:40, 14:10 och 18:40` : "";
+  return {lage};
+}
+
+// ---------- Aktivitetsflöde ----------
+async function laddaAktivitet() {
+  const namn = {"byggterm-agent": "🏗️ Byggterm", "tradingbot": "📈 Trading", "atg-bot": "🐎 ATG"};
+  const res = await Promise.allSettled(Object.keys(namn).map(r => korningar(r, 6)));
+  let alla = res.flatMap(r => r.status === "fulfilled" ? r.value : []);
+  // Håll vaken-pingen körs var 10:e min – visa bara den senaste så att den inte dränker resten
+  const ping = alla.filter(r => /vaken/i.test(r.namn));
+  alla = alla.filter(r => !/vaken/i.test(r.namn)).concat(ping.slice(0, 1));
+  alla.sort((a, b) => new Date(b.tid) - new Date(a.tid));
+  $("aktivitet").innerHTML = alla.slice(0, 10).map(r => `<li>${korIkon(r)}<div><div><b>${namn[r.repo]}</b> · ${esc(r.namn)}</div><div class="svag">${sedan(r.tid)} · <a href="${esc(r.url)}" target="_blank">logg</a></div></div></li>`).join("")
+    || "<li class='svag'>Kunde inte läsa GitHub just nu (försök igen om en stund)</li>";
+}
+
+// ---------- Start ----------
+function visa(vy) {
+  document.querySelectorAll(".vy").forEach(v => v.classList.toggle("aktiv", v.id === "vy-" + vy));
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("aktiv", b.dataset.vy === vy));
+  scrollTo(0, 0);
+}
+async function laddaAllt(knapp = false) {
+  tvinga.nu = knapp;
+  $("uppdaterad").textContent = "Hämtar …";
+  const fel = (id, e) => { $(id).textContent = "Kunde inte hämta: " + e.message; };
+  await Promise.allSettled([
+    laddaByggterm().catch(e => fel("o-bygg-status", e)),
+    laddaTrading().catch(e => { prick(["p-trad", "p-trad2"], "fel"); fel("o-trad-status", e); }),
+    laddaAtg().catch(e => { prick(["p-atg", "p-atg2"], "fel"); fel("o-atg-status", e); }),
+    laddaAktivitet().catch(() => {}),
+  ]);
+  $("uppdaterad").textContent = "Uppdaterad " + new Date().toLocaleTimeString("sv-SE", {hour: "2-digit", minute: "2-digit"});
+}
+laddaAllt();
+setInterval(() => { if (!document.hidden) laddaAllt(); }, 5 * 60000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) laddaAllt(); });
+</script>
+</body>
+</html>
