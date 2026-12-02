@@ -1,0 +1,17 @@
+{
+  "name": "agentkollen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agentkollen som Android-app (Capacitor). Webbkoden ligger i ../docs/agenter.",
+  "scripts": {
+    "webb": "rm -rf www && mkdir www && cp ../docs/agenter/* www/"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}

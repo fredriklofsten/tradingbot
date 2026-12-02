@@ -1,0 +1,7 @@
+{
+  "appId": "se.fredriklofsten.agentkollen",
+  "appName": "Agentkollen",
+  "webDir": "www",
+  "backgroundColor": "#0f1216",
+  "android": { "backgroundColor": "#0f1216" }
+}

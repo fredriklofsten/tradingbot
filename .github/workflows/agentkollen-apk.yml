@@ -1,0 +1,61 @@
+# Bygger Agentkollen som Android-app (APK) och lägger den under Releases.
+name: Bygg Agentkollen-appen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/agenter/**"
+      - "agentkollen-app/**"
+      - ".github/workflows/agentkollen-apk.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: agentkollen-app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Förbered appen
+        run: |
+          npm install --no-audit --no-fund
+          npm run webb
+          npx cap add android
+          npx @capacitor/assets generate --android --iconBackgroundColor '#0f1216' --splashBackgroundColor '#0f1216' || echo "Ikoner kunde inte skapas – standardikon används"
+          npx cap sync android
+
+      - name: Versionsnummer
+        run: |
+          sed -i "s/versionCode 1$/versionCode ${{ github.run_number }}/" android/app/build.gradle
+          sed -i "s/versionName \"1.0\"/versionName \"1.${{ github.run_number }}\"/" android/app/build.gradle
+          grep -E "versionCode|versionName" android/app/build.gradle
+
+      - name: Bygg APK
+        run: |
+          mkdir -p ~/.android && cp agentkollen.keystore ~/.android/debug.keystore
+          cd android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon -q
+          cp app/build/outputs/apk/debug/app-debug.apk ../Agentkollen.apk
+
+      - name: Lägg upp under Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete agentkollen --yes --cleanup-tag || true
+          gh release create agentkollen Agentkollen.apk \
+            --title "Agentkollen (Android) v1.${{ github.run_number }}" \
+            --notes "Ladda ner Agentkollen.apk på telefonen och öppna filen för att installera. Byggd $(date '+%F %H:%M')." \
+            --latest=false
