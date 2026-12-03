@@ -4,6 +4,7 @@ AI-tradingbot v2 – två låtsasportföljer sida vid sida.
   AI-portföljen:   äger alla aktier, men lägger MER pengar i de aktier AI-modellen
                    (och nyheterna) tror mest på, och mindre i de den tror minst på.
   Enkla portföljen: lika mycket i alla aktier. Ingen AI.
+  Försiktig AI:     som AI-portföljen men AI:n flyttar bara hälften så mycket (start 2026-12-03).
   Båda:            halverar insatsen i en marknad (USA/Sverige) när marknaden ligger
                    under sitt 200-dagars snitt. Ombalanserar en gång i månaden.
 
@@ -70,7 +71,10 @@ F_PRED = os.path.join(DIR, "prediktioner.csv")
 F_BACKTEST = os.path.join(DIR, "backtest.json")
 F_REPORT = os.path.join(DIR, "rapport.html")
 PORTS = {"ai": "AI-portföljen", "enkel": "Enkla portföljen", "risk": "Risk-portföljen",
-         "hold": "Gör ingenting"}
+         "hold": "Gör ingenting", "ai_halv": "Försiktig AI"}
+# Portföljer som använder en annan portföljs regler med egna inställningar.
+# "Försiktig AI" = AI-forskarens idé "Låt AI:n bestämma mindre" (klarade testet 2026-11-23).
+PORT_MODE = {"ai_halv": ("ai", {"tilt": 0.5})}
 INDEX_FUND = "ACWI"   # global indexfond (MSCI All Country World) som måttstock
 F_NEWS = os.path.join(DIR, "nyheter_arkiv.csv")
 F_SHORT = os.path.join(DIR, "blankning.csv")
@@ -216,6 +220,107 @@ def build_panel() -> tuple[pd.DataFrame, list]:
     return p, feats
 
 
+# ---------------- Fler signaler (testas av AI-forskaren innan de används) ----------------
+BRANSCH = {"AAPL": "teknik", "MSFT": "teknik", "NVDA": "teknik", "GOOGL": "teknik", "META": "teknik",
+           "ERIC-B.ST": "teknik", "HEXA-B.ST": "teknik", "EVO.ST": "teknik",
+           "AMZN": "handel", "WMT": "handel", "HD": "handel", "HM-B.ST": "handel",
+           "JPM": "bank", "V": "bank", "SEB-A.ST": "bank", "SHB-A.ST": "bank", "SWED-A.ST": "bank",
+           "INVE-B.ST": "bank",
+           "JNJ": "halsa", "UNH": "halsa", "AZN.ST": "halsa",
+           "PG": "dagligvaror", "KO": "dagligvaror", "ESSITY-B.ST": "dagligvaror",
+           "XOM": "energi", "TELIA.ST": "telekom",
+           "VOLV-B.ST": "industri", "ATCO-A.ST": "industri", "ABB.ST": "industri", "SAND.ST": "industri",
+           "ASSA-B.ST": "industri", "SKF-B.ST": "industri", "ALFA.ST": "industri"}
+EXTRA = ["utd_avk", "har_utdelning", "beta_250", "egen_svang_60", "max_dag_20", "volym_trend",
+         "bransch_rel_60d", "bransch_avk_60d", "manad"]
+EXTRA_RANK = ["utd_avk", "beta_250", "egen_svang_60", "max_dag_20", "volym_trend", "bransch_rel_60d"]
+
+
+def load_dividend_yield(t: str) -> pd.Series:
+    """Utdelningar senaste 12 månaderna delat med (ojusterat) pris. Känt dagen efter x-dagen."""
+    import yfinance as yf
+    df = yf.download(t, start=START, auto_adjust=False, actions=True, progress=False)
+    if isinstance(df.columns, pd.MultiIndex):
+        df.columns = df.columns.get_level_values(0)
+    div = df["Dividends"].fillna(0) if "Dividends" in df else pd.Series(0.0, index=df.index)
+    return (div.rolling("365D").sum() / df["Close"]).shift(1)
+
+
+def add_extra_features(p: pd.DataFrame) -> tuple[pd.DataFrame, list]:
+    """Signaler utöver kursrörelserna: utdelning, beta, bolagets egna svängningar, 'lotteriaktier'
+    (stora enskilda dagar), volymtrend, bransch och årstid. Allt finns bakåt till år 2000."""
+    frames = []
+    for t in p["aktie"].unique():
+        df = load_data(t)
+        c, v = df["Close"], df["Volume"]
+        rm = load_data(market_of(t))["Close"].reindex(df.index).ffill().pct_change()
+        r = c.pct_change()
+        f = pd.DataFrame(index=df.index)
+        f["beta_250"] = r.rolling(250).cov(rm) / rm.rolling(250).var()
+        f["egen_svang_60"] = (r - rm).rolling(60).std()
+        f["max_dag_20"] = r.rolling(20).max()
+        f["volym_trend"] = v.rolling(20).mean() / v.rolling(120).mean() - 1
+        try:
+            f["utd_avk"] = load_dividend_yield(t).reindex(df.index).ffill(limit=5)
+        except Exception as e:
+            print(f"   {t}: utdelningar gick inte att hämta ({e})")
+            f["utd_avk"] = np.nan
+        f["aktie"] = t
+        frames.append(f)
+    x = pd.concat(frames)
+    x.index.name = "Date"
+    p = p.merge(x.reset_index(), on=["Date", "aktie"], how="left")
+    p["har_utdelning"] = (p["utd_avk"] > 0).astype(float).where(p["utd_avk"].notna())
+    p["bransch"] = p["aktie"].map(BRANSCH).fillna("ovrigt")
+    p["bransch_avk_60d"] = p.groupby(["Date", "bransch"])["avk_60d"].transform("median")
+    p["bransch_rel_60d"] = p["avk_60d"] - p["bransch_avk_60d"]
+    p["manad"] = p["Date"].dt.month
+    p = p.drop(columns="bransch").replace([np.inf, -np.inf], np.nan)
+    for c in EXTRA_RANK:
+        p[c + "_rank"] = p.groupby(["Date", "se"])[c].rank(pct=True)
+    return p, EXTRA + [c + "_rank" for c in EXTRA_RANK]
+
+
+# ---------------- Nyckeltal (sparas varje dag för framtida träning) ----------------
+F_FUND = os.path.join(DIR, "nyckeltal_arkiv.csv")
+FUND_KEYS = {"trailingPE": "pe", "forwardPE": "pe_framat", "priceToBook": "p_b",
+             "enterpriseToEbitda": "ev_ebitda", "profitMargins": "vinstmarginal",
+             "returnOnEquity": "avk_eget_kapital", "revenueGrowth": "forsaljningstillvaxt",
+             "earningsGrowth": "vinsttillvaxt", "debtToEquity": "skuld_eget_kapital",
+             "dividendYield": "direktavkastning", "payoutRatio": "utdelningsandel",
+             "recommendationMean": "analytiker_betyg", "numberOfAnalystOpinions": "antal_analytiker",
+             "targetMeanPrice": "riktkurs", "currentPrice": "pris", "shortPercentOfFloat": "blankning_us"}
+
+
+def save_fundamentals(tickers, today: str):
+    """Nyckeltal och nästa rapportdag. Gratisdata finns bara för idag, inte bakåt i tiden, så boten
+    bygger upp en egen historik dag för dag. När den räcker kan AI-forskaren testa om den hjälper."""
+    import yfinance as yf
+    if os.path.exists(F_FUND) and (pd.read_csv(F_FUND, usecols=["datum"])["datum"] == today).any():
+        return
+    rows = []
+    for t in tickers:
+        try:
+            tk = yf.Ticker(t)
+            info = tk.info or {}
+            row = {"datum": today, "aktie": t}
+            for k, n in FUND_KEYS.items():
+                v = info.get(k)
+                row[n] = float(v) if isinstance(v, (int, float)) else None
+            try:
+                cal = tk.calendar or {}
+                ed = cal.get("Earnings Date") if isinstance(cal, dict) else None
+                row["nasta_rapport"] = str(ed[0]) if ed else None
+            except Exception:
+                row["nasta_rapport"] = None
+            if any(row.get(n) is not None for n in list(FUND_KEYS.values()) + ["nasta_rapport"]):
+                rows.append(row)
+        except Exception as e:
+            print(f"   {t}: nyckeltal gick inte att hämta ({e})")
+    append_csv(F_FUND, rows)
+    print(f"   nyckeltal sparade för {len(rows)} av {len(tickers)} aktier")
+
+
 def risk_feats(feats):
     return feats + MACRO
 
@@ -342,8 +447,9 @@ def walk_forward(p: pd.DataFrame, feats: list, model_fn=None, risk=True, verbose
         tr = p[p["Date"] < start - pd.Timedelta(days=35)].dropna(subset=["y"])
         te = (p["Date"] >= start) & (p["Date"] < end)
         if te.any():
-            m = model_fn().fit(tr[feats], tr["y"])
-            p.loc[te, "prob"] = m.predict_proba(p.loc[te, feats])[:, 1]
+            fc = [f for f in feats if tr[f].notna().any()]  # t.ex. blankning finns först från 2012
+            m = model_fn().fit(tr[fc], tr["y"])
+            p.loc[te, "prob"] = m.predict_proba(p.loc[te, fc])[:, 1]
             if risk:
                 trv = p[p["Date"] < start - pd.Timedelta(days=35)].dropna(subset=["log_fwd_vol"])
                 mv = new_risk_model().fit(trv[rf], trv["log_fwd_vol"])
@@ -507,6 +613,10 @@ IDEAS = [
     {"id": "filter_ut", "titel": "Gå ur helt i nedgångar",
      "fraga": "Är det bättre att sälja allt (i stället för hälften) när börsen är under sitt 200-dagars snitt?",
      "portfolj": "enkel", "cfg": {"filter_factor": 0.0}},
+    {"id": "fler_signaler", "titel": "Ge AI:n mer data",
+     "fraga": "Blir AI:n bättre av att också se utdelning, beta, bolagets egna svängningar, stora enskilda "
+              "kursdagar, volymtrend, bransch och årstid?",
+     "portfolj": "ai", "modell": "fler_signaler", "cfg": {}},
     {"id": "reb40", "titel": "Byt innehav mer sällan",
      "fraga": "Blir det bättre att ombalansera varannan månad, så att courtaget blir lägre?",
      "portfolj": "enkel", "cfg": {"reb_days": 40}},
@@ -567,12 +677,22 @@ def research_step(p, feats, q):
         fr = [f for f in feats if f.endswith("_rank")] + ["se"]
         qq, _ = walk_forward(p, fr, risk=False)
         qq = qq.merge(q[["Date", "aktie", "pred_vol"]], on=["Date", "aktie"], how="left", suffixes=("_x", ""))
+    elif idea.get("modell") == "fler_signaler":
+        p2, extra = add_extra_features(p)
+        extra += ["blankning"] if "blankning" in p2 else []  # blankningen har bara styrt vikterna hittills
+        qq, _ = walk_forward(p2, feats + extra, risk=False)
+        qq = qq.merge(q[["Date", "aktie", "pred_vol"]], on=["Date", "aktie"], how="left", suffixes=("_x", ""))
     base = simulate(q, base_mode)
     var = simulate(qq, idea.get("mode", base_mode), idea["cfg"], score_col=score)
     dev_b, dev_v = stats(base.loc[DEV_START:DEV_END]), stats(var.loc[DEV_START:DEV_END])
     entry = {"id": idea["id"], "datum": datetime.now().strftime("%Y-%m-%d"), "titel": idea["titel"],
              "fraga": idea["fraga"], "portfolj": PORTS.get(base_mode, base_mode),
              "utveckling": {"fore": dev_b, "efter": dev_v}}
+    if idea.get("modell"):  # ny modell: hur ofta valde den rätt (AUC, 0,5 = slumpen)?
+        def auc_of(d):
+            d = d[(d["Date"] >= DEV_START) & (d["Date"] <= DEV_END)].dropna(subset=["y", "prob"])
+            return float(roc_auc_score(d["y"], d["prob"])) if d["y"].nunique() == 2 else None
+        entry["traff"] = {"fore": auc_of(q), "efter": auc_of(qq)}
     if dev_v["sharpe"] - dev_b["sharpe"] >= MIN_GAIN:
         lk_b, lk_v = stats(base.loc[LOCKED_START:]), stats(var.loc[LOCKED_START:])
         entry["kontroll"] = {"fore": lk_b, "efter": lk_v}
@@ -591,6 +711,10 @@ def summarize_entry(e) -> str:
     fp = lambda x: f"{x * 100:+.1f}".replace(".", ",").replace("-", "−") + " %"
     txt = (f"På {DEV_START[:4]}–2023 gav idén {fp(a['arlig'])} per år mot {fp(f['arlig'])} för nuvarande "
            f"{e['portfolj']}, och värsta fallet blev {fp(a['max_ras'])} mot {fp(f['max_ras'])}.")
+    tr = e.get("traff") or {}
+    if tr.get("fore") is not None and tr.get("efter") is not None:
+        txt += (f" AI:ns träffsäkerhet (AUC, där 0,50 är slumpen) gick från {tr['fore']:.3f} till "
+                f"{tr['efter']:.3f}.").replace("0.", "0,")
     if e["beslut"] == "forkastad":
         txt += " Det räckte inte som förbättring, så idén förkastas."
     elif e["beslut"] == "foll_i_kontroll":
@@ -695,6 +819,12 @@ def load_portfolio():
     if os.path.exists(F_PORTFOLIO):
         pf = json.load(open(F_PORTFOLIO))
         if pf.get("version") == VERSION:
+            for k in PORTS:  # nya portföljer startar med 100 000 kr den dag de läggs till
+                if k not in pf["portfoljer"]:
+                    print(f"Lägger till ny portfölj: {PORTS[k]}")
+                    pf["portfoljer"][k] = {"kassa": START_CASH, "innehav": {}, "senast_ombalans": None,
+                                           "senaste_filter": None,
+                                           "start": datetime.now().strftime("%Y-%m-%d")}
             return pf
         if pf.get("version") in (2, 3, 4, 5, 6):
             # Behåll befintliga portföljer, lägg till de som saknas
@@ -791,6 +921,10 @@ def cmd_papper():
             old = pd.read_csv(F_NEWS)
             new = new[~(new["aktie"] + new["rubrik"]).isin(old["aktie"] + old["rubrik"])]
         append_csv(F_NEWS, new.to_dict("records"))
+    try:
+        save_fundamentals(list(last.index), today)
+    except Exception as e:
+        print(f"   Nyckeltalen gick inte att spara ({e})")
     # Affärerna styrs bara av den testade AI-modellen. Nyheterna sparas och utvärderas separat
     # (facit "med nyheter") innan de får påverka något.
     scores = pd.Series({s["aktie"]: s["ml"] for s in sigs})
@@ -837,7 +971,8 @@ def cmd_papper():
         due = (last_reb is None or (pd.Timestamp(today) - pd.Timestamp(last_reb)).days >= 28
                or port["senaste_filter"] != below) and not missing
         if due:
-            w = target_weights(scores, below, key, pred_vol, blank)
+            mode, cfg = PORT_MODE.get(key, (key, None))
+            w = target_weights(scores, below, mode, pred_vol, blank, cfg)
             for t in sorted(w.index, key=lambda t: w[t] * equity - hold.get(t, 0) * prices[t]):
                 diff = w[t] * equity - hold.get(t, 0) * prices[t]
                 if abs(diff) < MIN_TRADE * equity:
@@ -904,6 +1039,9 @@ PORT_INFO = {
              "kort": "Mindre pengar i aktier som AI:n tror kommer svänga mycket."},
     "hold": {"namn": "Gör ingenting", "farg": "#6c757d",
              "kort": "Köpte alla 33 aktier första dagen och rör dem aldrig. Måttstocken att slå."},
+    "ai_halv": {"namn": "Försiktig AI", "farg": "#ae3ec9",
+                "kort": "Som AI-portföljen, men AI:n får bara flytta hälften så mycket pengar. "
+                        "AI-forskarens idé, nu provad på riktigt."},
 }
 
 FEATURE_NAMES = {
@@ -917,6 +1055,10 @@ FEATURE_NAMES = {
     "fran_arshogsta": "avstånd till årshögsta", "marknad_avk_20d": "börsens senaste månad",
     "marknad_avst_ma200": "börsens läge mot 200-dagars snitt",
     "relativ_styrka_60d": "styrka jämfört med börsen", "se": "svensk eller amerikansk aktie",
+    "utd_avk": "utdelning", "har_utdelning": "om bolaget delar ut", "beta_250": "hur mycket den följer börsen",
+    "egen_svang_60": "bolagets egna svängningar", "max_dag_20": "största dagsuppgång senaste månaden",
+    "volym_trend": "om handeln ökar", "bransch_rel_60d": "styrka jämfört med branschen",
+    "bransch_avk_60d": "branschens senaste kvartal", "manad": "årstid", "blankning": "blankning",
 }
 
 
@@ -924,6 +1066,9 @@ def feature_name(n: str) -> str:
     base = n.replace("_rank", "")
     name = FEATURE_NAMES.get(base, base)
     return name + (" (jämfört med de andra)" if n.endswith("_rank") else "")
+
+
+ANTAL = {2: "Två", 3: "Tre", 4: "Fyra", 5: "Fem", 6: "Sex", 7: "Sju"}
 
 
 def kr(x) -> str:
@@ -962,7 +1107,8 @@ def luck_section(h: pd.DataFrame) -> str:
     """HTML-sektion 'Skicklighet eller tur?' för rapporten."""
     rows = ""
     for port, base, label in (("ai", "enkel", "AI-portföljen mot enkla portföljen"),
-                              ("risk", "enkel", "Risk-portföljen mot enkla portföljen")):
+                              ("risk", "enkel", "Risk-portföljen mot enkla portföljen"),
+                              ("ai_halv", "ai", "Försiktig AI mot AI-portföljen")):
         t = luck_test(h, port, base)
         if not t["dagar"]:
             continue
@@ -1005,9 +1151,18 @@ def cmd_rapport():
     if keys:
         last = h.iloc[-1]
         vals = {k: float(last[k]) for k in keys if pd.notna(last[k])}
+        late = {}  # portföljer som startade senare än de andra: jämför med AI-portföljen sedan dess
+        for k in keys:
+            s0 = (pf or {}).get("portfoljer", {}).get(k, {}).get("start")
+            col_k = h[k]
+            first = col_k.first_valid_index()
+            if s0 and first is not None and first > 0 and "ai" in h:
+                a0, a1 = h["ai"].iloc[first], h["ai"].iloc[-1]
+                late[k] = (s0, (a1 / a0 - 1) if pd.notna(a0) and pd.notna(a1) and a0 else None)
         ranking = sorted(vals, key=lambda k: -vals[k])
-        spread = (vals[ranking[0]] - vals[ranking[-1]]) / START_CASH
-        leader = PORT_INFO[ranking[0]]["namn"]
+        fair = [k for k in ranking if k not in late] or ranking  # senkomlingar räknas inte i ledningen
+        spread = (vals[fair[0]] - vals[fair[-1]]) / START_CASH
+        leader = PORT_INFO[fair[0]]["namn"]
         days = len(h)
         if spread < 0.002:
             headline = "Jämnt lopp än så länge"
@@ -1023,17 +1178,23 @@ def cmd_rapport():
         hi = max(list(vals.values()) + ([spy] if spy else [])) / START_CASH - 1
         span = max(abs(lo), abs(hi), 0.01)
         lanes = ""
-        for pos, k in enumerate(ranking, 1):
+        order = fair + [k for k in ranking if k not in fair]  # nya portföljer sist, utan placering
+        for pos, k in enumerate(order, 1):
             info, v = PORT_INFO[k], vals[k]
             r = v / START_CASH - 1
             width = 50 + 50 * r / span  # 50 % = startlinjen
+            desc = info["kort"]
+            if k in late:
+                s0, ai_r = late[k]
+                desc += f" Startade {s0}" + (f". AI-portföljen sedan dess: {signed_pct(ai_r * 100, 2)}."
+                                             if ai_r is not None else ".")
             lanes += f"""
 <li class="lane" style="--c:{info['farg']}">
-  <div class="lane-head"><span class="place">{pos}</span><span class="pname">{info['namn']}</span>
+  <div class="lane-head"><span class="place">{'ny' if k in late else pos}</span><span class="pname">{info['namn']}</span>
     <span class="pval">{kr(v)}</span></div>
   <div class="track"><div class="startline"></div><div class="runner" style="left:{width:.1f}%"></div></div>
   <div class="lane-foot"><span class="{'up' if r >= 0 else 'down'}">{signed_pct(r * 100, 2)}</span>
-    <span class="desc">{info['kort']}</span></div>
+    <span class="desc">{esc(desc)}</span></div>
 </li>"""
         bench = ("en global indexfond (hela världens börser)" if col == "jamforelse_index"
                  else "hela den amerikanska börsen (SPY)")
@@ -1042,7 +1203,7 @@ def cmd_rapport():
                    if spy else "")
         sec.append(f"""
 <section class="race" aria-labelledby="race-h">
-  <p class="kicker">Fyra portföljer, 100&nbsp;000 låtsaskronor var, start {esc(pf['start'] if pf else '')}</p>
+  <p class="kicker">{ANTAL.get(len(keys), len(keys))} portföljer, 100&nbsp;000 låtsaskronor var, start {esc(pf['start'] if pf else '')}</p>
   <h1 id="race-h">{headline}</h1>
   <p class="lede">{sub}</p>
   <ol class="lanes">{lanes}</ol>
