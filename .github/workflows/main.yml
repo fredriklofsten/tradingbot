@@ -1,43 +1,79 @@
 name: Daglig papperstrading
+# GitHubs schema är opålitligt: körningar har startat upp till 13 timmar sent och ibland inte alls.
+# Därför finns många starttider. Första körningen efter att börserna stängt gör jobbet, de andra
+# ser att börsdagen redan är klar (senast_kord.txt) och avslutar på några sekunder.
 on:
   schedule:
-    - cron: "40 21 * * 1-5"   # 22:40 svensk vintertid, efter att både Stockholm och USA stängt
+    - cron: "40 21 * * 1-5"         # 22:40 svensk vintertid, efter att både Stockholm och USA stängt
+    - cron: "10,40 22,23 * * 1-5"   # reserv samma kväll
+    - cron: "10,40 0-5 * * 2-6"     # reserv natten efter
+    - cron: "15 6-15 * * 2-6"       # reserv dagen efter (räknas fortfarande som gårdagens börsdag)
   workflow_dispatch:
 permissions:
   contents: write
   issues: write
+concurrency:
+  group: tradingbot
+  cancel-in-progress: false
 jobs:
   kor:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     env:
       TZ: Europe/Stockholm
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Redan gjort för den här börsdagen?
+        id: koll
+        run: |
+          # Börsdagen = idag om klockan är efter 18, annars föregående vardag
+          if [ "$(date +%H)" -ge 18 ]; then d=$(date +%F); else d=$(date -d yesterday +%F); fi
+          while [ "$(date -d "$d" +%u)" -gt 5 ]; do d=$(date -d "$d -1 day" +%F); done
+          echo "dag=$d" >> "$GITHUB_OUTPUT"
+          if [ "$(cat senast_kord.txt 2>/dev/null)" = "$d" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "Börsdagen $d är redan klar – inget att göra."
+            echo "kor=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "kor=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.koll.outputs.kor == 'true'
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - name: Backtest varje måndag (eller första gången)
-        run: '[ "$(date +%u)" = "1" ] || [ ! -f backtest.json ] && python tradingbot.py backtest || true'
+          cache: pip
+      - if: steps.koll.outputs.kor == 'true'
+        run: pip install -r requirements.txt
+      - name: Backtest och AI-forskaren (varje dag – en ny förregistrerad idé per dag)
+        if: steps.koll.outputs.kor == 'true'
+        run: python tradingbot.py backtest || true
       - name: Handla och bygg rapport
+        if: steps.koll.outputs.kor == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python tradingbot.py allt
       - name: Spara resultat
+        if: steps.koll.outputs.kor == 'true'
         run: |
+          echo "${{ steps.koll.outputs.dag }}" > senast_kord.txt
           git config user.name "tradingbot"
           git config user.email "tradingbot@users.noreply.github.com"
           git add -A
-          git commit -m "Papperstrading $(date +%F)" || echo "inget nytt"
-          git push
-      - name: Larma om något gick fel
+          git commit -m "Papperstrading ${{ steps.koll.outputs.dag }}" || echo "inget nytt"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push && exit 0; sleep 10; done
+          exit 1
+      - name: Larma om något gick fel (en gång, inte vid varje reservkörning)
         if: failure()
         uses: actions/github-script@v7
         with:
           script: |
+            const dag = new Date().toISOString().slice(0, 10);
+            const titel = `Tradingboten kraschade ${dag}`;
+            const oppna = await github.rest.issues.listForRepo({owner: context.repo.owner, repo: context.repo.repo, state: "open"});
+            if (oppna.data.some(i => i.title === titel)) return;
             const url = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
             await github.rest.issues.create({
-              owner: context.repo.owner, repo: context.repo.repo,
-              title: `Tradingboten kraschade ${new Date().toISOString().slice(0, 10)}`,
-              body: `Den dagliga körningen misslyckades, så portföljerna och appen uppdaterades inte idag.\n\nSe felet här: ${url}\n\nSkicka länken till Claude så fixar vi det.`
+              owner: context.repo.owner, repo: context.repo.repo, title: titel,
+              body: `Den dagliga körningen misslyckades, så portföljerna och appen uppdaterades inte. Boten försöker igen var 30:e minut.\n\nSe felet här: ${url}\n\nSkicka länken till Claude så fixar vi det.`
             });

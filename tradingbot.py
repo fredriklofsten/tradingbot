@@ -587,7 +587,7 @@ def cmd_backtest():
     try:
         lab = load_lab()
         last = pd.Timestamp(lab[-1]["datum"]) if lab else None
-        if last is None or (pd.Timestamp.today() - last).days >= 6:  # en idé per vecka
+        if last is None or (pd.Timestamp.today().normalize() - last).days >= 1:  # en idé per dag (förut per vecka)
             research_step(p, feats, q)
     except Exception as e:
         print(f"Forskningssteget misslyckades: {e}")
@@ -943,7 +943,9 @@ def cmd_papper():
         mk[key] = float(c.iloc[-1] / c.rolling(200).mean().iloc[-1] - 1)
     below = {k: v < 0 for k, v in mk.items()}
 
-    all_trades, hist_row = [], {"datum": today}
+    # Historiken dateras med börsdagen kursen gäller (inte dagen körningen råkade starta),
+    # så att en sen körning efter midnatt inte hamnar på fel dag
+    all_trades, hist_row = [], {"datum": last_date}
     for key, label in PORTS.items():
         port = pf["portfoljer"][key]
         hold = {t: float(n) for t, n in port["innehav"].items()}
@@ -1014,7 +1016,7 @@ def cmd_papper():
     append_csv(F_TRADES, all_trades)
     hist = pd.read_csv(F_HISTORY) if os.path.exists(F_HISTORY) else pd.DataFrame()
     if len(hist) and "datum" in hist:
-        hist = hist[hist["datum"] != today]
+        hist = hist[hist["datum"] != last_date]
     pd.concat([hist, pd.DataFrame([hist_row])]).to_csv(F_HISTORY, index=False)
     old = pd.read_csv(F_PRED) if os.path.exists(F_PRED) else pd.DataFrame()
     new = pd.DataFrame([{k: s[k] for k in ("datum", "aktie", "pris", "ml", "nyheter", "poang")}
