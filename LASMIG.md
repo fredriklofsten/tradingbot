@@ -14,3 +14,11 @@ Webbappen ligger i `docs/` och uppdateras automatiskt varje vardag 22:40 (svensk
 
 Appen finns sedan på https://DITTNAMN.github.io/tradingbot/
 Öppna den i mobilen → Dela → "Lägg till på hemskärmen".
+
+## Tradingstilar (stilar.py)
+
+Boten övar på fem sätt att handla med låtsaspengar, tre varianter var med 100 000 kr per variant:
+scalping (minutdata, svenska aktier), daytrading (öppningsintervall-utbrott på 5-minutersdata), swingtrading
+(köp dippar i uppåttrend, håll 2–15 dagar), copy trading (hedgefonderna via GURU, Warren Buffett via BRK-B)
+och algotrading (= AI-portföljen). Alla avgifter räknas med. Resultaten syns i appen under "Tradingstilar".
+Filer: `stilar_konton.json`, `stilar_historik.csv`, `stilar_affarer.csv`.

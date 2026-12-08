@@ -1303,6 +1303,11 @@ def cmd_rapport():
     if len(h):
         sec.append(luck_section(h))
         sec.append(live_section(h))
+        try:
+            import stilar
+            sec.append(stilar.sektion(h, esc))
+        except Exception as e:
+            print("Tradingstilarna kunde inte visas:", e)
 
     # ---- Idag i korthet ----
     if pf:

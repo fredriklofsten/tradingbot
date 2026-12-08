@@ -48,6 +48,9 @@ jobs:
       - name: Backtest och AI-forskaren (varje dag – en ny förregistrerad idé per dag)
         if: steps.koll.outputs.kor == 'true'
         run: python tradingbot.py backtest || true
+      - name: Tradingstilar (scalping, daytrading, swing, copy trading) med låtsaspengar
+        if: steps.koll.outputs.kor == 'true'
+        run: python stilar.py ${{ steps.koll.outputs.dag }} || true
       - name: Handla och bygg rapport
         if: steps.koll.outputs.kor == 'true'
         env:
