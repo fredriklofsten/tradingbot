@@ -1136,6 +1136,85 @@ def luck_section(h: pd.DataFrame) -> str:
             f"<ul class='luck'>{rows}</ul></section>")
 
 
+# ---------- Liveläge: riktiga pengar, låst tills boten bevisat sig ----------
+F_LIVE = "live.json"
+LIVE = {
+    "portfolj": "ai",          # portföljen som får handla på riktigt när spärren släpper
+    "belopp": 500,             # kr i riktiga pengar att börja med
+    "lage": "automatiskt",     # boten lägger ordrarna själv (inom beloppet)
+    "krav_manader": 3,         # måste ha slagit index under de senaste 3 månaderna
+    "maklare": None,           # väljs när spärren släppt – ingen koppling till riktiga pengar innan dess
+}
+
+
+def live_status(h: pd.DataFrame) -> dict:
+    """Spärren: AI-portföljen ska ha slagit indexfonden under minst LIVE['krav_manader'] hela
+    månader av papperstrading (låtsaspengar). Tills dess tränar boten bara med låtsaspengar."""
+    port = LIVE["portfolj"]
+    col = "jamforelse_index" if "jamforelse_index" in h else "jamforelse_spy"
+    out = {"oppen": False, "belopp": LIVE["belopp"], "lage": LIVE["lage"], "maklare": LIVE["maklare"],
+           "krav_manader": LIVE["krav_manader"], "uppdaterad": datetime.now().date().isoformat()}
+    if port not in h or col not in h:
+        out["skal"] = "Ingen historik än."
+        return out
+    v = h[["datum", port, col]].dropna()
+    if len(v) < 2:
+        out["skal"] = "För lite historik än."
+        return out
+    d = pd.to_datetime(v["datum"])
+    slut = d.iloc[-1]
+    fran = slut - pd.DateOffset(months=LIVE["krav_manader"])
+    out["sedan"] = d.iloc[0].date().isoformat()
+    if d.iloc[0] > fran:
+        tidigast = d.iloc[0] + pd.DateOffset(months=LIVE["krav_manader"])
+        out["tidigast"] = tidigast.date().isoformat()
+        out["dagar_kvar"] = int((tidigast - slut).days)
+    else:
+        tidigast = None
+    w = v[d >= (fran if tidigast is None else d.iloc[0])]
+    r_bot = float(w[port].iloc[-1] / w[port].iloc[0] - 1)
+    r_idx = float(w[col].iloc[-1] / w[col].iloc[0] - 1)
+    out.update({"bot": r_bot, "index": r_idx, "forsprang": r_bot - r_idx})
+    if tidigast is not None:
+        out["skal"] = (f"Väntar på {LIVE['krav_manader']} månaders facit (tidigast {out['tidigast']}). "
+                       f"Hittills: boten {r_bot * 100:+.1f} %, index {r_idx * 100:+.1f} %.")
+    elif r_bot > r_idx:
+        out["oppen"] = True
+        out["skal"] = (f"Boten har slagit index de senaste {LIVE['krav_manader']} månaderna "
+                       f"({r_bot * 100:+.1f} % mot {r_idx * 100:+.1f} %).")
+    else:
+        out["skal"] = (f"Boten ligger efter index de senaste {LIVE['krav_manader']} månaderna "
+                       f"({r_bot * 100:+.1f} % mot {r_idx * 100:+.1f} %). Fortsätter träna med låtsaspengar.")
+    return out
+
+
+def live_section(h: pd.DataFrame) -> str:
+    st = live_status(h)
+    tidigare = json.load(open(F_LIVE)) if os.path.exists(F_LIVE) else {}
+    json.dump(st, open(F_LIVE, "w"), ensure_ascii=False, indent=1)
+    if st["oppen"] and not tidigare.get("oppen"):
+        print("LIVESPÄRREN HAR SLÄPPT:", st["skal"])
+    if st["oppen"]:
+        rubrik, klass = "Klar för riktiga pengar", "pos"
+        nasta = (f"Nästa steg: välj mäklare, så kopplas boten in och handlar automatiskt med {st['belopp']} kr. "
+                 "Ingen order läggs med riktiga pengar innan dess.") if not st["maklare"] else \
+                f"Handlar automatiskt med {st['belopp']} kr via {esc(st['maklare'])}."
+    else:
+        rubrik, klass = "Låst – tränar med låtsaspengar", "neg"
+        nasta = (f"När spärren släpper handlar boten automatiskt med {st['belopp']} kr i riktiga pengar "
+                 "(efter att du valt mäklare).")
+    bar = ""
+    if "dagar_kvar" in st:
+        total = (pd.Timestamp(st["tidigast"]) - pd.Timestamp(st["sedan"])).days or 1
+        andel = max(0.0, min(1.0, 1 - st["dagar_kvar"] / total))
+        bar = (f"<div class='track' aria-label='{andel * 100:.0f} % av väntetiden'><div class='runner' "
+               f"style='left:{andel * 100:.0f}%'></div></div><p class='desc'>{st['dagar_kvar']} dagar kvar</p>")
+    return ("<section aria-labelledby='live-h'><h2 id='live-h'>Liveläge</h2>"
+            f"<p class='lede'><b class='{klass}'>{rubrik}.</b> {esc(st['skal'])}</p>{bar}"
+            f"<p class='desc'>Krav: slå index under {st['krav_manader']} månader i rad med låtsaspengar. "
+            f"{esc(nasta)}</p></section>")
+
+
 def cmd_rapport():
     import matplotlib
     matplotlib.use("Agg")
@@ -1223,6 +1302,7 @@ def cmd_rapport():
     # ---- Skicklighet eller tur? ----
     if len(h):
         sec.append(luck_section(h))
+        sec.append(live_section(h))
 
     # ---- Idag i korthet ----
     if pf:

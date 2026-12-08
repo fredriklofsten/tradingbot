@@ -63,6 +63,20 @@ jobs:
           git commit -m "Papperstrading ${{ steps.koll.outputs.dag }}" || echo "inget nytt"
           for i in 1 2 3; do git pull -q --rebase origin main && git push && exit 0; sleep 10; done
           exit 1
+      - name: Säg till när livespärren släpper
+        if: steps.koll.outputs.kor == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            if (!fs.existsSync("live.json")) return;
+            const st = JSON.parse(fs.readFileSync("live.json", "utf8"));
+            if (!st.oppen) return;
+            const titel = "Liveläget har släppt – välj mäklare";
+            const alla = await github.rest.issues.listForRepo({owner: context.repo.owner, repo: context.repo.repo, state: "all"});
+            if (alla.data.some(i => i.title === titel)) return;
+            await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title: titel,
+              body: `${st.skal}\n\nBoten är redo att handla automatiskt med ${st.belopp} kr i riktiga pengar. Ingen riktig order läggs förrän en mäklare är vald och inkopplad. Be Claude koppla in mäklaren.`});
       - name: Larma om något gick fel (en gång, inte vid varje reservkörning)
         if: failure()
         uses: actions/github-script@v7
