@@ -3071,3 +3071,299 @@ Today's Market Hang panel consists of Yahoo Finance's Julie Hyman, CS McKee seni
 2026-12-08,AMZN,2026-12-07,Amazon’s (AMZN) AI Business Could Earn More Than Wall Street Expects,"Amazon (AMZN) could earn more from artificial intelligence (AI) than Wall Street expects, even from customers who never move their most sensitive work to its cloud. “With Trainium demand so strong, customers continue encouraging us to make it available outside of AWS,” CEO Andy Jassy told investors on the company’s Q3 earnings call, adding that Amazon intends to roll that out in late 2027. The retail and cloud giant has confirmed it is already testing Trainium systems inside third-party data cen",0.917,True,VADER
 2026-12-08,AMZN,2026-12-07,The Advice Amazon Got During the Dot-Com Crash,"When Jim Collins visited Amazon in 2001, the online bookseller had expanded into CDs, DVDs and electronics. The bestselling author recalls the advice he gave its leaders and why it still applies in the AI era.",-0.077,True,VADER
 2026-12-08,AMZN,2026-12-07,"Squishies, Pokémon Cards Top Christmas Lists. These Retailers Benefit.",Walmart and Amazon were the top places consumers purchased trading cards over the past year.,0.743,True,VADER
+2026-12-08,META,2026-12-08,"Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember","Meta (META) released a more capable version of its smallest AI model on Tuesday and cut the price by 30%, stepping up competition with OpenAI and Anthropic (ANT) for developers building AI agents.",0.585,True,VADER
+2026-12-08,META,2026-12-08,"Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade","Yahoo Finance Executive Editor Brian Sozzi tackles all the latest market headlines, including  a closer look at the assumed Federal Interest rate hike and what it signals for investors. Plus, a deep dive into Wall Street's latest sentiment around the memory chip trade, which also includes Sandisk  (SNDK).
+
+Sozzi sits down for a 1-on-1 with Yale School of Management Executive Fellow and “Picking Presidents” Author Gautam Mukunda to discuss why the merger of Tesla (TSLA) and SpaceX (SPCX) fell apart. ",0.66,True,VADER
+2026-12-08,META,2026-12-08,3 things Meta needs to get right to stay ahead of Big Tech,Yahoo Finance Executive Editor Brian Sozzi shares three key areas that Meta (META)  needs to focus on to maintain its competitive edge and continue outperforming its Big Tech peers.,0.44,True,VADER
+2026-12-08,META,2026-12-08,Meta ends NDA requirements for data centers,"Meta Platforms (META) is ending its policy requiring government officials to sign non-disclosure agreements.
+
+The 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss this news and how it relates to the latest data center opposition represented in the 2026 midterm elections.",0.273,True,VADER
+2026-12-08,META,2026-12-08,The reason data center projects keep government NDAs secret,"The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Meta  (META) ending its practice of using NDAs for data center contracts. Amazon (AMZN) and Microsoft  (MSFT) are set to follow suit.",0.178,True,VADER
+2026-12-08,META,2026-12-08,"Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",Meta shares continue to outperform.,-0.026,True,VADER
+2026-12-08,META,2026-12-08,Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock,"Meta can only collect its stake in AMD if it keeps buying chips and the stock keeps climbing. One investor sees that setup as a rare signal, and he keeps adding shares while rivals like Nvidia and Intel get passed over.",0.557,True,VADER
+2026-12-08,META,2026-12-08,Cantor Eyes $600 for Broadcom—Here’s the Hidden Catalyst Behind That Bold Target,"Broadcom stock is sliding while one Wall Street analyst sticks to a target nearly double today's price. A single customer ramping up in 2027 could explain why, and the math behind it might surprise skeptics.",0.511,True,VADER
+2026-12-08,META,2026-12-08,Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst,"Citi said Meta ""continues to press its first mover advantage"" as Muse rolls out across Europe, according to the note cited by TheFly.",0.527,True,VADER
+2026-12-08,META,2026-12-08,Meta's California teen lawsuit leaves one costly rule standing,Big Tech is fighting California’s teen feed ban in court. The age checks behind it are a different story.,-0.813,True,VADER
+2026-12-08,JNJ,2026-12-08,"J&J Issues Mixed Profit Outlook, But Eyes Four $15-Billion Drugs","Healthcare bellwether Johnson & Johnson issued a mixed outlook Tuesday, guiding to strong long-term earnings, but missing 2027 projections.",0.557,True,VADER
+2026-12-08,JNJ,2026-12-08,Transformed J&J Outlines an Ambitious Next Chapter. It Now Needs a Skeptical Wall Street on Board.,"Johnson & Johnson targets $100 billion in pharmaceutical sales by 2032, while deal dilution and talc settlement costs weigh on its near-term profit outlook.",0.572,True,VADER
+2026-12-08,JNJ,2026-12-08,"J&J, with latest sales forecast, asks investors to think long-term","The pharma giant’s 2027 outlook fell short of expectations. But J&J projects faster growth afterwards, fueled by 17 medicines it believes can top $5 billion in annual sales.",0.681,True,VADER
+2026-12-08,JNJ,2026-12-08,"Pfizer at $29 or Johnson & Johnson at $268: Which Healthcare Stock Could Turn $1,000 Into More Money in 10 Years?","Pfizer offers a nearly 6% dividend yield, while Johnson & Johnson has a stronger track record of steady growth.",0.637,True,VADER
+2026-12-08,JNJ,2026-12-08,J&J seeks mega-blockbuster-heavy future for pharma business’s north star,The drugmaker expects four assets to sail past $15bn in peak year sales by 2032.,0.178,True,VADER
+2026-12-08,JNJ,2026-12-08,Why an 8.40% Junk Bond Yield Doesn’t Automatically Beat a 2% Dividend Yield,One income stream carries a legal promise from a shaky borrower. The other rests on a board's goodwill at a AAA-rated giant that has raised its payout for decades. Taxes and account type may decide which one actually pays you more.,0.226,True,VADER
+2026-12-08,JNJ,2026-12-08,Johnson & Johnson lifts long-term sales growth target but profit guidance falls short of expectations,"Johnson & Johnson (NYSE:JNJ), the healthcare group, set a long-term operational sales growth target of 7% to 9% a year for 2026 to 2032 and said it expects double-digit operational sales growth in 2029. The targets, set at an investor review on Tuesday, are for operational sales, which...",0.909,True,VADER
+2026-12-08,JNJ,2026-12-08,HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets,"Halozyme inks an ENHANZE licensing deal with AbbVie for immunology therapies, with upfront, milestone and royalty payments in the agreement.",0.494,True,VADER
+2026-12-08,JNJ,2026-12-08,"7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who’s Right?","Key TakeawaysOf the 460 big funds that filed 13Fs for the quarter ended Sept. 30, 7 bought Amgen (AMGN:NASDAQ) and 5 sold.",0.0,True,VADER
+2026-12-08,JNJ,2026-12-08,Which Dates Could Move Johnson & Johnson Stock Most?,"For questions about this article or underlying research, email help@trefis.com.",0.0,True,VADER
+2026-12-08,HD,2026-12-08,Renters are outspending homeowners?! What to make of BofA's new data,"""The 8:30"" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at Bank of America's (BAC) fresh chart about homeowner versus renter spending on dining, merchandise, and more.",0.38,True,VADER
+2026-12-08,HD,2026-12-08,"7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who’s Right?","Key TakeawaysOf the 460 big funds that filed 13Fs for the quarter ended Sept. 30, 7 bought Amgen (AMGN:NASDAQ) and 5 sold.",0.0,True,VADER
+2026-12-08,HD,2026-12-08,Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?,"HD posts its strongest comps growth in four years as higher tickets, digital momentum and Pro demand help offset weak traffic. Can it sustain the momentum?",0.847,True,VADER
+2026-12-08,UNH,2026-12-08,UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy?,UnitedHealth trades below its five-year valuation median as earnings estimates climb. Can improving margins outweigh Medicare Advantage policy uncertainty?,0.414,True,VADER
+2026-12-08,UNH,2026-12-08,Is CVS Stock a Hold on Its Higher EPS and Operating Cash Flow Targets?,"CVS Health raises its 2026 EPS and cash flow outlook as Aetna's margin recovery and pharmacy strength drive growth, but separation risks remain.",0.064,True,VADER
+2026-12-08,UNH,2026-12-08,PCMA rebrands to Pharmacy Benefits Alliance at inflection point for PBMs,"The Pharmaceutical Care Management Association is taking “new year, new me” literally, with a rebrand that goes into effect on Jan. 3.",0.7,True,VADER
+2026-12-08,UNH,2026-12-08,How Humana's Increased Reinsurance Use Is Improving Capital Efficiency,"HUM is increasing reinsurance use to reduce capital requirements, lower funding costs and preserve borrowing capacity while managing medical cost pressures.",0.44,True,VADER
+2026-12-08,UNH,2026-12-08,What Would Stubborn Medical Costs Do To UnitedHealth Stock?,"For questions about this article or underlying research, email help@trefis.com.",-0.402,True,VADER
+2026-12-08,XOM,2026-12-08,3 Dividend Stocks For Reliable Passive Income In 2026,"Record global debt of $372t, higher borrowing costs and growing default risk have pushed dependable income higher on many investors’ wish lists. Reliable dividends can feel like dry land when credit conditions tighten and weaker balance sheets come under pressure. This article walks through three stocks exposed to these macro forces that score well on dividend and financial health in the screener and explains why each might deserve a closer look. The three stocks below are just a first cut...",0.077,True,VADER
+2026-12-08,XOM,2026-12-08,Is The Market Underpricing Exxon Mobil Stock?,"For questions about this article or underlying research, email help@trefis.com.",0.0,True,VADER
+2026-12-08,XOM,2026-12-08,RBC Says Shell Could Raise Its Dividend 20% and Restore Its Pre-Pandemic Payout,"Shell's payout has climbed back for years since the 2020 cut, yet one analyst thinks a bigger jump is coming. Cash flow looks strong, but oil prices and a February deadline could decide whether income investors get rewarded.",0.758,True,VADER
+2026-12-08,V,2026-12-08,"This ETF Keeps About 100 of the S&P 500’s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings","Most S&P 500 index funds quietly stack your money behind a few tech giants. One lesser-known fund screens the same list for profitability and low debt, then builds a portfolio that looks nothing like the market. Here is what you trade away for it.",-0.559,True,VADER
+2026-12-08,V,2026-12-08,Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?,"While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now.",0.128,True,VADER
+2026-12-08,V,2026-12-08,CPI Card Group Secures Exclusive Three-Year Card Production and Fulfilment Agreement With PrePaidUSA,"CPI Card Group Inc. (NASDAQ:PMTS) announced that it has been appointed the exclusive card production, personalisation and fulfilment partner for PrePaidUSA, a division of USA Connect that supplies prepaid Visa incentive and award cards to corporate customers.",0.91,True,VADER
+2026-12-08,V,2026-12-08,Why 1 Billionaire Investor Has Nearly 50% of His Portfolio in These 4 Stocks,"ValueAct has nearly half its portfolio in Visa, Amazon, Salesforce, and Meta Platforms.",0.178,True,VADER
+2026-12-08,V,2026-12-08,Investors Heavily Search Visa Inc. (V): Here is What You Need to Know,"Recently, Zacks.com users have been paying close attention to Visa (V). This makes it worthwhile to examine what the stock has in store.",0.34,True,VADER
+2026-12-08,V,2026-12-08,"5 Big Funds Bought O’Reilly Automotive Last Quarter, While 7 Sold. Who’s Right?","Key TakeawaysFive big funds bought O’Reilly Automotive (ORLY:NASDAQ) in the third quarter and seven sold, their 13Fs for the quarter ended Sept. 30 show, and the stock is up 8% since.",0.0,True,VADER
+2026-12-08,V,2026-12-08,"Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap","Tempo, the stablecoin payments blockchain incubated by Stripe and crypto venture firm Paradigm, said Monday it has ...",0.0,True,VADER
+2026-12-08,WMT,2026-12-08,How P. Terry’s Burger Stand is giving employees ownership,P. Terry's Burger Stand co-founders Patrick and Kathy Terry share the motivation behind their employee ownership trust and how their tenure-based profit-sharing plan is paying a 21-year grill worker this year's biggest check.,0.852,True,VADER
+2026-12-08,WMT,2026-12-08,Fiserv speeds up Walmart payments,"The payments processor and the retailer are finally rolling out their real-time, pay-by-bank option for use online and in the retailer’s app.",0.0,True,VADER
+2026-12-08,WMT,2026-12-08,Can Target Gain Early Ground in the Rise of Agentic Commerce?,Target is tapping AI-powered platforms and its proprietary shopping assistant to gain an early foothold in agentic commerce as consumer shopping habits evolve.,0.778,True,VADER
+2026-12-08,WMT,2026-12-08,TD Cowen Raises Its Amazon Target to $360. Is It Still Too Low?,"Key TakeawaysTD Cowen raised its Amazon price target to $360 from $340, kept its Buy rating, and named the stock a best idea for 2027. The firm expects AWS revenue growth to reach the low-40% range in 2027, close to the more than 40% CEO Andy Jassy has already projected for both 2027 and 2028.",0.802,True,VADER
+2026-12-08,WMT,2026-12-08,Amazon Rises 10.6% Year to Date: Should You Hold the Stock Now?,"AMZN rises 10.6% year to date as accelerating AWS growth and record margins fuel optimism, but heavy AI spending and a premium valuation cloud its upside.",0.527,True,VADER
+2026-12-08,WMT,2026-12-08,"Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities","Amazon continues to invest in its grocery business, expanding its same-day delivery capabilities to more than 3,000 cities and towns across the U.S. to better compete with rival Walmart.",0.691,True,VADER
+2026-12-08,WMT,2026-12-08,Walmart's In-Store Sales Fell Again. So How Did Its Stores Power a 17% Jump in Online Sales?,"Quick Read Walmart’s physical stores are becoming more productive even as fewer purchases are made at checkout. The retailer is expanding into restaurant delivery, a move that could improve the profitability of its existing delivery network. Sponsored: Want to Own...",0.649,True,VADER
+2026-12-08,WMT,2026-12-08,"Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",Meta shares continue to outperform.,-0.026,True,VADER
+2026-12-08,WMT,2026-12-08,"MI woman accused of using a fake, likely AI-built Walmart app to leave an Oklahoma store with $1,100 in gaming consoles","Police say Walmart staff were fooled by a counterfeit delivery app, and experts warn that AI is making convincing fakes easier for criminals to build.",-0.859,True,VADER
+2026-12-08,WMT,2026-12-07,"Opinion: Nvidia Is Up in 12 Months, per Scott Galloway. It Trades at “a Lower Multiple Than McDonald’s or Walmart”","Key TakeawaysScott Galloway said on Dec. 7 that Nvidia stock will be higher in 12 months, even though he expects the Jensen Huang scandal to get worse.",-0.802,True,VADER
+2026-12-08,KO,2026-12-08,"Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today","Buffett has held 400 million Coke shares without trimming a single one, yet the stock's best stretch came with a catch that long-term holders rarely mention. A new CEO, a hot 2026 rally, and a rich valuation raise one question about buying now.",0.898,True,VADER
+2026-12-08,KO,2026-12-08,Multiple Straight Quarters of Share Gains. Is Coca-Cola (KO) the Ultimate 2027 Hold?,"We recently published our list of the 10 Best Stocks to Buy and Hold For 2027, and The Coca-Cola Company (NYSE:KO) came in at No. 9. The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, […]",0.891,True,VADER
+2026-12-08,KO,2026-12-08,Can BRK.B's Equity Portfolio Deliver Returns Amid Market Volatility?,"Can BRK.B's $352.3 billion cash cushion unlock opportunities amid market volatility, high valuations and a concentrated equity portfolio?",0.452,True,VADER
+2026-12-08,KO,2026-12-08,"Pepsi-Cola Went Bankrupt in 1923 and Again in 1931. Its New Owner Offered the Company to Coca-Cola, Which Passed. Today PepsiCo Is Worth About $190 Billion, Has Raised Its Dividend 54 Years in a Row and Yields Nearly Twice What Coke Pays","Pepsi-Cola went bankrupt in 1923 and 1931, and Coca-Cola turned down a chance to own it. Today PepsiCo has raised its dividend 54 years in a row and yields 4.3%, nearly twice Coke's 2.2%. Here is what $100,000 pays in each.",-0.649,True,VADER
+2026-12-08,KO,2026-12-08,5 Dividend Kings to Buy in December for Lifelong Income,"McDonald's just crossed a line only a tiny club of companies ever reach, yet one rival on this list offers a bigger yield and a thinner safety cushion. Which of five payout machines belongs in a retirement portfolio this month?",0.44,True,VADER
+2026-12-08,KO,2026-12-08,Could Coca-Cola Actually Climb to $108? Or Is Morgan Stanley Totally Wrong?,"Key TakeawaysMorgan Stanley raised its Coca-Cola (KO:NYSE) price target to $108 from $103 on Dec. 7 and kept its Overweight rating, putting the target 13% above the stock’s price.",-0.739,True,VADER
+2026-12-08,KO,2026-12-07,Remembering Warren Buffett: 2 of the Oracle of Omaha’s Greatest Stock Picks,"Buffett's investments in Apple and Coca-Cola offer valuable lessons about customer loyalty, dividend growth, and the rewards of long-term investing.",0.948,True,VADER
+2026-12-08,JPM,2026-12-08,5 Best Stocks to Buy and Hold For 2027,"The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, the S&P 500 slipped from its early-October high, and expectations for interest rates kept shifting as inflation stayed above target. For investors who have leaned on […]",0.844,True,VADER
+2026-12-08,JPM,2026-12-08,JPMorgan denies dark web data leak claims after stock declines,"Investing.com -- JPMorgan Chase (NYSE:JPM) denied claims that its company data had been leaked on the dark web, saying it had found no evidence to support the allegations.",-0.836,True,VADER
+2026-12-08,JPM,2026-12-08,JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents,JPMorgan Chase (NYSE:JPM) is exploring direct integrations that would let AI agents initiate payments using its credit and debit cards. The bank is assessing ways AI-powered systems could handle identity checks and transaction approval without routing customers through third-party virtual wallets. CEO Jamie Dimon has cautioned that rushing to upgrade technology to counter AI-driven threats could increase operational errors across critical systems. The push into AI agent card payments and...,0.128,True,VADER
+2026-12-08,JPM,2026-12-08,Ex-House speaker Paul Ryan joins JPMorgan’s board,JPMorgan appointed the onetime candidate for U.S. vice president to the bank’s risk committee.,-0.273,True,VADER
+2026-12-08,JPM,2026-12-08,"Bezos’ Blue Origin Is Now Worth Over $140 Billion, and Amazon and Nvidia Just Bought In","Amazon now owns a piece of the rocket company it relies on, and that company answers to Amazon's own founder. With its launch vehicle still grounded, the real question is what shareholders actually got for the bet.",0.511,True,VADER
+2026-12-08,JPM,2026-12-08,Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?,"Goldman's institutional focus and JPMorgan's sprawling consumer footprint pull in opposite directions, and their valuation gap may tip the scales.",0.44,True,VADER
+2026-12-08,JPM,2026-12-08,Palo Alto Networks: A Top Play on Rising AI Cyber Risks,"As AI-driven cyberattacks and quantum encryption risks accelerate, enterprise cybersecurity has shifted from a discretionary IT expense to a mission-critical priority.",-0.0,True,VADER
+2026-12-08,JPM,2026-12-08,"JPMorgan Stock Has Stalled While the Bank Keeps Winning. Buy, Sell or Hold?","Record profits, top rankings, and a cheap valuation should have sent JPMorgan soaring, yet the stock keeps slipping. Dimon's own warning about unusual conditions hints at why investors hesitate, and what could change the story.",0.421,True,VADER
+2026-12-08,JPM,2026-12-08,GS Expand Secondaries Platform: Can it Drive Wealth Management Growth?,"Goldman Sachs is upgrading its secondaries platform with Templum as wealth assets and fees grow, aiming to ease private-market liquidity for clients.",0.926,True,VADER
+2026-12-08,JPM,2026-12-08,JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Revenues?,"JPM explores AI-powered shopping integrations to capture more digital spending and boost card revenues, though fraud and liability risks persist.",-0.34,True,VADER
+2026-12-08,PG,2026-12-08,Kimberly-Clark Eyes Double-Digit EPS Growth in 2028: Can It Deliver?,"Kimberly-Clark targets double-digit adjusted EPS growth in 2028, backed by Kenvue integration, cost and revenue synergies, and underlying business strength.",0.818,True,VADER
+2026-12-08,PG,2026-12-08,"A Couple Will Keep Working Part-Time Until 67 and Need Only $2,500 a Month From Their Portfolio. Here’s the Smaller Nest Egg That Covers It","Part-time paychecks shrink the portfolio a couple needs, but the cheapest-looking path hides a trap. Chasing a bigger yield can quietly cost more than it saves, and one ordinary six-stock mix shows why patience pays.",-0.612,True,VADER
+2026-12-08,PG,2026-12-08,5 Dividend Kings to Buy in December for Lifelong Income,"McDonald's just crossed a line only a tiny club of companies ever reach, yet one rival on this list offers a bigger yield and a thinner safety cushion. Which of five payout machines belongs in a retirement portfolio this month?",0.44,True,VADER
+2026-12-08,GOOGL,2026-12-08,"Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold?","Alphabet Inc. (NASDAQ:GOOGL) holds the 8th spot on our list of the 10 Best Stocks to Buy and Hold For 2027. The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, the S&P 500 slipped from […]",0.727,True,VADER
+2026-12-08,GOOGL,2026-12-08,Cantor Eyes $600 for Broadcom—Here’s the Hidden Catalyst Behind That Bold Target,"Broadcom stock is sliding while one Wall Street analyst sticks to a target nearly double today's price. A single customer ramping up in 2027 could explain why, and the math behind it might surprise skeptics.",0.511,True,VADER
+2026-12-08,GOOGL,2026-12-08,Bright Lake Wealth Founder Ted Thatcher Talks Strategy amid 23/5 Stock Trading,"How should investors position portfolios as markets navigate AI volatility, cybersecurity concerns, Federal Reserve policy, and the launch of 23/5 stock trading?
+
+In this NYSE Live interview, Kristen Scholer spoke with Ted Thatcher, Founder, Bright Lake Wealth Management, about investment strategy, the AI trade, Federal Reserve policy, earnings growth, and the outlook for markets heading into 2027.
+
+A major theme throughout the conversation is market leadership. Ted Thatcher notes that while NVIDIA and AI-related stocks have been at the center of recent volatility, investors should differentiate between the broader technology sector and the more concentrated AI trade.
+
+The interview also explores how uncertainty surrounding NVIDIA, AI infrastructure spending, and technology-sector headlines has influenced market sentiment in recent weeks.
+
+Another key topic is portfolio positioning.
+
+According to Thatcher, one of the most important developments in the market has been the broadening of earnings growth beyond a small group of mega-cap technology companies.
+
+The discussion highlights how earnings growth across the broader S&amp;P 500 has become an increasingly important driver of investment opportunities.
+
+A significant focus is diversification.
+
+Bright Lake Wealth Management has been paying close attention to opportunities outside the most heavily concentrated AI names while continuing to monitor long-term trends in technology and innovation.
+
+The conversation further examines how investors can benefit from expanding participation across multiple sectors of the market.
+
+Another major theme is Federal Reserve policy.
+
+Thatcher discusses the importance of the Fed's upcoming decision and emphasizes that investors will be paying particularly close attention to commentary regarding future policy direction and economic conditions.
+
+The interview also explores how interest-rate expectations continue to influence investor behavior across equities and fixed-income markets.
+
+Additionally, Thatcher discusses cybersecurity and encryption concerns.
+
+The conversation examines how advances in computing and artificial intelligence are generating new discussions around digital security, technology infrastructure, and future investment opportunities.
+
+Another key topic is 23/5 trading.
+
+With expanded trading hours creating greater market access, the discussion highlights how investors may need to adapt to a market environment that increasingly operates beyond traditional trading sessions.
+
+A significant focus is earnings growth.
+
+Thatcher points to strong earnings expectations as one of the most encouraging aspects of the market outlook and believes continued earnings growth could provide an important foundation for future gains.
+
+The interview also explores how improving corporate fundamentals may help support broader market performance in 2027.
+
+Another important theme is investor sentiment.
+
+While acknowledging ongoing volatility and headline-driven market moves, Thatcher believes clarity around technology, AI, and monetary policy could help improve investor confidence over time.
+
+The conversation further examines the potential for a year-end rally and what investors should monitor as the calendar turns to 2027.
+
+Looking ahead, Ted Thatcher, Founder, Bright Lake Wealth Management, expects investors to remain focused on earnings growth, Federal Reserve policy, artificial intelligence developments, cybersecurity themes, and broader market participation.
+
+Throughout the discussion, Ted Thatcher shares insights on portfolio construction, earnings trends, Federal Reserve policy, artificial intelligence, cybersecurity, diversification, market sentiment, risk management, and the outlook for 2027.
+
+Disclaimer: Informational content only. NYSE does not endorse or recommend investments, securities, companies, products, services, or strategies discussed.
+
+#NYSE #NYSELive #TedThatcher #BrightLakeWealthManagement #KristenScholer #Investing #FederalReserve #AI #StockMarket #PortfolioStrategy #WealthManagement #FinancialMarkets",0.999,True,VADER
+2026-12-08,GOOGL,2026-12-08,"Musk Says Starlink Will Give Cybercab Riders “Super High Bandwidth WiFi.” The Merger Is Dead, but the Tie-Up Isn’t","Key TakeawaysTesla and SpaceX ended their merger talks on Monday after failing to agree on terms, including valuation. Elon Musk said Starlink will give Cybercab riders high-bandwidth Wi-Fi, a perk for the Austin riders Uber and Alphabet’s Waymo also compete for.",-0.593,True,VADER
+2026-12-08,GOOGL,2026-12-08,"The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030","Three AI giants, one $7,000 stake in each, and a model that says only some of them clear the double-your-money bar. Which stock falls just short, and what could drag every position toward the bear case?",0.178,True,VADER
+2026-12-08,GOOGL,2026-12-08,Nvidia needs to make its valuation look cheap again: 3 charts to watch,Yahoo Finance Executive Editor Brian Sozzi focuses on Nvidia's (NVDA) stock valuation as investors continue to weigh the stock price amid CEO Jensen Huang's return and continued turmoil.,-0.361,True,VADER
+2026-12-08,GOOGL,2026-12-08,Why OpenAI could rebound after GPT-6.2,"In the Loop, Host Ejaaz Ahamadeen takes a look at the speed at which the competitive landscape can shift in the AI race. Using Google's (GOOG, GOOGL) resurgence as an example, Ahamadeen argues that OpenAI (OPAI.PVT) could stage a similar comeback following the release of ChatGPT 6.2.",-0.226,True,VADER
+2026-12-08,GOOGL,2026-12-08,Sergey Brin’s Alphabet Stake Has Lost $83 Billion Since May. Alphabet’s Proxy Counts Only About Half of It,Key TakeawaysSergey Brin’s Alphabet shares were worth $205. 26 billion at the Dec.,0.202,True,VADER
+2026-12-08,GOOGL,2026-12-08,"Netflix’s Forward P/E Is 16x, 48% Below Its 5-Year Average of 32x. Is the Discount Earned?","Key TakeawaysNetflix trades at 16x forward earnings, 48% below its five-year average of 32x. Most of that discount looks earned: revenue growth has slowed all year, the 2026 ad forecast was cut, and Alphabet’s YouTube has twice Netflix’s U.",0.128,True,VADER
+2026-12-08,GOOGL,2026-12-08,Nvidia Is Down 45% From Its High. Is This Finally the Bottom?,Key TakeawaysNvidia fell 5. 7% on Dec.,0.0,True,VADER
+2026-12-08,AAPL,2026-12-08,"The chip shortage is also putting a squeeze on autos, not just tech","Michael Monaghan and his expert panel weigh in on how the memory chip shortage is impacting the auto and tech industries alike.
+
+Today's Market Hang panel consists of Yahoo Finance's Pras Subramanian, Barron's tech news writer Angela Palumbo, Tematica Research CIO Chris Versace, and RBC Capital Markets head of derivatives strategy Amy Wu Silverman.
+
+",-0.459,True,VADER
+2026-12-08,AAPL,2026-12-08,"Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",Meta shares continue to outperform.,-0.026,True,VADER
+2026-12-08,AAPL,2026-12-08,5 Best Stocks to Buy and Hold For 2027,"The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, the S&P 500 slipped from its early-October high, and expectations for interest rates kept shifting as inflation stayed above target. For investors who have leaned on […]",0.844,True,VADER
+2026-12-08,AAPL,2026-12-08,Bright Lake Wealth Founder Ted Thatcher Talks Strategy amid 23/5 Stock Trading,"How should investors position portfolios as markets navigate AI volatility, cybersecurity concerns, Federal Reserve policy, and the launch of 23/5 stock trading?
+
+In this NYSE Live interview, Kristen Scholer spoke with Ted Thatcher, Founder, Bright Lake Wealth Management, about investment strategy, the AI trade, Federal Reserve policy, earnings growth, and the outlook for markets heading into 2027.
+
+A major theme throughout the conversation is market leadership. Ted Thatcher notes that while NVIDIA and AI-related stocks have been at the center of recent volatility, investors should differentiate between the broader technology sector and the more concentrated AI trade.
+
+The interview also explores how uncertainty surrounding NVIDIA, AI infrastructure spending, and technology-sector headlines has influenced market sentiment in recent weeks.
+
+Another key topic is portfolio positioning.
+
+According to Thatcher, one of the most important developments in the market has been the broadening of earnings growth beyond a small group of mega-cap technology companies.
+
+The discussion highlights how earnings growth across the broader S&amp;P 500 has become an increasingly important driver of investment opportunities.
+
+A significant focus is diversification.
+
+Bright Lake Wealth Management has been paying close attention to opportunities outside the most heavily concentrated AI names while continuing to monitor long-term trends in technology and innovation.
+
+The conversation further examines how investors can benefit from expanding participation across multiple sectors of the market.
+
+Another major theme is Federal Reserve policy.
+
+Thatcher discusses the importance of the Fed's upcoming decision and emphasizes that investors will be paying particularly close attention to commentary regarding future policy direction and economic conditions.
+
+The interview also explores how interest-rate expectations continue to influence investor behavior across equities and fixed-income markets.
+
+Additionally, Thatcher discusses cybersecurity and encryption concerns.
+
+The conversation examines how advances in computing and artificial intelligence are generating new discussions around digital security, technology infrastructure, and future investment opportunities.
+
+Another key topic is 23/5 trading.
+
+With expanded trading hours creating greater market access, the discussion highlights how investors may need to adapt to a market environment that increasingly operates beyond traditional trading sessions.
+
+A significant focus is earnings growth.
+
+Thatcher points to strong earnings expectations as one of the most encouraging aspects of the market outlook and believes continued earnings growth could provide an important foundation for future gains.
+
+The interview also explores how improving corporate fundamentals may help support broader market performance in 2027.
+
+Another important theme is investor sentiment.
+
+While acknowledging ongoing volatility and headline-driven market moves, Thatcher believes clarity around technology, AI, and monetary policy could help improve investor confidence over time.
+
+The conversation further examines the potential for a year-end rally and what investors should monitor as the calendar turns to 2027.
+
+Looking ahead, Ted Thatcher, Founder, Bright Lake Wealth Management, expects investors to remain focused on earnings growth, Federal Reserve policy, artificial intelligence developments, cybersecurity themes, and broader market participation.
+
+Throughout the discussion, Ted Thatcher shares insights on portfolio construction, earnings trends, Federal Reserve policy, artificial intelligence, cybersecurity, diversification, market sentiment, risk management, and the outlook for 2027.
+
+Disclaimer: Informational content only. NYSE does not endorse or recommend investments, securities, companies, products, services, or strategies discussed.
+
+#NYSE #NYSELive #TedThatcher #BrightLakeWealthManagement #KristenScholer #Investing #FederalReserve #AI #StockMarket #PortfolioStrategy #WealthManagement #FinancialMarkets",0.999,True,VADER
+2026-12-08,AAPL,2026-12-08,Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season,Apple stock is trading just below its all-time high as analysts expect the consumer electronics giant to deliver robust holiday sales.,0.778,True,VADER
+2026-12-08,AAPL,2026-12-08,Nvidia needs to make its valuation look cheap again: 3 charts to watch,Yahoo Finance Executive Editor Brian Sozzi focuses on Nvidia's (NVDA) stock valuation as investors continue to weigh the stock price amid CEO Jensen Huang's return and continued turmoil.,-0.361,True,VADER
+2026-12-08,AAPL,2026-12-08,Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?,"Goldman's institutional focus and JPMorgan's sprawling consumer footprint pull in opposite directions, and their valuation gap may tip the scales.",0.44,True,VADER
+2026-12-08,AAPL,2026-12-08,Top Investing Lessons Learned from Warren Buffett,"The power of value investing, having patience, and the magic of compounding were just a few.",0.494,True,VADER
+2026-12-08,AAPL,2026-12-08,"Web outage at major 401(k) provider nears a week, with no firm recovery date","Investing.com - Principal Financial Group's (NASDAQ:PFG) customers remained cut off from some services Tuesday, nearly a week after the retirement and insurance company shut down systems following suspicious activity, adding to a string of disruptions at major businesses and government agencies.",-0.802,True,VADER
+2026-12-08,AAPL,2026-12-08,Prediction: This Growth Stock Could Have More Upside Than Investors Expect,"Alphabet's Cloud revenue doubled and Gemini hit a billion users, yet the stock sits in the red this year. Spending is the catch, and a handful of catalysts could decide whether 2027 rewards patient investors.",0.691,True,VADER
+2026-12-08,MSFT,2026-12-08,The reason data center projects keep government NDAs secret,"The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Meta  (META) ending its practice of using NDAs for data center contracts. Amazon (AMZN) and Microsoft  (MSFT) are set to follow suit.",0.178,True,VADER
+2026-12-08,MSFT,2026-12-08,Microsoft: Government should be able to block 'dangerous' AI models,Microsoft also called for limits on private companies' use of AI tools designed to break encryption.,-0.718,True,VADER
+2026-12-08,MSFT,2026-12-08,The smartphone and PC market will continue to collapse in 2027,Smartphone and PC sales are set to continue declines in 2027.,-0.494,True,VADER
+2026-12-08,MSFT,2026-12-08,5 Best Stocks to Buy and Hold For 2027,"The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, the S&P 500 slipped from its early-October high, and expectations for interest rates kept shifting as inflation stayed above target. For investors who have leaned on […]",0.844,True,VADER
+2026-12-08,MSFT,2026-12-08,Bright Lake Wealth Founder Ted Thatcher Talks Strategy amid 23/5 Stock Trading,"How should investors position portfolios as markets navigate AI volatility, cybersecurity concerns, Federal Reserve policy, and the launch of 23/5 stock trading?
+
+In this NYSE Live interview, Kristen Scholer spoke with Ted Thatcher, Founder, Bright Lake Wealth Management, about investment strategy, the AI trade, Federal Reserve policy, earnings growth, and the outlook for markets heading into 2027.
+
+A major theme throughout the conversation is market leadership. Ted Thatcher notes that while NVIDIA and AI-related stocks have been at the center of recent volatility, investors should differentiate between the broader technology sector and the more concentrated AI trade.
+
+The interview also explores how uncertainty surrounding NVIDIA, AI infrastructure spending, and technology-sector headlines has influenced market sentiment in recent weeks.
+
+Another key topic is portfolio positioning.
+
+According to Thatcher, one of the most important developments in the market has been the broadening of earnings growth beyond a small group of mega-cap technology companies.
+
+The discussion highlights how earnings growth across the broader S&amp;P 500 has become an increasingly important driver of investment opportunities.
+
+A significant focus is diversification.
+
+Bright Lake Wealth Management has been paying close attention to opportunities outside the most heavily concentrated AI names while continuing to monitor long-term trends in technology and innovation.
+
+The conversation further examines how investors can benefit from expanding participation across multiple sectors of the market.
+
+Another major theme is Federal Reserve policy.
+
+Thatcher discusses the importance of the Fed's upcoming decision and emphasizes that investors will be paying particularly close attention to commentary regarding future policy direction and economic conditions.
+
+The interview also explores how interest-rate expectations continue to influence investor behavior across equities and fixed-income markets.
+
+Additionally, Thatcher discusses cybersecurity and encryption concerns.
+
+The conversation examines how advances in computing and artificial intelligence are generating new discussions around digital security, technology infrastructure, and future investment opportunities.
+
+Another key topic is 23/5 trading.
+
+With expanded trading hours creating greater market access, the discussion highlights how investors may need to adapt to a market environment that increasingly operates beyond traditional trading sessions.
+
+A significant focus is earnings growth.
+
+Thatcher points to strong earnings expectations as one of the most encouraging aspects of the market outlook and believes continued earnings growth could provide an important foundation for future gains.
+
+The interview also explores how improving corporate fundamentals may help support broader market performance in 2027.
+
+Another important theme is investor sentiment.
+
+While acknowledging ongoing volatility and headline-driven market moves, Thatcher believes clarity around technology, AI, and monetary policy could help improve investor confidence over time.
+
+The conversation further examines the potential for a year-end rally and what investors should monitor as the calendar turns to 2027.
+
+Looking ahead, Ted Thatcher, Founder, Bright Lake Wealth Management, expects investors to remain focused on earnings growth, Federal Reserve policy, artificial intelligence developments, cybersecurity themes, and broader market participation.
+
+Throughout the discussion, Ted Thatcher shares insights on portfolio construction, earnings trends, Federal Reserve policy, artificial intelligence, cybersecurity, diversification, market sentiment, risk management, and the outlook for 2027.
+
+Disclaimer: Informational content only. NYSE does not endorse or recommend investments, securities, companies, products, services, or strategies discussed.
+
+#NYSE #NYSELive #TedThatcher #BrightLakeWealthManagement #KristenScholer #Investing #FederalReserve #AI #StockMarket #PortfolioStrategy #WealthManagement #FinancialMarkets",0.999,True,VADER
+2026-12-08,MSFT,2026-12-08,"Billionaire Richard Chilton’s Chilton Investment Has 32% of Its $3.9 Billion Portfolio in Just 5 Stocks, Led by Microsoft, Costco and Republic Services","A long-short hedge fund reveals only half its story in a 13F filing. Chilton's top holdings span cloud, retail, trash and paint, yet the shorts hiding off the page change how much risk those big bets really carry.",-0.361,True,VADER
+2026-12-08,MSFT,2026-12-08,Microsoft Seeks Limits on 'Most Dangerous' AI,"Microsoft Corp. called on governments to control the development of cutting-edge artificial intelligence models, including by banning the rollout of technology that could break encryption, adding to a growing chorus of voices calling for stronger regulation. Bloomberg's Anurag Rana joins to discuss.",0.46,True,VADER
+2026-12-08,MSFT,2026-12-08,"S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting","By Purvi Agarwal, Anjana Jayakrishnan Nair and Ragini Mathur Dec 8 (Reuters) - The S&P 500 and the Nasdaq teetered between gains and losses on Tuesday as an early recovery in AI-linked stocks lost",-0.382,True,VADER
+2026-12-08,MSFT,2026-12-08,Top Midday Stories: DOJ Says Megaspeed Facilitated Nvidia Chip Diversions to China; Microsoft Calls for AI Safety Legislation in US,"All three major US stock indexes were up in late-morning trading Tuesday, as the Federal Reserve's r",0.557,True,VADER
+2026-12-08,MSFT,2026-12-08,Opinion: Microsoft Is 19% Below Its High. 23x Fiscal 2028 Earnings Would Take It Back to $556,Key TakeawaysMicrosoft is 19% below its Nov. 4 record close after reports that OpenAI’s revenue has stalled.,-0.202,True,VADER
+2026-12-08,NVDA,2026-12-08,Justice Department indicts Chinese executive in Nvidia chip smuggling case,The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China.,-0.421,True,VADER
+2026-12-08,NVDA,2026-12-08,Nvidia needs to make its valuation look cheap again: 3 charts to watch,Yahoo Finance Executive Editor Brian Sozzi focuses on Nvidia's (NVDA) stock valuation as investors continue to weigh the stock price amid CEO Jensen Huang's return and continued turmoil.,-0.361,True,VADER
+2026-12-08,NVDA,2026-12-08,US intelligence is investigating whether Megaspeed is a Chinese government front,US intelligence is looking into whether Megaspeed was set up as a front by China's spy agency.,0.735,True,VADER
+2026-12-08,NVDA,2026-12-08,"Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",Nvidia stock was on pace to snap a four-day losing streak on Tuesday.,-0.637,True,VADER
+2026-12-08,NVDA,2026-12-08,Vance: Jensen Huang ‘was not under investigation’,Vice President Vance said that Nvidia (NVDA) CEO Jensen Huang was told that he is not under investigation and urged Congress to strengthen export controls on advanced technology.,0.511,True,VADER
+2026-12-08,NVDA,2026-12-08,"Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade","Yahoo Finance Executive Editor Brian Sozzi tackles all the latest market headlines, including  a closer look at the assumed Federal Interest rate hike and what it signals for investors. Plus, a deep dive into Wall Street's latest sentiment around the memory chip trade, which also includes Sandisk  (SNDK).
+
+Sozzi sits down for a 1-on-1 with Yale School of Management Executive Fellow and “Picking Presidents” Author Gautam Mukunda to discuss why the merger of Tesla (TSLA) and SpaceX (SPCX) fell apart. ",0.66,True,VADER
+2026-12-08,NVDA,2026-12-08,How Jensen Huang's testimony contradicted Nvidia's lawyer Tim Teter's,"Nvidia (NVDA) CEO Jensen Huang is set to appear before the House Intelligence Committee in a classified briefing on Thursday. Meanwhile, the transcript of Nvidia lawyer Tim Teter's testimony was released on Tuesday.
+
+""The 8:30"" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look.",0.202,True,VADER
+2026-12-08,NVDA,2026-12-08,The Federal Reserve could be the stock market's next big problem,Welcome back to the Fed market risk.,-0.202,True,VADER
+2026-12-08,NVDA,2026-12-08,"How 23-hour stock trading works, and what Wall Street is learning from the rollout","Here's how 23-hour trading works, which brokers offer it, and what the rollout has shown so far.",0.0,True,VADER
+2026-12-08,NVDA,2026-12-08,Citi cuts Nvidia stock price target over governance crisis,Citi cut its Nvidia target to $190 after filing delays and disclosed control weaknesses but maintained its Buy rating.,-0.665,True,VADER
+2026-12-08,AMZN,2026-12-08,Is the department store dead? Saks and Neiman Marcus' CEO has a very different bet on holiday shopping.,The end isn't near for department stores.,-0.382,True,VADER
+2026-12-08,AMZN,2026-12-08,The reason data center projects keep government NDAs secret,"The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Meta  (META) ending its practice of using NDAs for data center contracts. Amazon (AMZN) and Microsoft  (MSFT) are set to follow suit.",0.178,True,VADER
+2026-12-08,AMZN,2026-12-08,"Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",Meta shares continue to outperform.,-0.026,True,VADER
+2026-12-08,AMZN,2026-12-08,Blue Origin raises over $10B in first external funding round,The money will help the Jeff Bezos-founded space company ramp up manufacturing and mobilize its satellite communications network TeraWave and Project Sunrise satellite constellations.,0.402,True,VADER
+2026-12-08,AMZN,2026-12-08,"Billionaire Richard Chilton’s Chilton Investment Has 32% of Its $3.9 Billion Portfolio in Just 5 Stocks, Led by Microsoft, Costco and Republic Services","A long-short hedge fund reveals only half its story in a 13F filing. Chilton's top holdings span cloud, retail, trash and paint, yet the shorts hiding off the page change how much risk those big bets really carry.",-0.361,True,VADER
+2026-12-08,AMZN,2026-12-08,"S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting","By Purvi Agarwal, Anjana Jayakrishnan Nair and Ragini Mathur Dec 8 (Reuters) - The S&P 500 and the Nasdaq teetered between gains and losses on Tuesday as an early recovery in AI-linked stocks lost",-0.382,True,VADER
+2026-12-08,AMZN,2026-12-08,"The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030","Three AI giants, one $7,000 stake in each, and a model that says only some of them clear the double-your-money bar. Which stock falls just short, and what could drag every position toward the bear case?",0.178,True,VADER
+2026-12-08,AMZN,2026-12-08,Got Children's Place gift cards? This is your last week to use them,"After this week, Children's Place customers with gift cards will no longer be able to use them.",0.557,True,VADER
+2026-12-08,AMZN,2026-12-08,Top Midday Stories: DOJ Says Megaspeed Facilitated Nvidia Chip Diversions to China; Microsoft Calls for AI Safety Legislation in US,"All three major US stock indexes were up in late-morning trading Tuesday, as the Federal Reserve's r",0.557,True,VADER
+2026-12-08,AMZN,2026-12-08,Amazon Trades 48% Below Its 5-Year Average Multiple. Is 25x Forward Earnings Cheap Enough?,"Key TakeawaysAmazon trades at 25x forward earnings, 48% below its 5-year average of 47x, while analysts expect its normalized EPS to nearly double from 2025 to 2028. That average comes from years of depressed earnings, and Amazon still trades above its two closest rivals.",-0.226,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,Should Customer AI Rollout Require Action From NICE (TASE:NICE) Investors?,"EnBW Energie Baden-Württemberg AG reported that it has rolled out NiCE Cognigy across its EnBW and Yello brands, using AI agents to support customer service, billing, onboarding and tariff guidance. The platform was involved in 62% of customer contact interactions as of October 2026. The project shows how a large European utility can plug NICE’s AI customer engagement platform into existing contact center systems and scale automation quickly, while still working within regional data...",0.901,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,ERG (BIT:ERG) Stock Looks Fully Valued After Its 14% Run,"ERG has delivered a 13.7% return over the past year, which puts fresh attention on whether the current price of €23.62 is still grounded in what the business earns. With that kind of gain on the table, the question for you is how well the share price lines up with the company’s earnings power today. The 13.7% 1 year return means anyone buying now is stepping in after a solid run. The key issue is whether earnings can carry that momentum. For a utilities group like ERG, the durability of its...",0.932,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,Sanoma (HLSE:SANOMA) Stock May Be 27% Undervalued On Climate Leadership News,"Sanoma Oyj has delivered a 3 year gain that looks very different from its softer near term returns, which puts fresh focus on what kind of cash flows can support the current €8.85 share price. With the market already reacting to the group’s climate credentials and longer term plans, the key issue is how much of those future cash streams are effectively being priced in today. Sanoma Oyj has returned 48.2% over the past 3 years, so a lot of investor experience with this stock is now framed by...",0.91,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,"AI, Oil Outlooks Relatively Calm, Asian Stock Markets Gain","Asian stock markets tracked moderately higher on Tuesday, as AI-cautions took a breather, and oil pr",0.691,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,Is SES (ENXTPA:SESG) Priced Right Relative To Its Sales?,"SES has delivered a 19.1% gain over the past three years, which brings fresh attention to a simple question for investors: Is the current share price at €4.69 really in line with what the company is generating in sales? The 19.1% return over three years places real weight on whether SES's current valuation is supported by its revenue base or driven more by shifting sentiment. The business model relies heavily on converting contracted capacity into predictable revenue, which can influence how...",0.861,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,"Egyptian private lender CIB leads $185,500 syndicated loan for Alexandria coastal protection project","Egypt’s largest private lender, the Commercial International Bank (CIB) (EGX:COMI) has arranged a syndicated financing facility worth EGP 10. 02bn ($185,500) for Kased Kheir for General Supplies and Contracting to support marine construction works under the East Alexandria Shore Protection Project,Daily News Egypt reported on December 7.",0.557,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,Is Covivio (ENXTPA:COV) Still Cheap Based On Its Earnings?,"Covivio has had a tough stretch this year, and the stock is down sharply year to date, which puts fresh attention on whether the current share price still lines up with the earnings the business is generating. With real estate investors increasingly focused on income quality and balance sheet resilience, the question is how much of Covivio's earnings power is already reflected in the €44.5 price at the last close. The share price has fallen 20.5% year to date, which raises the question of...",0.649,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,Vopak (ENXTAM:VPK) Stock May Already Be Fully Priced On Earnings,"Koninklijke Vopak has delivered a strong share price run in recent years, which naturally puts a spotlight on what investors are paying for its earnings today. With that backdrop, the question is whether the current valuation still lines up with the profit engine behind the business. Over the past 5 years the stock has returned 144.2%, so a lot of future earnings power is already being treated as important by the market. The storage-focused business relies heavily on how efficiently it...",0.898,True,VADER
+2026-12-08,TELIA.ST,2026-12-08,EU Food Stocks Facing Higher Import Barriers,"Trade rules are quietly rewriting the food story in Europe. As Brussels looks to clamp down on pesticide residues in imports, supply chains, prices and competitive pressures can all shift at once, creating pockets of risk and potential opportunity for listed producers and retailers. The stakes are high. This article walks through three EU stocks tied to that policy shock so you can assess how the market may be reacting and where attention might be limited. The examples in this article are...",-0.296,True,VADER
+2026-12-08,HM-B.ST,2026-12-08,"H&M dips after Citi downgrades stock on gross margin pressure, SG&A inflation","Investing.com -- Shares of H&M dipped 1.7% Tuesday after Citi downgraded the Swedish fashion retailer to Sell from Neutral, pointing to expected renewed pressure on gross margin.",-0.813,True,VADER
