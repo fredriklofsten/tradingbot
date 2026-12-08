@@ -1,0 +1,62 @@
+{
+ "start": "2026-12-07",
+ "senast": "2026-12-07",
+ "konton": {
+  "scalping_A": {
+   "kassa": 99620.27348306759,
+   "poster": {}
+  },
+  "scalping_B": {
+   "kassa": 99936.23009339234,
+   "poster": {}
+  },
+  "scalping_C": {
+   "kassa": 100000.0,
+   "poster": {}
+  },
+  "daytrading_A": {
+   "kassa": 99542.96262727496,
+   "poster": {}
+  },
+  "daytrading_B": {
+   "kassa": 99508.38747590184,
+   "poster": {}
+  },
+  "daytrading_C": {
+   "kassa": 99445.79739106704,
+   "poster": {}
+  },
+  "swing_A": {
+   "kassa": 100000.0,
+   "poster": {}
+  },
+  "swing_B": {
+   "kassa": 100000.0,
+   "poster": {}
+  },
+  "swing_C": {
+   "kassa": 100000.0,
+   "poster": {}
+  },
+  "kopiera_A": {
+   "kassa": 0.0,
+   "poster": {
+    "GURU": {
+     "belopp": 99550.0,
+     "pris": 65.08999633789062,
+     "dag": "2026-12-07"
+    }
+   }
+  },
+  "kopiera_B": {
+   "kassa": 0.0,
+   "poster": {
+    "BRK-B": {
+     "belopp": 99550.0,
+     "pris": 576.280029296875,
+     "dag": "2026-12-07"
+    }
+   }
+  }
+ }
+}
