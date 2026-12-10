@@ -393,47 +393,109 @@
  },
  "signaler": [
   {
-   "aktie": "META",
-   "datum": "2026-12-08",
-   "pris": 660.6199951171875,
-   "ml": 0.48686916958423926,
-   "nyheter": 0.15305999999999997,
-   "poang": 0.4945221695842393,
-   "risk": 0.4478087062383968,
-   "blankning": null,
+   "aktie": "TELIA.ST",
+   "datum": "2026-12-10",
+   "pris": 50.47999954223633,
+   "ml": 0.5017281806681035,
+   "nyheter": 0.5028100000000001,
+   "poang": 0.5268686806681036,
+   "risk": 0.20669536108447473,
+   "blankning": 0.0,
    "nyhetslista": [
     {
-     "rubrik": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
-     "sammanfattning": "Cathie Wood’s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK’s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood’s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def",
-     "datum": "2026-12-09",
-     "poang": 0.9163,
+     "rubrik": "Adtran Networks (XTRA:ADV) Stock Trades Near Fair Value On Sales",
+     "sammanfattning": "Adtran Networks has seen its share price move around in recent years, and that puts a spotlight on what investors are really paying for today. The live question is whether the current valuation can be grounded in the revenue the business is generating. Over the past 5 years the stock has gained 66.2%, which raises a straightforward issue for holders who care about what that rise implies for the value of its sales. The company’s focus on selling networking gear means its long term prospects...",
+     "datum": "2026-12-10",
+     "poang": 0.936,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "What Check Point Software Technologies (CHKP)'s Board Appointment Means For Shareholders",
-     "sammanfattning": "Check Point Software Technologies recently appointed former Meta Chief Information Security Officer Guy Rosen to its Board and expanded AI focused security offerings, including Cloud Firewall as a Service now available across major cloud marketplaces. These moves deepen Check Point Software Technologies presence in AI centric security, aligning board expertise, cloud delivered products and third party integrations such as Amazon Bedrock AgentCore with its push toward subscription driven,...",
-     "datum": "2026-12-09",
-     "poang": 0.9042,
+     "rubrik": "Did Cegedim's Fall Catch You Out? What Investors Missed",
+     "sammanfattning": "If you had looked at Cegedim on 1 January 2026 and decided to sit on the sidelines while analysts argued over €17 versus €11 fair value targets, that choice would have spared you a painful ride. Holding Cegedim from the start of the year would have meant a 28.9% loss, including dividends. With that outcome now visible, which early assumptions about legacy IT, debt, or French exposure deserved closer scrutiny? Cegedim is not the only name tied to this theme. Zero in on 54 AI infrastructure...",
+     "datum": "2026-12-10",
+     "poang": -0.7941,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "The Market Still Doesn’t Give Meta Credit for Muse, Says Morgan Stanley. Bank of America Estimates 5.85 Million Daily Users",
-     "sammanfattning": "Key TakeawaysMeta stock rose 4% on Monday as its Muse AI agent kept expanding, and Bank of America now estimates Muse has 5. 85 million daily users.",
-     "datum": "2026-12-09",
-     "poang": 0.3818,
+     "rubrik": "Stocks to Watch: Broadcom, Adobe, Nvidia",
+     "sammanfattning": "↗️ Broadcom (AVGO): In a falling market today, Broadcom is one exception.",
+     "datum": "2026-12-10",
+     "poang": -0.1531,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Meta Stock in Spotlight as EU Court Upholds Restrictions on User Data",
-     "sammanfattning": "Meta Loses Key Privacy Fight in Europe, Putting Its Advertising Model Under Scrutiny",
-     "datum": "2026-12-09",
-     "poang": -0.5994,
+     "rubrik": "OHLA stock jumps 18% on sale of Czech unit for €295 million to Vinci",
+     "sammanfattning": "Investing.com -- OHLA stock surged more than 18% on Thursday after the Spanish construction group announced it has agreed to sell its business in the Czech Republic to VINCI Construction for €295 million in equity value.",
+     "datum": "2026-12-10",
+     "poang": 0.5423,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "VOLV-B.ST",
+   "datum": "2026-12-10",
+   "pris": 341.6000061035156,
+   "ml": 0.48310808196025146,
+   "nyheter": 0.2294,
+   "poang": 0.49457808196025144,
+   "risk": 0.1908990922550553,
+   "blankning": 0.0,
+   "nyhetslista": [
+    {
+     "rubrik": "Volvo Group opens $700m plant in Monterrey, Mexico",
+     "sammanfattning": "The 1.7 million-square-foot site supplements the group's existing US manufacturing operations and strengthens its industrial footprint in the region.",
+     "datum": "2026-12-07",
+     "poang": 0.4588,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Volvo opens $700M Class 8 truck plant in Mexico",
+     "sammanfattning": "Volvo Group has opened a $700 million heavy-duty truck manufacturing plant near Monterrey, Mexico, supplementing the company's existing U.S. manufacturing operations. The post Volvo opens $700M Class 8 truck plant in Mexico appeared first on FreightWaves.",
+     "datum": "2026-12-07",
+     "poang": 0.0,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "EVO.ST",
+   "datum": "2026-12-10",
+   "pris": 887.5999755859375,
+   "ml": 0.4889198454238323,
+   "nyheter": 0.0,
+   "poang": 0.4889198454238323,
+   "risk": 0.21431056856149705,
+   "blankning": 1.46,
+   "nyhetslista": []
+  },
+  {
+   "aktie": "SKF-B.ST",
+   "datum": "2026-12-10",
+   "pris": 263.3999938964844,
+   "ml": 0.4889719180008365,
+   "nyheter": 0.765,
+   "poang": 0.5272219180008365,
+   "risk": 0.23861606400053234,
+   "blankning": 5.75,
+   "nyhetslista": [
+    {
+     "rubrik": "New Strong Sell Stocks for December 4th",
+     "sammanfattning": "ABR, SKFRY and ABG have been added to the Zacks Rank #5 (Strong Sell) List on December 4, 2026.",
+     "datum": "2026-12-04",
+     "poang": 0.765,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
@@ -442,46 +504,46 @@
   },
   {
    "aktie": "JNJ",
-   "datum": "2026-12-08",
-   "pris": 267.8399963378906,
-   "ml": 0.5042528816388726,
-   "nyheter": 0.53338,
-   "poang": 0.5309218816388726,
-   "risk": 0.2744441117628184,
+   "datum": "2026-12-10",
+   "pris": 257.19000244140625,
+   "ml": 0.5108599188944423,
+   "nyheter": 0.30924999999999997,
+   "poang": 0.5263224188944423,
+   "risk": 0.2936724434699727,
    "blankning": null,
    "nyhetslista": [
     {
-     "rubrik": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
-     "sammanfattning": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch.",
-     "datum": "2026-12-09",
-     "poang": 0.2732,
+     "rubrik": "3 Stocks I’d Buy in a Market Crash",
+     "sammanfattning": "Key TakeawaysRealty Income, Verizon and Johnson & Johnson pay dividends from rent, phone and internet bills, and medicines, money that doesn’t depend on the economy feeling good. Realty Income yields 5.",
+     "datum": "2026-12-10",
+     "poang": 0.0772,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Johnson & Johnson Just Raised Its Growth Target Through 2032",
-     "sammanfattning": "Wall Street shrugged at a bigger long-range promise, and the reason sits in next year's numbers. A handful of unproven drugs and a dilution-heavy 2027 decide whether the payoff ever arrives.",
-     "datum": "2026-12-09",
-     "poang": 0.5994,
+     "rubrik": "Why Is Johnson And Johnson (JNJ) Advancing In Lung Cancer And Dermatitis?",
+     "sammanfattning": "Johnson & Johnson (NYSE: JNJ) received FDA Fast Track designation for JNJ-1900 in combination with chemoradiotherapy in advanced non-small cell lung cancer. The company reported positive topline Phase 2b results for JNJ-7528 in atopic dermatitis, targeting IL-13 and TSLP with a bispecific antibody. Management highlighted oncology and immunology as key pipeline areas linked to JNJ-1900 and JNJ-7528, with further development plans underway. JNJ-1900's Fast Track status and JNJ-7528's Phase 2b...",
+     "datum": "2026-12-10",
+     "poang": -0.6369,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "4 “Sleep-Well-at-Night” Healthcare Dividend Stocks for Worry-Free Income",
-     "sammanfattning": "Drugs, devices and insurance all keep earning when the economy stalls, but each of these four healthcare blue chips hides a different threat to your paycheck. One faces lawsuits, one a fading blockbuster, and one a cost squeeze.",
-     "datum": "2026-12-09",
-     "poang": -0.296,
+     "rubrik": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
+     "sammanfattning": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits.",
+     "datum": "2026-12-10",
+     "poang": -0.3612,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "J&J Issues 2027 Outlook, Expects Drug Sales to Surpass $100B by 2032",
-     "sammanfattning": "JNJ's 2027 outlook points to accelerating growth, with drug sales projected to top $100 billion by 2032.",
-     "datum": "2026-12-09",
-     "poang": 0.5267,
+     "rubrik": "Johnson & Johnson vs. Novo Nordisk: Which Healthcare Stock Is a Better Buy for 2027?",
+     "sammanfattning": "Novo Nordisk's net margin stands far above Johnson & Johnson's, yet the diversified giant generated far more free cash flow.",
+     "datum": "2026-12-10",
+     "poang": 0.7574,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
@@ -490,14 +552,23 @@
   },
   {
    "aktie": "HD",
-   "datum": "2026-12-08",
-   "pris": 348.42999267578125,
-   "ml": 0.5118391008673493,
-   "nyheter": 0.23315999999999998,
-   "poang": 0.5234971008673492,
-   "risk": 0.2874574508935985,
+   "datum": "2026-12-10",
+   "pris": 345.1499938964844,
+   "ml": 0.4984701763954897,
+   "nyheter": 0.27668,
+   "poang": 0.5123041763954896,
+   "risk": 0.30391099356859963,
    "blankning": null,
    "nyhetslista": [
+    {
+     "rubrik": "2 Brilliant Stocks to Buy Now and Hold Forever",
+     "sammanfattning": "When money gets tight, Americans fix the house and the car they already own, and I think the two retailers they trust most for those repairs belong in a forever portfolio.",
+     "datum": "2026-12-10",
+     "poang": 0.7964,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
     {
      "rubrik": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release",
      "sammanfattning": "RH expects Q3 revenue growth, but lower earnings and margins are anticipated as costs rise and housing remains weak.",
@@ -524,12 +595,51 @@
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "AAPL",
+   "datum": "2026-12-10",
+   "pris": 341.42999267578125,
+   "ml": 0.49605130279052995,
+   "nyheter": 0.11137000000000001,
+   "poang": 0.50161980279053,
+   "risk": 0.2834726039492807,
+   "blankning": null,
+   "nyhetslista": [
+    {
+     "rubrik": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+     "sammanfattning": "Arc'teryx isn't cheap, and that's exactly the point. CEO Stuart Haselden tells Yahoo Finance Executive Editor Brian Sozzi how the Amer Sports brand turned high price tags into a growth engine: an uncompromising design process requires premium pricing for the margin structure to work, and customers keep paying for it. Haselden walks through the numbers behind the breakout hard-shell jackets",
+     "datum": "2026-12-10",
+     "poang": 0.3818,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
     },
     {
-     "rubrik": "Renters are outspending homeowners?! What to make of BofA's new data",
-     "sammanfattning": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at Bank of America's (BAC) fresh chart about homeowner versus renter spending on dining, merchandise, and more.",
-     "datum": "2026-12-08",
-     "poang": 0.3802,
+     "rubrik": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+     "sammanfattning": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street.",
+     "datum": "2026-12-10",
+     "poang": -0.4767,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "A Look at Stock Concentration",
+     "sammanfattning": "That is the share of U.S. adults who hold 10% or more of their investments in one company, according to Boldin, a retirement planning platform.",
+     "datum": "2026-12-10",
+     "poang": 0.296,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+     "sammanfattning": "The family behind Walmart manages billions in public markets, yet the filing reads less like a stock picker's playbook and more like something an ordinary saver could copy. What does the Walton office actually own, and what does it skip?",
+     "datum": "2026-12-10",
+     "poang": 0.6124,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
@@ -538,190 +648,46 @@
   },
   {
    "aktie": "UNH",
-   "datum": "2026-12-08",
-   "pris": 361.5799865722656,
-   "ml": 0.48559711137978845,
-   "nyheter": 0.26393,
-   "poang": 0.49879361137978845,
-   "risk": 0.3346995150741088,
+   "datum": "2026-12-10",
+   "pris": 346.0199890136719,
+   "ml": 0.494587377371845,
+   "nyheter": 0.38638,
+   "poang": 0.513906377371845,
+   "risk": 0.31989692088101895,
    "blankning": null,
    "nyhetslista": [
     {
-     "rubrik": "Ron Wyden Backs Medicare for All and Plans a Hearing on Health Insurers",
-     "sammanfattning": "Wyden is poised to lead the Senate Finance Committee and says he’ll support the bill Bernie Sanders plans to introduce early next year.",
-     "datum": "2026-12-09",
-     "poang": 0.5423,
+     "rubrik": "Humana Stock Rises—the Medicare Advantage Turnaround Continues",
+     "sammanfattning": "The company’s critical Medicare Advantage business has room to grow.",
+     "datum": "2026-12-10",
+     "poang": 0.1779,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "4 “Sleep-Well-at-Night” Healthcare Dividend Stocks for Worry-Free Income",
-     "sammanfattning": "Drugs, devices and insurance all keep earning when the economy stalls, but each of these four healthcare blue chips hides a different threat to your paycheck. One faces lawsuits, one a fading blockbuster, and one a cost squeeze.",
-     "datum": "2026-12-09",
-     "poang": -0.296,
+     "rubrik": "Kevin Warsh Says Investors Are Getting “More Discerning.” These 3 Stocks Could Benefit",
+     "sammanfattning": "If investors are becoming choosier, these three healthcare value plays should thrive.",
+     "datum": "2026-12-10",
+     "poang": 0.7506,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Humana Rallies 64.4% YTD: Is It Too Late to Buy the Stock Now?",
-     "sammanfattning": "HUM stock surges 64.4% this year as its Medicare Advantage outlook improves. But can an earnings rebound justify its steep valuation?",
-     "datum": "2026-12-09",
-     "poang": 0.4137,
+     "rubrik": "UnitedHealth Bets on AI to Reshape Litigation",
+     "sammanfattning": "Plus, the $12 trillion AI shift",
+     "datum": "2026-12-10",
+     "poang": -0.2023,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Is UnitedHealth Safer Or Riskier Than A Year Ago?",
-     "sammanfattning": "If you own UnitedHealth Group stock, you most likely bought it for steady profits and a dividend that has grown every year since 2014. On October 13, the company raised its profit outlook for 2026, yet the shares have fallen about 8% over the past month. So is UnitedHealth safer or riskier to own than it was a year ago.",
-     "datum": "2026-12-09",
-     "poang": 0.7624,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "XOM",
-   "datum": "2026-12-08",
-   "pris": 162.74000549316406,
-   "ml": 0.5153284905699905,
-   "nyheter": 0.20725000000000002,
-   "poang": 0.5256909905699906,
-   "risk": 0.27061777587711155,
-   "blankning": null,
-   "nyhetslista": [
-    {
-     "rubrik": "Scott Bessent's Iran Warning Puts Oil Investors on Alert",
-     "sammanfattning": "Global energy markets face another potentially consequential geopolitical development.",
-     "datum": "2026-12-09",
-     "poang": 0.2263,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "TotalEnergies Advances Papua LNG With 15-Year Marubeni Supply Deal",
-     "sammanfattning": "TTE moves Papua LNG closer to a final investment decision with a Marubeni supply deal that strengthens its position in Japan.",
-     "datum": "2026-12-09",
-     "poang": 0.4588,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Energy ETFs to Watch as Qatar Loses $20B in Hormuz War",
-     "sammanfattning": "Qatar's $20 billion energy loss could reshape US energy investment flows, putting ExxonMobil and Qatar-linked energy ETFs in focus.",
-     "datum": "2026-12-09",
-     "poang": -0.2732,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "ExxonMobil Weighs Cepu Block Exit as Pertamina Eyes its Stake",
-     "sammanfattning": "XOM weighs selling its 45% stake in Indonesia's Cepu block amid declining oil production and Pertamina's interest in acquiring the asset.",
-     "datum": "2026-12-09",
-     "poang": -0.0772,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "V",
-   "datum": "2026-12-08",
-   "pris": 437.4700012207031,
-   "ml": 0.46029019761924655,
-   "nyheter": 0.43529,
-   "poang": 0.4820546976192466,
-   "risk": 0.2433820547824919,
-   "blankning": null,
-   "nyhetslista": [
-    {
-     "rubrik": "Visa (V) Stock Looks Near Fair Value Today",
-     "sammanfattning": "Visa has ridden a strong five year share price run, and the question now is whether that market enthusiasm lines up with the returns the business earns on its capital. With the stock recently closing at US$437.47 and fresh deals in fraud prevention and digital payments in play, investors are asking if the underlying economics of Visa's network fully support that price. Over the past 5 years Visa has returned 116.4%, which puts real weight on whether its long term returns on capital can keep...",
-     "datum": "2026-12-09",
-     "poang": 0.9324,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Visa (V) Powers New AI Agent Payments Layer",
-     "sammanfattning": "Visa (NYSE:V) is partnering with Lithic on Lithic Strata, a new agentic payments layer built on Visa Intelligent Commerce. Lithic Strata uses Visa tokenization to let AI agents initiate transactions without exposing underlying card numbers or true credentials. The product combines Visa fraud tools and programmable controls so platforms can set spending rules for autonomous agent-initiated payments. Lithic Strata’s use of Visa Intelligent Commerce for AI agent payments is a fresh data point...",
-     "datum": "2026-12-09",
-     "poang": 0.7972,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Visa CEO rips card rate cap idea",
-     "sammanfattning": "The company’s chief executive, Ryan McInerney, said that efforts to curb credit card interest rates would make for “terrible” policy.",
-     "datum": "2026-12-09",
-     "poang": 0.6808,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
-     "sammanfattning": "Disney is the clear profit leader in this group. Chevron is the recent champion.",
-     "datum": "2026-12-09",
-     "poang": 0.9081,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "WMT",
-   "datum": "2026-12-08",
-   "pris": 126.30999755859375,
-   "ml": 0.4897732915234838,
-   "nyheter": 0.26758,
-   "poang": 0.5031522915234838,
-   "risk": 0.25925155214649903,
-   "blankning": null,
-   "nyhetslista": [
-    {
-     "rubrik": "Anthony O'Neal had a $40,000 car but couldn't afford a $5 meal. His money advice is a wake-up call.",
-     "sammanfattning": "A new year is coming. And with it, a new way to look at your money.",
-     "datum": "2026-12-08",
-     "poang": 0.0,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "What Just Happened To Target Stock This Year?",
-     "sammanfattning": "Counting dividends, Target shares returned 93% in the year to the close on Tuesday, December 8, while the S&P 500 returned about 7%. The climb ran across the whole year, and on November 18 Target reported a third straight quarter of higher sales and raised its full-year sales outlook. If you own the stock, you want to know how much of that jump is a better business and how much is a higher price on the same one.",
-     "datum": "2026-12-09",
-     "poang": 0.743,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "25% Upside for Amazon? Stifel Thinks So, and Here’s How",
-     "sammanfattning": "Key TakeawaysStifel initiated coverage of Amazon with a Buy rating and a $325 price target, 25% above the latest close. At $325, Amazon would trade at about 23x analysts’ 2028 earnings estimates, a bit below today’s 25x, so the target rests entirely on earnings growth.",
-     "datum": "2026-12-09",
-     "poang": 0.7152,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "JSAIY or WMT: Which Is the Better Value Stock Right Now?",
-     "sammanfattning": "JSAIY vs. WMT: Which Stock Is the Better Value Option?",
-     "datum": "2026-12-09",
-     "poang": 0.8738,
+     "rubrik": "Which beaten-down healthcare stocks can rebound over the next 6 to 12 months?",
+     "sammanfattning": "Investing.com -- A screen of large U.S. healthcare names (market cap above $10B) turned up 20 matches where both InvestingPro Fair Value and analyst targets point at least 10% higher. The top 10 by Fair Value upside are below. Many of these stocks have lagged over the past six months, which is why the upside looks wide.",
+     "datum": "2026-12-10",
+     "poang": 0.7906,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
@@ -730,93 +696,45 @@
   },
   {
    "aktie": "KO",
-   "datum": "2026-12-08",
-   "pris": 97.05000305175781,
-   "ml": 0.43233509424324507,
-   "nyheter": 0.43235,
-   "poang": 0.4539525942432451,
-   "risk": 0.2143237563439381,
+   "datum": "2026-12-10",
+   "pris": 95.18000030517578,
+   "ml": 0.43225183782926396,
+   "nyheter": 0.06999999999999999,
+   "poang": 0.43575183782926397,
+   "risk": 0.2349558503376121,
    "blankning": null,
    "nyhetslista": [
     {
-     "rubrik": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
-     "sammanfattning": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch.",
-     "datum": "2026-12-09",
-     "poang": 0.2732,
+     "rubrik": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
+     "sammanfattning": "Consumer stocks fell Thursday afternoon with the State Street Consumer Staples Select Sector SPDR ET",
+     "datum": "2026-12-10",
+     "poang": -0.296,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
-     "sammanfattning": "The beverage giant has raised its payout 64 years in a row, but this year's rally changed what a new buyer gets.",
-     "datum": "2026-12-09",
-     "poang": 0.0,
+     "rubrik": "Berkshire Hathaway’s Chairman Howard Buffett Just Joined Coca-Cola’s Board",
+     "sammanfattning": "Berkshire's chairman is back in Coca-Cola's boardroom, but the release says nothing about strategy, pay, or shares. With the stock near its high, one upcoming filing could reveal whether this seat signals anything at all.",
+     "datum": "2026-12-10",
+     "poang": 0.5013,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
-     "sammanfattning": "While AI chip darlings slid hard, a 130-year-old soda maker kept climbing, and now it sits near a record high with a rich multiple. One February announcement could decide whether the rally has room left to run.",
-     "datum": "2026-12-09",
-     "poang": 0.7506,
+     "rubrik": "European Stocks Close Sharply Lower Thursday Following US Rate Hike; German Inflation Slows Again",
+     "sammanfattning": "European stock markets closed sharply lower in Thursday trading as Wednesday's move by the US Federa",
+     "datum": "2026-12-10",
+     "poang": -0.5267,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
-     "sammanfattning": "Six household names never skipped a dividend through 2008 or 2020, yet their yields trail the flashy 10% payers many retirees chase. Why might the smaller check end up winning, and what trade-off are you accepting?",
-     "datum": "2026-12-09",
-     "poang": 0.7184,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "JPM",
-   "datum": "2026-12-08",
-   "pris": 311.5299987792969,
-   "ml": 0.4747702846477449,
-   "nyheter": 0.16504,
-   "poang": 0.4830222846477449,
-   "risk": 0.2744900080962897,
-   "blankning": null,
-   "nyhetslista": [
-    {
-     "rubrik": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
-     "sammanfattning": "JPMorgan (JPM) released a note on Tuesday addressing the frequent comparisons between Nvidia (NVDA) and Enron. Yahoo Finance Executive Editor Brian Sozzi takes a closer look.",
-     "datum": "2026-12-09",
-     "poang": 0.0,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says",
-     "sammanfattning": "Bob Michele, JPMorgan Asset Management's global head of fixed income, discusses his takeaways from the Federal Reserve's decision to raise interest rates by a quarter percentage point and pencil in an additional 50 basis points of increases in 2027.",
-     "datum": "2026-12-09",
-     "poang": 0.6249,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "JPMorgan's Michele Sees 'Sweet Spot' in AI Investing",
-     "sammanfattning": "Bob Michele, JPMorgan Asset Management's global head of fixed income, says he doesn't expect a material slowdown in the AI capital expenditure cycle. He speaks ahead of the Federal Reserve's interest-rate decision on \"The Fed Decides.\"",
-     "datum": "2026-12-09",
-     "poang": 0.6705,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
-     "sammanfattning": "Key TakeawaysJPMorgan’s Harlan Sur rates Sandisk Overweight with a $281 target, 214% above today’s price, after a 69% fall from its June high. Analysts expect fiscal 2028 earnings 16% above the next twelve months’ earnings, so most of the upside depends on a higher multiple.",
-     "datum": "2026-12-09",
+     "rubrik": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
+     "sammanfattning": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits.",
+     "datum": "2026-12-10",
      "poang": -0.3612,
      "relevant": true,
      "motivering": "",
@@ -825,191 +743,154 @@
    ]
   },
   {
-   "aktie": "PG",
-   "datum": "2026-12-08",
-   "pris": 177.0800018310547,
-   "ml": 0.43874937843294304,
-   "nyheter": 0.35589,
-   "poang": 0.45654387843294303,
-   "risk": 0.1917431351079611,
-   "blankning": null,
-   "nyhetslista": [
-    {
-     "rubrik": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
-     "sammanfattning": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch.",
-     "datum": "2026-12-09",
-     "poang": 0.2732,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Tide, Huggies and Clorox Are in Your Laundry Room: $90,000 Across These 3 Household Brands Pays More Than $3,400 a Year",
-     "sammanfattning": "Three household giants keep sending checks to shareholders, but only one of them pairs a decades-long raise streak with comfortable coverage. The other two carry CEO shake-ups, heavy debt, and a tighter margin for error than the payouts suggest.",
-     "datum": "2026-12-09",
-     "poang": -0.3291,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "PG vs. CL: Which Consumer Staples Stock Has the Competitive Edge?",
-     "sammanfattning": "Procter & Gamble boasts stronger stock momentum and a diversified portfolio, while Colgate-Palmolive offers better growth prospects and a valuation edge.",
-     "datum": "2026-12-09",
-     "poang": 0.875,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Clorox Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
-     "sammanfattning": "Clorox has raised its dividend for 49 straight years, yet the stock itself has gone almost nowhere for a decade. A debt-funded Purell deal and thinner payout coverage raise a tougher question for income investors.",
-     "datum": "2026-12-09",
-     "poang": 0.3818,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
+   "aktie": "HEXA-B.ST",
+   "datum": "2026-12-10",
+   "pris": 106.69999694824219,
+   "ml": 0.47676715253168295,
+   "nyheter": 0.0,
+   "poang": 0.47676715253168295,
+   "risk": 0.23379848645927898,
+   "blankning": 0.61,
+   "nyhetslista": []
   },
   {
-   "aktie": "GOOGL",
-   "datum": "2026-12-08",
-   "pris": 284.54998779296875,
-   "ml": 0.5768055767493819,
-   "nyheter": 0.15501,
-   "poang": 0.5845560767493819,
-   "risk": 0.4303783209210625,
+   "aktie": "XOM",
+   "datum": "2026-12-10",
+   "pris": 161.00999450683594,
+   "ml": 0.5077834540332955,
+   "nyheter": 0.15375,
+   "poang": 0.5154709540332955,
+   "risk": 0.26426515803601924,
    "blankning": null,
    "nyhetslista": [
     {
-     "rubrik": "Cathie Wood makes a surprising shift from Nvidia to AMD",
-     "sammanfattning": "ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies.",
-     "datum": "2026-12-09",
-     "poang": 0.2732,
+     "rubrik": "ExxonMobil Holdings (XOM) Wins Guyana Approval For New Border Offshore Block",
+     "sammanfattning": "ExxonMobil Holdings (NYSE:XOM) is preparing new offshore drilling in Guyana as the country targets higher oil output by 2027. Guyana has cleared Exxon to explore the Roraima block near the Venezuela maritime border, an area previously under force majeure. The expanded acreage adds to Exxon's existing Guyana offshore portfolio, which the government views as central to future national production plans. ExxonMobil's push into the Roraima block and wider Guyana offshore build out sits against...",
+     "datum": "2026-12-10",
+     "poang": -0.128,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Google makes a bold move in the quantum computing race",
-     "sammanfattning": "The commercial agreement advances Google's quantum computing technology toward practical scientific applications.",
-     "datum": "2026-12-09",
-     "poang": 0.7003,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
-     "sammanfattning": "Bitcoin rebounds ahead of Fed decision on renewed ETF flows. GameStop sells its bitcoin position for a loss.",
-     "datum": "2026-12-09",
-     "poang": -0.3182,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
-     "sammanfattning": "Cathie Wood’s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK’s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood’s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def",
-     "datum": "2026-12-09",
-     "poang": 0.9163,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "AAPL",
-   "datum": "2026-12-08",
-   "pris": 354.04998779296875,
-   "ml": 0.4757837489913046,
-   "nyheter": -0.051480000000000026,
-   "poang": 0.4732097489913046,
-   "risk": 0.24456248618511853,
-   "blankning": null,
-   "nyhetslista": [
-    {
-     "rubrik": "HSBC Sees Major Stock Market Shift Heading Into 2027",
-     "sammanfattning": "A familiar stock market trend could finally be changing.",
-     "datum": "2026-12-09",
-     "poang": 0.0,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "A $2 Billion Reason Why Apple Stock In Focus Today",
-     "sammanfattning": "Apple says EU found no credible harm as it appeals App Store streaming fine",
-     "datum": "2026-12-09",
-     "poang": 0.3506,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Tech Insiders Are Dumping Billions: Inside the 5 Biggest Executive Stock Sales of December 2026",
-     "sammanfattning": "A cloud networking company’s chairperson and chief executive reported selling $327.68 million of her company’s stock between November 25 and December 3, 2026, according to her SEC Form 4 filings, and those sales alone were larger than the total for any other company on this list. Part of the stock sat in her own name […]",
-     "datum": "2026-12-09",
-     "poang": -0.5106,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Outage reports hit Cloudflare as bitcoin fans troll the company",
-     "sammanfattning": "Scott Melker discusses bitcoin (BTC-USD) fans' backlash against Cloudflare (NET) CEO Matthew Prince after his vague posts questioning the cryptocurrency's security sparked a wave of outage reports, overwhelming the company's customer service.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
-     "datum": "2026-12-09",
-     "poang": 0.1531,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "MSFT",
-   "datum": "2026-12-08",
-   "pris": 476.8800048828125,
-   "ml": 0.5360430873243315,
-   "nyheter": 0.08634,
-   "poang": 0.5403600873243315,
-   "risk": 0.3514523791171528,
-   "blankning": null,
-   "nyhetslista": [
-    {
-     "rubrik": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
-     "sammanfattning": "MSFT is requiring a new level of employee commitment.",
-     "datum": "2026-12-09",
-     "poang": 0.3818,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-     "sammanfattning": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now.",
-     "datum": "2026-12-09",
+     "rubrik": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations?",
+     "sammanfattning": "COP's oil exposure and decades of drilling inventory support its outlook, but a premium valuation and falling earnings estimates add context.",
+     "datum": "2026-12-10",
      "poang": 0.2023,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "HSBC Sees Major Stock Market Shift Heading Into 2027",
-     "sammanfattning": "A familiar stock market trend could finally be changing.",
-     "datum": "2026-12-09",
+     "rubrik": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+     "sammanfattning": "Oil has slid from its October peak even as Middle East tensions keep simmering. Swelling inventories are fighting a geopolitical premium, and the winner will decide what happens next for producers, fuel prices, and your energy holdings.",
+     "datum": "2026-12-10",
+     "poang": -0.4588,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "BP Stock Trades at a Discount: A Buying Opportunity or a Value Trap?",
+     "sammanfattning": "BP trades below industry valuations as high oil prices and discoveries support growth, while debt and challenges selling Lightsource BP warrant attention.",
+     "datum": "2026-12-10",
+     "poang": 0.7184,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "V",
+   "datum": "2026-12-10",
+   "pris": 430.510009765625,
+   "ml": 0.4756603106325675,
+   "nyheter": 0.29297,
+   "poang": 0.4903088106325675,
+   "risk": 0.26419457764510995,
+   "blankning": null,
+   "nyhetslista": [
+    {
+     "rubrik": "2 Payment Stocks to Buy That Are Up in 2026 While the Nasdaq Sits in a Correction",
+     "sammanfattning": "Visa and Mastercard are still growing strongly, and a Nasdaq bear market won't change that.",
+     "datum": "2026-12-10",
+     "poang": 0.4215,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "AI to Reshape Corporate Cybersecurity Spending as Automated Threats Surge",
+     "sammanfattning": "Artificial intelligence has made cyberattacks and online fraud easier to execute, underscoring the n",
+     "datum": "2026-12-10",
+     "poang": -0.1779,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Affirm, Visa Among Payment Companies Poised for Growth in 2027, BofA Says",
+     "sammanfattning": "Affirm (AFRM), Visa (V), Block (XYZ) and Capital One (COF) are well-positioned payment companies for",
+     "datum": "2026-12-10",
+     "poang": 0.1779,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Europe Wants Its Own Way to Pay",
+     "sammanfattning": "Brussels has now reached a landmark agreement on something far more ordinary than AI but almost as fundamental: how Europeans pay for dinner.",
+     "datum": "2026-12-10",
+     "poang": 0.1655,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "WMT",
+   "datum": "2026-12-10",
+   "pris": 124.62000274658203,
+   "ml": 0.4878246720449685,
+   "nyheter": 0.36301,
+   "poang": 0.5059751720449684,
+   "risk": 0.2662093052144854,
+   "blankning": null,
+   "nyhetslista": [
+    {
+     "rubrik": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+     "sammanfattning": "Arc'teryx isn't cheap, and that's exactly the point. CEO Stuart Haselden tells Yahoo Finance Executive Editor Brian Sozzi how the Amer Sports brand turned high price tags into a growth engine: an uncompromising design process requires premium pricing for the margin structure to work, and customers keep paying for it. Haselden walks through the numbers behind the breakout hard-shell jackets",
+     "datum": "2026-12-10",
+     "poang": 0.3818,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Costco Earnings Rise Above Views On Surging Sales",
+     "sammanfattning": "The warehouse club's earnings and sales both beat estimates as same-store sales surged.",
+     "datum": "2026-12-10",
      "poang": 0.0,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "What Is Zoom No Longer Telling You?",
-     "sammanfattning": "Zoom Communications shares cost about 14 times the cash the business brought in over the past year, a little less than the roughly 15 times you pay for the S&P 500, which is one reason Zoom stock looks cheap. At that price, it helps to know how much of Zoom's future sales customers have already signed for. Management used to tell investors how much of those signed contracts would turn into sales within a year, as it last did on its February 2026 call. On its November 2026 call, it highlighted ho",
-     "datum": "2026-12-09",
-     "poang": 0.296,
+     "rubrik": "Food prices climb at fastest annual pace since 2023, driven by fruits and vegetables",
+     "sammanfattning": "Prices may be cooling in the US, but not for your holiday dinner or a night out at your local eatery.",
+     "datum": "2026-12-10",
+     "poang": -0.438,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+     "sammanfattning": "The family behind Walmart manages billions in public markets, yet the filing reads less like a stock picker's playbook and more like something an ordinary saver could copy. What does the Walton office actually own, and what does it skip?",
+     "datum": "2026-12-10",
+     "poang": 0.6124,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
@@ -1018,46 +899,46 @@
   },
   {
    "aktie": "NVDA",
-   "datum": "2026-12-08",
-   "pris": 129.86000061035156,
-   "ml": 0.4886283758022812,
-   "nyheter": 0.009370000000000012,
-   "poang": 0.4890968758022812,
-   "risk": 0.686721207593147,
+   "datum": "2026-12-10",
+   "pris": 125.56999969482422,
+   "ml": 0.523832975184114,
+   "nyheter": 0.13259,
+   "poang": 0.5304624751841139,
+   "risk": 0.7132226768683002,
    "blankning": null,
    "nyhetslista": [
     {
-     "rubrik": "How Nvidia's chips move across the world",
-     "sammanfattning": "Nvidia chips travel the world before they end up in data centers.",
-     "datum": "2026-12-09",
+     "rubrik": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
+     "sammanfattning": "Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa, Live from AIPCon to discuss the state of the AI revolution, Palantir's role in shaping AI adoption in the US and abroad, and his views on Nvidia (NVDA) and its CEO, Jensen Huang. \"Jensen is an incredibly strong leader,\" said Karp.",
+     "datum": "2026-12-10",
+     "poang": 0.7902,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Could Washington's AI pushback end up hindering open-weight models?",
+     "sammanfattning": "The Nvidia-backed (NVDA) startup Baseten raised $3 billion in its latest funding round at a $30 billion valuation.\n\nBaseten CEO Tuhin Srivastava sits down with Deirdre Bosa to discuss what Washington's latest stance on the AI frontier could mean for open-weight models.",
+     "datum": "2026-12-10",
      "poang": 0.0,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Trump weighs in on interest rate decision, AI concerns piling up, Nvidia faces test with auditor",
-     "sammanfattning": "Market Hang Host Turney Duff and his panel of experts weigh in on the looming FOMC decision and President Trump restating his views to the board that rates should be lowered. Plus, the panel conducts an AI \"check-up\": concerns across the industry, such as AI pushing into the creative realm and the ups and downs of the AI trade, pose challenges for investors. \n\nToday's panel includes Dave Nadig, ETF.com president; Danielle Hines, JPMorgan Asset Management Associate Director of US Equity Research; Ross Mayfield, Baird Investment Strategist; and Emily Peck, Axios Markets Reporter.",
-     "datum": "2026-12-09",
-     "poang": 0.7717,
+     "rubrik": "Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist",
+     "sammanfattning": "All three major US stock indexes (^DJI, ^GSPC, ^IXIC) closed in the red on Thursday, with tech names like Nvidia (NVDA) driving much of the market's downturn.\n\nBaird tech strategist Ted Mortonson sits down with Deirdre Bosa to highlight the primary drivers of the market action.",
+     "datum": "2026-12-10",
+     "poang": 0.5994,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
-     "sammanfattning": "Host Turney Duff and his panel of experts weigh in on what Nvidia's (NVDA) withdrawn reliance on long-time auditor PwC represents for the AI chipmaker as investors await its third quarter 10-Q filing.\n\nToday's panel includes ETF.com president Dave Nadig, J.P. Morgan Asset Management associate director of US equity research and portfolio manager Danielle Hines, Baird Investment Strategist Ross Mayfield, and Axios markets reporter Emily Peck.\n\n",
-     "datum": "2026-12-09",
-     "poang": 0.4404,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
-     "sammanfattning": "Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people.",
-     "datum": "2026-12-09",
-     "poang": -0.8481,
+     "rubrik": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+     "sammanfattning": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street.",
+     "datum": "2026-12-10",
+     "poang": -0.4767,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
@@ -1065,384 +946,47 @@
    ]
   },
   {
-   "aktie": "AMZN",
-   "datum": "2026-12-08",
-   "pris": 259.42999267578125,
-   "ml": 0.5027409947672057,
-   "nyheter": 0.24398999999999998,
-   "poang": 0.5149404947672057,
-   "risk": 0.34191790198360217,
+   "aktie": "JPM",
+   "datum": "2026-12-10",
+   "pris": 303.17999267578125,
+   "ml": 0.44646257008403745,
+   "nyheter": 0.10174000000000002,
+   "poang": 0.45154957008403745,
+   "risk": 0.3148440083234356,
    "blankning": null,
    "nyhetslista": [
     {
-     "rubrik": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-     "sammanfattning": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now.",
-     "datum": "2026-12-09",
-     "poang": 0.2023,
+     "rubrik": "A few of the shocking numbers from JPMorgan's sports-betting report",
+     "sammanfattning": "JPMorgan's (JPM) Michael Cembalest published a note this week on sports betting and prediction markets. \"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at the report's chart that's going viral.",
+     "datum": "2026-12-10",
+     "poang": -0.4019,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "What Just Happened To Target Stock This Year?",
-     "sammanfattning": "Counting dividends, Target shares returned 93% in the year to the close on Tuesday, December 8, while the S&P 500 returned about 7%. The climb ran across the whole year, and on November 18 Target reported a third straight quarter of higher sales and raised its full-year sales outlook. If you own the stock, you want to know how much of that jump is a better business and how much is a higher price on the same one.",
-     "datum": "2026-12-09",
-     "poang": 0.743,
+     "rubrik": "The wave of cyberattack news may lull the public into a sense of security: BofA",
+     "sammanfattning": "The nonstop news of technical hiccups and hacks may be numbing users to cyber threats.",
+     "datum": "2026-12-10",
+     "poang": -0.3612,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "What Check Point Software Technologies (CHKP)'s Board Appointment Means For Shareholders",
-     "sammanfattning": "Check Point Software Technologies recently appointed former Meta Chief Information Security Officer Guy Rosen to its Board and expanded AI focused security offerings, including Cloud Firewall as a Service now available across major cloud marketplaces. These moves deepen Check Point Software Technologies presence in AI centric security, aligning board expertise, cloud delivered products and third party integrations such as Amazon Bedrock AgentCore with its push toward subscription driven,...",
-     "datum": "2026-12-09",
-     "poang": 0.9042,
+     "rubrik": "JPMorgan’s longtime No. 2 exec to exit with $115M — as bank still seeks successor to Jamie Dimon",
+     "sammanfattning": "Ex-JPM President Daniel Pinto rode out an 18-month vice chair stint to clear his vesting cliff with days to spare — while his final-year pay stays secret.",
+     "datum": "2026-12-10",
+     "poang": 0.4767,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
     },
     {
-     "rubrik": "Rivian Just Lost Nearly $800 Million in Market Value in a Day Despite Unveiling a Robotaxi Built for Uber. Here’s What It Means for a 65-Year-Old With $100,000 in Rivian",
-     "sammanfattning": "Rivian showed off a robotaxi for Uber, and Wall Street responded by selling. For retirees holding a big RIVN position, the real question is why the D2's 2028 timeline matters more than any reveal and what that means for the years ahead.",
-     "datum": "2026-12-09",
-     "poang": 0.0516,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "SHB-A.ST",
-   "datum": "2026-12-09",
-   "pris": 161.89999389648438,
-   "ml": 0.44624430342617016,
-   "nyheter": 0.9382,
-   "poang": 0.49315430342617017,
-   "risk": 0.17998110265001116,
-   "blankning": 1.9,
-   "nyhetslista": [
-    {
-     "rubrik": "Svenska Handelsbanken (OM:SHB A) Stock Still Looks Undervalued Following Its 188% Run",
-     "sammanfattning": "Svenska Handelsbanken has delivered strong share price gains over the past five years, which naturally puts fresh focus on whether those returns are supported by the returns it earns on its capital. With that kind of track record in the rear-view mirror, the issue now is whether the current price fairly reflects the bank's ability to keep putting its balance sheet to work efficiently. Over the past 5 years the stock has returned 187.7%, which raises the question of how much of that move is...",
-     "datum": "2026-12-08",
-     "poang": 0.9382,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "EVO.ST",
-   "datum": "2026-12-09",
-   "pris": 895.7999877929688,
-   "ml": 0.47076493804166725,
-   "nyheter": 0.0,
-   "poang": 0.47076493804166725,
-   "risk": 0.22099342362712746,
-   "blankning": 1.46,
-   "nyhetslista": []
-  },
-  {
-   "aktie": "TELIA.ST",
-   "datum": "2026-12-09",
-   "pris": 51.18000030517578,
-   "ml": 0.4957824543926316,
-   "nyheter": 0.7832899999999999,
-   "poang": 0.5349469543926316,
-   "risk": 0.21525505484893312,
-   "blankning": 0.0,
-   "nyhetslista": [
-    {
-     "rubrik": "Is Nisshin Seifun Group (TSE:2002) Fully Priced On Future Cash Flow?",
-     "sammanfattning": "Nisshin Seifun Group has delivered strong shareholder gains in recent years, so the question now is whether the current share price lines up with the cash flows the business is expected to produce. With the stock recently closing at ¥2,436.5, investors are increasingly focused on what its cash generation can reasonably support. Over the past 5 years the stock has returned 64.3%. That puts real weight on whether the cash flow profile can carry that kind of value shift. The group’s ability to...",
-     "datum": "2026-12-09",
-     "poang": 0.9393,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Mersen (ENXTPA:MRN) Stock Still Looks Like A Bargain On Cash Flow",
-     "sammanfattning": "Mersen has delivered a strong share price run, and the question now is whether that move lines up with the cash flows the business is expected to generate. With the spotlight on its recent gains, investors are asking if the current valuation is still grounded in the company’s underlying cash engine or if expectations have started to stretch ahead of it. The stock has returned 86.1% over the past year, which puts a lot more weight on whether the current price can be backed by future cash...",
-     "datum": "2026-12-09",
-     "poang": 0.8834,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "IntegraFin H2 Earnings Call Highlights",
-     "sammanfattning": "IntegraFin (LON:IHP) reported a 24% rise in underlying pretax profit for its fiscal 2026 year as assets on its Transact investment platform grew and the company held administrative expense growth to 3%. For the year ended Sept. 30, revenue increased 13% to £177.3 million, while underlying pretax pr",
-     "datum": "2026-12-09",
-     "poang": 0.8074,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "IntegraFin Holdings PLC (LSE:IHP) (Q4 2026) Earnings Call Highlights: Record Profits, 24% ...",
-     "sammanfattning": "AI-generated: IntegraFin Holdings PLC (LSE:IHP) posts record underlying PBT of 93.8 million with a 53% margin, raises its total dividend by 24% to 14.0 pence per share, and flags pension-related flow",
-     "datum": "2026-12-09",
-     "poang": 0.6249,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "AZN.ST",
-   "datum": "2026-12-09",
-   "pris": 1950.0,
-   "ml": 0.44436016964679026,
-   "nyheter": 0.22013,
-   "poang": 0.45536666964679023,
-   "risk": 0.22594567156211454,
-   "blankning": 0.0,
-   "nyhetslista": [
-    {
-     "rubrik": "Merck's Keytruda Drives its 2026 Revenue Surge: What's Ahead?",
-     "sammanfattning": "MRK expects Keytruda to reach $35 billion in peak sales by 2028, while its expected patent loss puts the next phase of growth in focus.",
-     "datum": "2026-12-09",
-     "poang": 0.1027,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Stocks That You Can Keep on Your Radar as Cancer Care Evolves",
-     "sammanfattning": "Rising cancer incidence and advances in oncology are creating growth opportunities as NVS, IOVA and RXRX pursue diverse treatment strategies.",
-     "datum": "2026-12-07",
-     "poang": -0.0516,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "AstraZeneca asserts Tagrisso’s SoC status on long-term lung cancer data debut",
-     "sammanfattning": "Tagrisso is one of AstraZeneca’s many cancer drugs that the company hopes will drive its continued growth into the 2030s and beyond.",
-     "datum": "2026-12-07",
-     "poang": -0.6597,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-     "sammanfattning": "J&J will outline its growth plans, and Sanofi will update investors after agreeing to buy Insmed for $41 billion.",
-     "datum": "2026-12-07",
-     "poang": 0.4404,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "ATCO-A.ST",
-   "datum": "2026-12-09",
-   "pris": 191.0,
-   "ml": 0.475166363757813,
-   "nyheter": -0.1779,
-   "poang": 0.46627136375781303,
-   "risk": 0.3174691100604722,
-   "blankning": 0.0,
-   "nyhetslista": [
-    {
-     "rubrik": "JPMorgan’s Top 10 European Capital Goods Stocks to Buy Now",
-     "sammanfattning": "Investing.com -- JPMorgan has named its top-rated stocks in the European Capital Goods sector, assigning an Overweight rating to each. Here is the ranked list, along with the key investment case and price target for each name.",
-     "datum": "2026-12-08",
-     "poang": -0.1779,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "SKF-B.ST",
-   "datum": "2026-12-09",
-   "pris": 264.5,
-   "ml": 0.46973071361654706,
-   "nyheter": 0.765,
-   "poang": 0.5079807136165471,
-   "risk": 0.28844911047487515,
-   "blankning": 4.63,
-   "nyhetslista": [
-    {
-     "rubrik": "New Strong Sell Stocks for December 4th",
-     "sammanfattning": "ABR, SKFRY and ABG have been added to the Zacks Rank #5 (Strong Sell) List on December 4, 2026.",
-     "datum": "2026-12-04",
-     "poang": 0.765,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "SWED-A.ST",
-   "datum": "2026-12-09",
-   "pris": 414.3999938964844,
-   "ml": 0.4784578445560425,
-   "nyheter": 0.0,
-   "poang": 0.4784578445560425,
-   "risk": 0.21674261009190535,
-   "blankning": 0.88,
-   "nyhetslista": []
-  },
-  {
-   "aktie": "HEXA-B.ST",
-   "datum": "2026-12-09",
-   "pris": 110.44999694824219,
-   "ml": 0.4779887549080951,
-   "nyheter": 0.0,
-   "poang": 0.4779887549080951,
-   "risk": 0.24104279173389745,
-   "blankning": 0.61,
-   "nyhetslista": []
-  },
-  {
-   "aktie": "INVE-B.ST",
-   "datum": "2026-12-09",
-   "pris": 417.54998779296875,
-   "ml": 0.46527866941412466,
-   "nyheter": 0.0,
-   "poang": 0.46527866941412466,
-   "risk": 0.18817905566645565,
-   "blankning": 0.0,
-   "nyhetslista": []
-  },
-  {
-   "aktie": "ESSITY-B.ST",
-   "datum": "2026-12-09",
-   "pris": 292.70001220703125,
-   "ml": 0.46892508363867585,
-   "nyheter": 0.705,
-   "poang": 0.5041750836386758,
-   "risk": 0.17187117114214823,
-   "blankning": 1.7600000000000002,
-   "nyhetslista": [
-    {
-     "rubrik": "Essity (OM:ESSITY B) Stock Sees Modest Fair Value Lift After Q3 Analyst Revisions",
-     "sammanfattning": "Essity’s analyst narrative has shifted again, with the average valuation reference point moving from SEK 268.20 to SEK 278.66 and individual price targets ranging from SEK 247 to SEK 274.90. Recent research ties these price target adjustments to refreshed post Q3 estimates and a cautious but still constructive read on Essity’s execution against its current forecasts. As you read on, you will see how these moving targets fit into the wider story and what to watch if you want to keep up with...",
-     "datum": "2026-12-09",
-     "poang": 0.705,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "SEB-A.ST",
-   "datum": "2026-12-09",
-   "pris": 213.89999389648438,
-   "ml": 0.5027274687998429,
-   "nyheter": -0.25,
-   "poang": 0.49022746879984286,
-   "risk": 0.22637091902754433,
-   "blankning": 0.63,
-   "nyhetslista": [
-    {
-     "rubrik": "SEB Appoints Jonas Ahlstrom as CEO",
-     "sammanfattning": "Skandinaviska Enskilda Banken named Jonas Ahlstrom as its new chief executive, replacing Johan Torgeby, who resigned in October due to personal and family-related reasons.",
-     "datum": "2026-12-09",
-     "poang": -0.25,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "ASSA-B.ST",
-   "datum": "2026-12-09",
-   "pris": 409.3999938964844,
-   "ml": 0.41338237385513704,
-   "nyheter": 0.0,
-   "poang": 0.41338237385513704,
-   "risk": 0.18075191119841594,
-   "blankning": 0.69,
-   "nyhetslista": []
-  },
-  {
-   "aktie": "SAND.ST",
-   "datum": "2026-12-09",
-   "pris": 348.3999938964844,
-   "ml": 0.4924924286400006,
-   "nyheter": 0.5719,
-   "poang": 0.5210874286400006,
-   "risk": 0.3114768767908176,
-   "blankning": 0.5,
-   "nyhetslista": [
-    {
-     "rubrik": "Sandvik wins order for 38-unit fleet for Jerritt Canyon mine restart",
-     "sammanfattning": "The underground equipment deliveries are scheduled to begin in January 2027 and continue through February 2028.",
-     "datum": "2026-12-09",
-     "poang": 0.5719,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "ABB.ST",
-   "datum": "2026-12-09",
-   "pris": 842.0,
-   "ml": 0.4849698367878204,
-   "nyheter": 0.4047,
-   "poang": 0.5052048367878204,
-   "risk": 0.3228461652331455,
-   "blankning": 0.0,
-   "nyhetslista": [
-    {
-     "rubrik": "What Is ABB (SWX:ABBN) Gaining From Its New U.S. Metal Printing Cell?",
-     "sammanfattning": "ABB (SWX: ABBN) and metal 3D printing firm Meltio launched a U.S.-based robotic cell for on-demand metal part production. The modular cell combines ABB industrial robots with Meltio wire-laser metal deposition technology for automated printing, repair and cladding of metal components. American manufacturers in automotive, aerospace and defense are the initial targets for the new cell, which is aimed at localizing spare part supply. The ABB and Meltio on-demand metal cell matters, but...",
-     "datum": "2026-12-08",
-     "poang": 0.3506,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "What ABB Holders Got Right",
-     "sammanfattning": "If you only skimmed ABB headlines this year, it might be Intelleqt, the low voltage motor with built in intelligence feeding AI ready data from its first rotation, that caught your eye. For ABB shareholders, the return over the past year was 22.0%, including dividends. If you were weighing a buy decision back on 2025-12-04, what would you have needed to believe about electrification demand and ABB’s digital push for that outcome to feel reasonable? A Narrative on Simply Wall St is one...",
-     "datum": "2026-12-06",
-     "poang": 0.4588,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    }
-   ]
-  },
-  {
-   "aktie": "VOLV-B.ST",
-   "datum": "2026-12-09",
-   "pris": 348.70001220703125,
-   "ml": 0.47714343833054834,
-   "nyheter": 0.2294,
-   "poang": 0.4886134383305483,
-   "risk": 0.2200367014911807,
-   "blankning": 0.0,
-   "nyhetslista": [
-    {
-     "rubrik": "Volvo Group opens $700m plant in Monterrey, Mexico",
-     "sammanfattning": "The 1.7 million-square-foot site supplements the group's existing US manufacturing operations and strengthens its industrial footprint in the region.",
-     "datum": "2026-12-07",
-     "poang": 0.4588,
-     "relevant": true,
-     "motivering": "",
-     "metod": "VADER"
-    },
-    {
-     "rubrik": "Volvo opens $700M Class 8 truck plant in Mexico",
-     "sammanfattning": "Volvo Group has opened a $700 million heavy-duty truck manufacturing plant near Monterrey, Mexico, supplementing the company's existing U.S. manufacturing operations. The post Volvo opens $700M Class 8 truck plant in Mexico appeared first on FreightWaves.",
-     "datum": "2026-12-07",
-     "poang": 0.0,
+     "rubrik": "JPMorgan Investment Arm Wins Approval For Office Development",
+     "sammanfattning": "J.P. Morgan Asset Management won approval to refurbish and extend 140 Aldersgate, with £60M planned for the City of London office project.",
+     "datum": "2026-12-10",
+     "poang": 0.9501,
      "relevant": true,
      "motivering": "",
      "metod": "VADER"
@@ -1451,12 +995,12 @@
   },
   {
    "aktie": "HM-B.ST",
-   "datum": "2026-12-09",
-   "pris": 176.14999389648438,
-   "ml": 0.48749996881317664,
+   "datum": "2026-12-10",
+   "pris": 172.60000610351562,
+   "ml": 0.5065141186074082,
    "nyheter": -0.8523000000000001,
-   "poang": 0.44488496881317663,
-   "risk": 0.22506798256544272,
+   "poang": 0.46389911860740823,
+   "risk": 0.2184231391971691,
    "blankning": 1.35,
    "nyhetslista": [
     {
@@ -1489,24 +1033,500 @@
    ]
   },
   {
-   "aktie": "ERIC-B.ST",
-   "datum": "2026-12-09",
-   "pris": 107.75,
-   "ml": 0.5017669992618915,
+   "aktie": "SHB-A.ST",
+   "datum": "2026-12-10",
+   "pris": 160.39999389648438,
+   "ml": 0.4481151921274022,
+   "nyheter": 0.9382,
+   "poang": 0.4950251921274022,
+   "risk": 0.16795273075358957,
+   "blankning": 1.9,
+   "nyhetslista": [
+    {
+     "rubrik": "Svenska Handelsbanken (OM:SHB A) Stock Still Looks Undervalued Following Its 188% Run",
+     "sammanfattning": "Svenska Handelsbanken has delivered strong share price gains over the past five years, which naturally puts fresh focus on whether those returns are supported by the returns it earns on its capital. With that kind of track record in the rear-view mirror, the issue now is whether the current price fairly reflects the bank's ability to keep putting its balance sheet to work efficiently. Over the past 5 years the stock has returned 187.7%, which raises the question of how much of that move is...",
+     "datum": "2026-12-08",
+     "poang": 0.9382,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "AMZN",
+   "datum": "2026-12-10",
+   "pris": 249.88999938964844,
+   "ml": 0.49819053498779325,
+   "nyheter": 0.16101000000000004,
+   "poang": 0.5062410349877933,
+   "risk": 0.35558747830085574,
+   "blankning": null,
+   "nyhetslista": [
+    {
+     "rubrik": "Can Amazon afford to play hardball with New York City?",
+     "sammanfattning": "Host Turney Duff and his panel of experts weigh in on New York City Mayor Mamdani's  delivery-worker bill against Amazon (AMZN) and what happens if the company pushes back against the city.\n\nToday's panel includes Mark Lehmann, Citizens Commercial Bank Vice Chair; Kenny Polcari, Slatestone Wealth Partner and Chief Market Strategist and Kace Capital Advisors Founder and CEO; and Yahoo Finance's Julie Hyman.",
+     "datum": "2026-12-10",
+     "poang": 0.7906,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
+     "sammanfattning": "New York City's newly amended legislation to protect third-party delivery workers is headed toward a vote next week.",
+     "datum": "2026-12-10",
+     "poang": -0.2263,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+     "sammanfattning": "The next batch of Amazon's internet satellites is scheduled to go up on a SpaceX rocket this month. The company Amazon is trying to catch is also helping it get off the ground.",
+     "datum": "2026-12-10",
+     "poang": 0.2579,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Amazon plans to launch portable AI gadgets in 2027",
+     "sammanfattning": "Amazon plans to start selling portable AI gadgets in 2027, betting it can get people to take Alexa with them when they leave home.",
+     "datum": "2026-12-10",
+     "poang": 0.296,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "SEB-A.ST",
+   "datum": "2026-12-10",
+   "pris": 210.8000030517578,
+   "ml": 0.47722482163136853,
+   "nyheter": -0.25,
+   "poang": 0.4647248216313685,
+   "risk": 0.215960978529625,
+   "blankning": 0.63,
+   "nyhetslista": [
+    {
+     "rubrik": "SEB Appoints Jonas Ahlstrom as CEO",
+     "sammanfattning": "Skandinaviska Enskilda Banken named Jonas Ahlstrom as its new chief executive, replacing Johan Torgeby, who resigned in October due to personal and family-related reasons.",
+     "datum": "2026-12-09",
+     "poang": -0.25,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "SAND.ST",
+   "datum": "2026-12-10",
+   "pris": 344.6000061035156,
+   "ml": 0.484221216027365,
+   "nyheter": 0.5719,
+   "poang": 0.512816216027365,
+   "risk": 0.27518409564443086,
+   "blankning": 0.5,
+   "nyhetslista": [
+    {
+     "rubrik": "Sandvik wins order for 38-unit fleet for Jerritt Canyon mine restart",
+     "sammanfattning": "The underground equipment deliveries are scheduled to begin in January 2027 and continue through February 2028.",
+     "datum": "2026-12-09",
+     "poang": 0.5719,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "PG",
+   "datum": "2026-12-10",
+   "pris": 173.72999572753906,
+   "ml": 0.4455223826967174,
+   "nyheter": -0.018929999999999995,
+   "poang": 0.4445758826967174,
+   "risk": 0.22375852941529242,
+   "blankning": null,
+   "nyhetslista": [
+    {
+     "rubrik": "He Named His Girlfriend on His Procter & Gamble Retirement Plan in 1987 and Broke Up Two Years Later. When He Died at 59, Federal Courts Awarded Her Over $750,000 Instead of His Family",
+     "sammanfattning": "He updated his life insurance every single year, yet one form he signed in 1987 quietly decided who got his retirement savings. His brothers fought it for years, and federal law refused to bend.",
+     "datum": "2026-12-10",
+     "poang": -0.802,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
+     "sammanfattning": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits.",
+     "datum": "2026-12-10",
+     "poang": -0.3612,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Procter & Gamble (PG) Stock May Trade At A Discount As It Gains 30%",
+     "sammanfattning": "Procter & Gamble has delivered a solid share price climb over the past year, which naturally puts the spotlight on whether that move lines up with the cash the business can generate. With fresh headlines around acquisitions, AI driven operations and cost cuts, the key issue now is how the current price relates to the company’s future cash flows. Over the past 12 months the stock has returned 29.9%, which puts real pressure on the question of whether today’s valuation is still grounded in the...",
+     "datum": "2026-12-10",
+     "poang": 0.4767,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Procter & Gamble (PG): Pricing Power Is Intact, but Margins Are Under Pressure",
+     "sammanfattning": "We recently published the list, 10 Best Wide Moat Stocks to Buy for 2027, and Procter & Gamble ranked 9th. Despite a late-month recovery, the S&P 500 and Nasdaq Composite had their worst November since the 2008 financial crisis. The S&P 500 climbed 0.65% to settle at 7,344.73 on November 30, while the Nasdaq rose […]",
+     "datum": "2026-12-10",
+     "poang": -0.836,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "AZN.ST",
+   "datum": "2026-12-10",
+   "pris": 1933.5,
+   "ml": 0.4832309567764983,
+   "nyheter": 0.19756999999999997,
+   "poang": 0.4931094567764983,
+   "risk": 0.20747944835877258,
+   "blankning": 0.0,
+   "nyhetslista": [
+    {
+     "rubrik": "Our Pick Of The Best British Undervalued Stocks In December 2026",
+     "sammanfattning": "Major central banks, including the Bank of England, are still lifting interest rates to keep inflation in check. Higher borrowing costs often pressure weaker businesses, yet financially stronger British companies with healthy cash generation and modest debt can become quietly overlooked. That gap between quality and price is where value-focused investors start to care. This article highlights three such high quality, undervalued UK stocks from our screener. The three stocks featured below are...",
+     "datum": "2026-12-10",
+     "poang": 0.8402,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "What Is AstraZeneca (LSE:AZN) Signaling With Its ASH 2026 Hematology Data?",
+     "sammanfattning": "AstraZeneca (LSE:AZN) presented new hematology, rare disease and cell therapy data at the ASH 2026 meeting in December. The update included late stage results for surovatamig and zipidcabgene autoleucel in several difficult to treat blood disorders. Several trials reported data that clinicians at ASH 2026 suggested could influence future standards of care in hematology. The fresh ASH 2026 data on surovatamig and zipidcabgene autoleucel comes in addition to a wider story our research has...",
+     "datum": "2026-12-10",
+     "poang": 0.6908,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Is AstraZeneca (LSE:AZN) Priced For Future Cash Flows After Pipeline Progress?",
+     "sammanfattning": "AstraZeneca has been in the spotlight with fresh clinical data in cancer and hematology plus progress in weight loss and precision medicine. This puts a sharper focus on whether the current share price is fully supported by the cash the business can generate over time. With the stock now reflecting years of execution and pipeline work, the live question is how that quoted price lines up against an intrinsic value estimate grounded in its cash flows. Over the past 5 years AstraZeneca has...",
+     "datum": "2026-12-10",
+     "poang": 0.7501,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "HSBC upgrades AstraZeneca, Pfizer, GSK and Novartis to Buy",
+     "sammanfattning": "Investing.com -- HSBC upgraded AstraZeneca, Pfizer, GSK and Novartis to Buy from Hold, and Biogen to Hold from Reduce, in its 2027 healthcare outlook, warning that biopharma valuations are near decade highs.",
+     "datum": "2026-12-10",
+     "poang": -0.34,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "SWED-A.ST",
+   "datum": "2026-12-10",
+   "pris": 410.20001220703125,
+   "ml": 0.4879703049637696,
+   "nyheter": 0.9612,
+   "poang": 0.5360303049637696,
+   "risk": 0.20043190661627816,
+   "blankning": 0.88,
+   "nyhetslista": [
+    {
+     "rubrik": "Swedbank (OM:SWED A) Stock Could Be 36% Undervalued As Returns Stay Strong",
+     "sammanfattning": "Swedbank has delivered strong share price gains in recent years, which raises a simple question for anyone looking at the stock today. Are investors now paying a price that is fully explained by the returns the bank earns on its capital? Swedbank shares have returned 237.0% over the past 5 years. That puts real weight on whether the business has generated capital returns strong enough to underpin that kind of outcome. The bank’s model ties profitability closely to how efficiently it uses...",
+     "datum": "2026-12-10",
+     "poang": 0.9612,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "GOOGL",
+   "datum": "2026-12-10",
+   "pris": 271.9800109863281,
+   "ml": 0.5870030081453151,
+   "nyheter": 0.04899999999999999,
+   "poang": 0.5894530081453151,
+   "risk": 0.45665670959747595,
+   "blankning": null,
+   "nyhetslista": [
+    {
+     "rubrik": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
+     "sammanfattning": "Key TakeawaysTeraWulf and Applied Digital fell after Nvidia’s filing flagged funding risks for its AI cloud partners. Alphabet’s Google backs the rent Anthropic will pay on TeraWulf’s Kentucky campus, but only once it’s delivered.",
+     "datum": "2026-12-10",
+     "poang": -0.34,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Google's New Smart Glasses Are Worthy Rival to Meta's Ray-Bans",
+     "sammanfattning": "Alphabet Inc.'s Google and Samsung Electronics Co. are releasing their long-in-the-works smart glasses today, finally giving Meta Platforms Inc. credible competition in a category that the Facebook parent has so far dominated. The new eyewear, developed in partnership with Warby Parker and Gentle Monster, comes in a wide range of styles   all of which include a built-in camera, microphones and comprehensive artificial intelligence software features. Bloomberg's Mark Gurman joins from Los Angeles with more.",
+     "datum": "2026-12-10",
+     "poang": 0.9493,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+     "sammanfattning": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street.",
+     "datum": "2026-12-10",
+     "poang": -0.4767,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
+     "sammanfattning": "Reddit (RDDT) offers something an artificial intelligence (AI) search engine can summarize but never replicate: real buyers who try a product and share firsthand experiences. That distinction makes me Bullish on the online discussion platform after a sell-off that left it trading at about 14.2x estimated 2027 earnings. During its third-quarter 2026 earnings call in October, CEO Steve Huffman echoed that view, saying Reddit “captures the human experience in a way that no other platform can replic",
+     "datum": "2026-12-10",
+     "poang": 0.3716,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "ABB.ST",
+   "datum": "2026-12-10",
+   "pris": 839.2000122070312,
+   "ml": 0.46739994664489454,
+   "nyheter": 0.4047,
+   "poang": 0.48763494664489454,
+   "risk": 0.2853097720007623,
+   "blankning": 0.0,
+   "nyhetslista": [
+    {
+     "rubrik": "What Is ABB (SWX:ABBN) Gaining From Its New U.S. Metal Printing Cell?",
+     "sammanfattning": "ABB (SWX: ABBN) and metal 3D printing firm Meltio launched a U.S.-based robotic cell for on-demand metal part production. The modular cell combines ABB industrial robots with Meltio wire-laser metal deposition technology for automated printing, repair and cladding of metal components. American manufacturers in automotive, aerospace and defense are the initial targets for the new cell, which is aimed at localizing spare part supply. The ABB and Meltio on-demand metal cell matters, but...",
+     "datum": "2026-12-08",
+     "poang": 0.3506,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "What ABB Holders Got Right",
+     "sammanfattning": "If you only skimmed ABB headlines this year, it might be Intelleqt, the low voltage motor with built in intelligence feeding AI ready data from its first rotation, that caught your eye. For ABB shareholders, the return over the past year was 22.0%, including dividends. If you were weighing a buy decision back on 2025-12-04, what would you have needed to believe about electrification demand and ABB’s digital push for that outcome to feel reasonable? A Narrative on Simply Wall St is one...",
+     "datum": "2026-12-06",
+     "poang": 0.4588,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "ASSA-B.ST",
+   "datum": "2026-12-10",
+   "pris": 401.6000061035156,
+   "ml": 0.43728807717841467,
    "nyheter": 0.0,
-   "poang": 0.5017669992618915,
-   "risk": 0.2552025665120208,
-   "blankning": 3.8,
+   "poang": 0.43728807717841467,
+   "risk": 0.17841662141226103,
+   "blankning": 0.69,
    "nyhetslista": []
   },
   {
+   "aktie": "META",
+   "datum": "2026-12-10",
+   "pris": 649.3400268554688,
+   "ml": 0.4656359795625044,
+   "nyheter": 0.09128,
+   "poang": 0.4701999795625044,
+   "risk": 0.44976479944818676,
+   "blankning": null,
+   "nyhetslista": [
+    {
+     "rubrik": "Amazon plans to launch portable AI gadgets in 2027",
+     "sammanfattning": "Amazon plans to start selling portable AI gadgets in 2027, betting it can get people to take Alexa with them when they leave home.",
+     "datum": "2026-12-10",
+     "poang": 0.296,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
+     "sammanfattning": "CorpGov hosted a fireside chat at Nasdaq MarketSite on Dec. 8 with Zach Swartz, Partner, Real Estate Capital Markets and Mergers & Acquisitions at Vinson & Elkins. The in-person interview was joined by Editor-in-Chief John Jannarone and they discussed corporate governance issues surrounding Nvidia Corp, (Nasdaq: NVDA), particularly for the board. They also talked about how […] The post Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq appeared first on CorpGov.",
+     "datum": "2026-12-10",
+     "poang": 0.0,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
+     "sammanfattning": "Meta Platforms could beat the market in 2027.",
+     "datum": "2026-12-10",
+     "poang": 0.0,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks",
+     "sammanfattning": "Key TakeawaysOklo fell 7% today, with NuScale Power and Fervo Energy, after November inflation came in at 3. 7%, a day after a Federal Reserve rate hike.",
+     "datum": "2026-12-10",
+     "poang": 0.2732,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "ATCO-A.ST",
+   "datum": "2026-12-10",
+   "pris": 189.9499969482422,
+   "ml": 0.4845062111462105,
+   "nyheter": -0.1779,
+   "poang": 0.4756112111462105,
+   "risk": 0.2943490607075147,
+   "blankning": 0.0,
+   "nyhetslista": [
+    {
+     "rubrik": "JPMorgan’s Top 10 European Capital Goods Stocks to Buy Now",
+     "sammanfattning": "Investing.com -- JPMorgan has named its top-rated stocks in the European Capital Goods sector, assigning an Overweight rating to each. Here is the ranked list, along with the key investment case and price target for each name.",
+     "datum": "2026-12-08",
+     "poang": -0.1779,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "ESSITY-B.ST",
+   "datum": "2026-12-10",
+   "pris": 291.0,
+   "ml": 0.47248921492972334,
+   "nyheter": 0.705,
+   "poang": 0.5077392149297233,
+   "risk": 0.1617601892127823,
+   "blankning": 1.7600000000000002,
+   "nyhetslista": [
+    {
+     "rubrik": "Essity (OM:ESSITY B) Stock Sees Modest Fair Value Lift After Q3 Analyst Revisions",
+     "sammanfattning": "Essity’s analyst narrative has shifted again, with the average valuation reference point moving from SEK 268.20 to SEK 278.66 and individual price targets ranging from SEK 247 to SEK 274.90. Recent research ties these price target adjustments to refreshed post Q3 estimates and a cautious but still constructive read on Essity’s execution against its current forecasts. As you read on, you will see how these moving targets fit into the wider story and what to watch if you want to keep up with...",
+     "datum": "2026-12-09",
+     "poang": 0.705,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "INVE-B.ST",
+   "datum": "2026-12-10",
+   "pris": 409.1000061035156,
+   "ml": 0.47321851353466077,
+   "nyheter": 0.0,
+   "poang": 0.47321851353466077,
+   "risk": 0.17654537741428156,
+   "blankning": 0.0,
+   "nyhetslista": []
+  },
+  {
+   "aktie": "MSFT",
+   "datum": "2026-12-10",
+   "pris": 441.6000061035156,
+   "ml": 0.5086166913595402,
+   "nyheter": 0.24554,
+   "poang": 0.5208936913595402,
+   "risk": 0.4047179520177246,
+   "blankning": null,
+   "nyhetslista": [
+    {
+     "rubrik": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+     "sammanfattning": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+     "datum": "2026-12-10",
+     "poang": 0.0,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Could Washington's AI pushback end up hindering open-weight models?",
+     "sammanfattning": "The Nvidia-backed (NVDA) startup Baseten raised $3 billion in its latest funding round at a $30 billion valuation.\n\nBaseten CEO Tuhin Srivastava sits down with Deirdre Bosa to discuss what Washington's latest stance on the AI frontier could mean for open-weight models.",
+     "datum": "2026-12-10",
+     "poang": 0.0,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+     "sammanfattning": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street.",
+     "datum": "2026-12-10",
+     "poang": -0.4767,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    },
+    {
+     "rubrik": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate",
+     "sammanfattning": "Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa live from AIPCon to discuss the company's latest AI offering, integrating an open-weight model from Thinking Machines Lab into its Artificial Intelligence Platform (AIP).\n\nKarp also weighs in on the ongoing debate over open versus closed AI models and their role in shaping the future of artificial intelligence.",
+     "datum": "2026-12-10",
+     "poang": 0.7351,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
+   "aktie": "ERIC-B.ST",
+   "datum": "2026-12-10",
+   "pris": 106.5,
+   "ml": 0.5222597990194492,
+   "nyheter": -0.296,
+   "poang": 0.5074597990194492,
+   "risk": 0.24111020330200475,
+   "blankning": 3.8,
+   "nyhetslista": [
+    {
+     "rubrik": "European Equities Traded in the US as American Depositary Receipts Tumble in Thursday Trading",
+     "sammanfattning": "European equities traded in the US as American depositary receipts were tumbling lower late Thursday",
+     "datum": "2026-12-10",
+     "poang": -0.296,
+     "relevant": true,
+     "motivering": "",
+     "metod": "VADER"
+    }
+   ]
+  },
+  {
    "aktie": "ALFA.ST",
-   "datum": "2026-12-09",
-   "pris": 557.5999755859375,
-   "ml": 0.4778108434628734,
+   "datum": "2026-12-10",
+   "pris": 552.4000244140625,
+   "ml": 0.4880473940431116,
    "nyheter": 0.5271,
-   "poang": 0.5041658434628734,
-   "risk": 0.23582541872925428,
+   "poang": 0.5144023940431116,
+   "risk": 0.20045770413706454,
    "blankning": 0.0,
    "nyhetslista": [
     {
@@ -1531,80 +1551,80 @@
   }
  ],
  "marknad": {
-  "us": -0.011574062301312193,
-  "se": 0.055102726501574883
+  "us": -0.040421237925231335,
+  "se": 0.04052219274585278
  },
  "spy_start": 7598.693386837724,
  "viktigast": [
   [
    "relativ_styrka_60d",
-   0.021031113921618827
-  ],
-  [
-   "avk_120d",
-   0.01132860861189374
-  ],
-  [
-   "marknad_avk_20d",
-   0.011308888920017949
-  ],
-  [
-   "fran_arshogsta_rank",
-   0.011072461070910164
-  ],
-  [
-   "vol_kvot",
-   0.008829419078722625
+   0.01733812026690984
   ],
   [
    "avk_120d_rank",
-   0.007320675042157572
+   0.012738283156780347
   ],
   [
-   "se",
-   0.006992777840035824
+   "marknad_avk_20d",
+   0.010058124190680529
+  ],
+  [
+   "fran_arshogsta_rank",
+   0.00853019751981654
+  ],
+  [
+   "vol_kvot",
+   0.008489825388865372
+  ],
+  [
+   "avk_120d",
+   0.008419674640662992
   ],
   [
    "fran_arshogsta",
-   0.005319397306181621
+   0.007729678220770124
+  ],
+  [
+   "avst_ma50",
+   0.006214388694201767
   ]
  ],
- "uppdaterad": "2026-12-09T22:00",
+ "uppdaterad": "2026-12-10T23:46",
  "index_start": 1565.8844387056888,
  "senaste_priser": {
-  "TELIA.ST": 51.18000030517578,
-  "MSFT": 4922.035934415064,
-  "ESSITY-B.ST": 292.70001220703125,
-  "PG": 1827.7011477822816,
-  "ASSA-B.ST": 409.3999938964844,
-  "AAPL": 3654.2667854661704,
-  "EVO.ST": 895.7999877929688,
-  "SKF-B.ST": 264.5,
-  "KO": 1001.6851148397982,
-  "XOM": 1679.6933123692143,
-  "HEXA-B.ST": 110.44999694824219,
-  "HD": 3596.2609608671046,
-  "NVDA": 1340.3279292541993,
-  "VOLV-B.ST": 348.70001220703125,
-  "JPM": 3215.403944262216,
-  "ERIC-B.ST": 107.75,
-  "JNJ": 2764.4650082837034,
-  "UNH": 3731.9863882977224,
-  "INVE-B.ST": 417.54998779296875,
-  "META": 6818.477020773687,
-  "ATCO-A.ST": 191.0,
-  "SAND.ST": 348.3999938964844,
-  "V": 4515.272278538992,
-  "GOOGL": 2936.934345566726,
-  "SWED-A.ST": 414.3999938964844,
-  "AZN.ST": 1950.0,
-  "WMT": 1303.6871760057402,
-  "SEB-A.ST": 213.89999389648438,
-  "AMZN": 2677.6625845929957,
-  "SHB-A.ST": 161.89999389648438,
-  "HM-B.ST": 176.14999389648438,
-  "ABB.ST": 842.0,
-  "ALFA.ST": 557.5999755859375
+  "TELIA.ST": 50.47999954223633,
+  "MSFT": 4626.338461159117,
+  "ESSITY-B.ST": 291.0,
+  "PG": 1820.0492526780436,
+  "ASSA-B.ST": 401.6000061035156,
+  "AAPL": 3576.926370193425,
+  "EVO.ST": 887.5999755859375,
+  "SKF-B.ST": 263.3999938964844,
+  "KO": 997.1351677059356,
+  "XOM": 1686.7905795349652,
+  "HEXA-B.ST": 106.69999694824219,
+  "HD": 3615.898255349748,
+  "NVDA": 1315.5102154136475,
+  "VOLV-B.ST": 341.6000061035156,
+  "JPM": 3176.207521249715,
+  "ERIC-B.ST": 106.5,
+  "JNJ": 2694.4021369451075,
+  "UNH": 3625.012593701278,
+  "INVE-B.ST": 409.1000061035156,
+  "META": 6802.687271492847,
+  "ATCO-A.ST": 189.9499969482422,
+  "SAND.ST": 344.6000061035156,
+  "V": 4510.156224105274,
+  "GOOGL": 2849.346848055924,
+  "SWED-A.ST": 410.20001220703125,
+  "AZN.ST": 1933.5,
+  "WMT": 1305.557753097317,
+  "SEB-A.ST": 210.8000030517578,
+  "AMZN": 2617.9250436069124,
+  "SHB-A.ST": 160.39999389648438,
+  "HM-B.ST": 172.60000610351562,
+  "ABB.ST": 839.2000122070312,
+  "ALFA.ST": 552.4000244140625
  },
- "senaste_data": "2026-12-09"
+ "senaste_data": "2026-12-10"
 }
