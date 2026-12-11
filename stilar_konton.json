@@ -1,43 +1,48 @@
 {
  "start": "2026-12-07",
- "senast": "2026-12-10",
+ "senast": "2026-12-11",
  "konton": {
   "scalping_A": {
-   "kassa": 98456.34381255132,
+   "kassa": 98014.6914185659,
    "poster": {}
   },
   "scalping_B": {
-   "kassa": 99738.15757881335,
+   "kassa": 99691.12797896731,
    "poster": {}
   },
   "scalping_C": {
-   "kassa": 100000.0,
+   "kassa": 100012.55232464564,
    "poster": {}
   },
   "daytrading_A": {
-   "kassa": 97634.42515440704,
+   "kassa": 97775.56994820062,
    "poster": {}
   },
   "daytrading_B": {
-   "kassa": 97548.16113347601,
+   "kassa": 97672.85177422425,
    "poster": {}
   },
   "daytrading_C": {
-   "kassa": 97304.10951489725,
+   "kassa": 97417.13276596904,
    "poster": {}
   },
   "swing_A": {
-   "kassa": 90000.0,
+   "kassa": NaN,
    "poster": {
     "HEXA-B.ST": {
      "belopp": 9980.0,
      "pris": 106.69999694824219,
      "dag": "2026-12-10"
+    },
+    "BRK-B": {
+     "belopp": NaN,
+     "pris": 560.719970703125,
+     "dag": "2026-12-11"
     }
    }
   },
   "swing_B": {
-   "kassa": 40127.16248680881,
+   "kassa": NaN,
    "poster": {
     "HM-B.ST": {
      "belopp": 9980.0,
@@ -68,6 +73,11 @@
      "belopp": 9929.681948876367,
      "pris": 124.62000274658203,
      "dag": "2026-12-10"
+    },
+    "KO": {
+     "belopp": NaN,
+     "pris": 94.18000030517578,
+     "dag": "2026-12-11"
     }
    }
   },
