@@ -1,9 +1,9 @@
 {
  "start": "2026-12-07",
- "senast": "2026-12-21",
+ "senast": "2026-12-22",
  "konton": {
   "scalping_A": {
-   "kassa": 95811.1056656229,
+   "kassa": 95546.99049595042,
    "poster": {}
   },
   "scalping_B": {
@@ -15,15 +15,15 @@
    "poster": {}
   },
   "daytrading_A": {
-   "kassa": 94892.2811555329,
+   "kassa": 94274.36157789128,
    "poster": {}
   },
   "daytrading_B": {
-   "kassa": 94946.1897643448,
+   "kassa": 94279.33737943711,
    "poster": {}
   },
   "daytrading_C": {
-   "kassa": 94649.66106399638,
+   "kassa": 93926.52802577887,
    "poster": {}
   },
   "swing_A": {
@@ -39,11 +39,6 @@
   "swing_B": {
    "kassa": NaN,
    "poster": {
-    "HM-B.ST": {
-     "belopp": 9980.0,
-     "pris": 176.75,
-     "dag": "2026-12-08"
-    },
     "AZN.ST": {
      "belopp": NaN,
      "pris": 1914.5,
@@ -52,13 +47,8 @@
    }
   },
   "swing_C": {
-   "kassa": 78508.0865471516,
+   "kassa": 88237.08708581491,
    "poster": {
-    "HM-B.ST": {
-     "belopp": 9980.0,
-     "pris": 176.75,
-     "dag": "2026-12-08"
-    },
     "AZN.ST": {
      "belopp": 9861.451934129827,
      "pris": 1914.5,
