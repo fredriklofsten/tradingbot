@@ -319,5 +319,26 @@
   },
   "beslut": "forkastad",
   "sammanfattning": "På 2003–2023 gav idén +18,1 % per år mot +16,5 % för nuvarande Enkla portföljen, och värsta fallet blev −35,2 % mot −29,9 %. Det räckte inte som förbättring, så idén förkastas."
+ },
+ {
+  "id": "blank_ut",
+  "datum": "2026-12-23",
+  "titel": "Undvik blankade aktier helt",
+  "fraga": "Blir det bättre att inte äga mycket blankade aktier alls?",
+  "portfolj": "Enkla portföljen",
+  "utveckling": {
+   "fore": {
+    "arlig": 0.1653472091570254,
+    "sharpe": 1.2060027418778123,
+    "max_ras": -0.29886506901946797
+   },
+   "efter": {
+    "arlig": 0.16631811417330034,
+    "sharpe": 1.2108973367818863,
+    "max_ras": -0.29886506901946797
+   }
+  },
+  "beslut": "forkastad",
+  "sammanfattning": "På 2003–2023 gav idén +16,6 % per år mot +16,5 % för nuvarande Enkla portföljen, och värsta fallet blev −29,9 % mot −29,9 %. Det räckte inte som förbättring, så idén förkastas."
  }
 ]

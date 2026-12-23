@@ -1,13 +1,13 @@
 {
  "start": "2026-12-07",
- "senast": "2026-12-22",
+ "senast": "2026-12-23",
  "konton": {
   "scalping_A": {
-   "kassa": 95546.99049595042,
+   "kassa": 95519.18428527238,
    "poster": {}
   },
   "scalping_B": {
-   "kassa": 98459.7131322819,
+   "kassa": 98459.72767838607,
    "poster": {}
   },
   "scalping_C": {
@@ -15,46 +15,28 @@
    "poster": {}
   },
   "daytrading_A": {
-   "kassa": 94274.36157789128,
+   "kassa": 94080.18727553233,
    "poster": {}
   },
   "daytrading_B": {
-   "kassa": 94279.33737943711,
+   "kassa": 94085.15282855697,
    "poster": {}
   },
   "daytrading_C": {
-   "kassa": 93926.52802577887,
+   "kassa": 93704.95559246583,
    "poster": {}
   },
   "swing_A": {
    "kassa": NaN,
-   "poster": {
-    "AZN.ST": {
-     "belopp": NaN,
-     "pris": 1888.5,
-     "dag": "2026-12-15"
-    }
-   }
+   "poster": {}
   },
   "swing_B": {
    "kassa": NaN,
-   "poster": {
-    "AZN.ST": {
-     "belopp": NaN,
-     "pris": 1914.5,
-     "dag": "2026-12-14"
-    }
-   }
+   "poster": {}
   },
   "swing_C": {
-   "kassa": 88237.08708581491,
-   "poster": {
-    "AZN.ST": {
-     "belopp": 9861.451934129827,
-     "pris": 1914.5,
-     "dag": "2026-12-14"
-    }
-   }
+   "kassa": 97793.51135703782,
+   "poster": {}
   },
   "kopiera_A": {
    "kassa": 0.0,
