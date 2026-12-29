@@ -4,12 +4,12 @@
  "lage": "automatiskt",
  "maklare": null,
  "krav_manader": 3,
- "uppdaterad": "2026-12-25",
+ "uppdaterad": "2026-12-29",
  "sedan": "2026-11-15",
  "tidigast": "2027-02-15",
- "dagar_kvar": 53,
- "bot": -0.008274851379802772,
- "index": 0.019857699999999978,
- "forsprang": -0.02813255137980275,
- "skal": "Väntar på 3 månaders facit (tidigast 2027-02-15). Hittills: boten -0.8 %, index +2.0 %."
+ "dagar_kvar": 49,
+ "bot": -0.009236259062130658,
+ "index": 0.013305899999999982,
+ "forsprang": -0.02254215906213064,
+ "skal": "Väntar på 3 månaders facit (tidigast 2027-02-15). Hittills: boten -0.9 %, index +1.3 %."
 }

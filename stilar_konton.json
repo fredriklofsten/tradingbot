@@ -1,13 +1,13 @@
 {
  "start": "2026-12-07",
- "senast": "2026-12-25",
+ "senast": "2026-12-28",
  "konton": {
   "scalping_A": {
-   "kassa": 95519.18428527238,
+   "kassa": 95120.22665622232,
    "poster": {}
   },
   "scalping_B": {
-   "kassa": 98459.72767838607,
+   "kassa": 98312.40348393998,
    "poster": {}
   },
   "scalping_C": {
@@ -15,15 +15,15 @@
    "poster": {}
   },
   "daytrading_A": {
-   "kassa": 93271.61697222777,
+   "kassa": 92727.89836941169,
    "poster": {}
   },
   "daytrading_B": {
-   "kassa": 93329.61149143662,
+   "kassa": 92703.68624693538,
    "poster": {}
   },
   "daytrading_C": {
-   "kassa": 92942.0155444865,
+   "kassa": 92591.40631047814,
    "poster": {}
   },
   "swing_A": {
