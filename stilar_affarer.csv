@@ -700,3 +700,8 @@ datum,konto,aktie,typ,belopp,pris,resultat_pct
 2026-12-30,swing_C,META,köp,9779.35,705.19,
 2026-12-30,swing_C,PG,köp,9779.35,173.85,
 2026-12-30,swing_C,AMZN,köp,9779.35,271.84,
+2026-12-31,daytrading_A,JNJ,köp+sälj,9140.28,257.77,-1.238
+2026-12-31,swing_B,V,köp,,434.24,
+2026-12-31,swing_B,AMZN,köp,,270.02,
+2026-12-31,swing_B,PG,köp,,172.63,
+2026-12-31,swing_C,V,köp,9749.96,434.24,
